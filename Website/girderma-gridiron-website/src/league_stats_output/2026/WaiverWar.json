@@ -10,9 +10,10 @@
             8,
             9,
             10,
-            11
+            11,
+            12
         ],
-        "WAR": 0.8717,
+        "WAR": 1.047,
         "WAR Rank": 1
     },
     {
@@ -31,9 +32,10 @@
             8,
             9,
             10,
-            11
+            11,
+            12
         ],
-        "WAR": 0.7413,
+        "WAR": 0.8633,
         "WAR Rank": 2
     },
     {
@@ -51,9 +53,10 @@
             8,
             9,
             10,
-            11
+            11,
+            12
         ],
-        "WAR": 0.7015,
+        "WAR": 0.8161,
         "WAR Rank": 3
     },
     {
@@ -71,9 +74,10 @@
             8,
             9,
             10,
-            11
+            11,
+            12
         ],
-        "WAR": 0.6397,
+        "WAR": 0.7981,
         "WAR Rank": 4
     },
     {
@@ -94,18 +98,76 @@
             8,
             9,
             10,
-            11
+            11,
+            12
         ],
-        "WAR": 0.4805,
+        "WAR": 0.5653,
         "WAR Rank": 5
     },
     {
-        "Player": "Ryan Flournoy",
-        "Player ID": "41087",
-        "Position": "WR",
-        "Team": "Hunter\u2019s Hunters",
-        "Team Key": "470.l.205662.t.5",
-        "Manager": "Hunter",
+        "Player": "Justice Hill",
+        "Player ID": "31945",
+        "Position": "RB",
+        "Team": "The Sage's Playmakers",
+        "Team Key": "470.l.205662.t.13",
+        "Manager": "Josh",
+        "Weeks Rostered": [
+            9,
+            10,
+            11,
+            12
+        ],
+        "WAR": 0.4668,
+        "WAR Rank": 6
+    },
+    {
+        "Player": "Tyler Allgeier",
+        "Player ID": "34107",
+        "Position": "RB",
+        "Team": "Ma\u00eetre Stick",
+        "Team Key": "470.l.205662.t.6",
+        "Manager": "Levi",
+        "Weeks Rostered": [
+            8,
+            9,
+            10,
+            11,
+            12
+        ],
+        "WAR": 0.4435,
+        "WAR Rank": 7
+    },
+    {
+        "Player": "T.J. Hockenson",
+        "Player ID": "31840",
+        "Position": "TE",
+        "Team": "Revy\u2019s Konstruction",
+        "Team Key": "470.l.205662.t.11",
+        "Manager": "Connor",
+        "Weeks Rostered": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+        ],
+        "WAR": 0.4269,
+        "WAR Rank": 8
+    },
+    {
+        "Player": "49ers",
+        "Player ID": "100025",
+        "Position": "DEF",
+        "Team": "Omaha Beach Real Estate",
+        "Team Key": "470.l.205662.t.8",
+        "Manager": "Andrew",
         "Weeks Rostered": [
             2,
             3,
@@ -116,10 +178,11 @@
             8,
             9,
             10,
-            11
+            11,
+            12
         ],
         "WAR": 0.3728,
-        "WAR Rank": 6
+        "WAR Rank": 9
     },
     {
         "Player": "Devaughn Vele",
@@ -141,22 +204,46 @@
             10
         ],
         "WAR": 0.362,
-        "WAR Rank": 7
+        "WAR Rank": 10
     },
     {
-        "Player": "Justice Hill",
-        "Player ID": "31945",
-        "Position": "RB",
-        "Team": "The Sage's Playmakers",
-        "Team Key": "470.l.205662.t.13",
-        "Manager": "Josh",
+        "Player": "Tyler Bass",
+        "Player ID": "32858",
+        "Position": "K",
+        "Team": "Ma\u00eetre Stick",
+        "Team Key": "470.l.205662.t.6",
+        "Manager": "Levi",
         "Weeks Rostered": [
+            8,
             9,
             10,
-            11
+            11,
+            12
         ],
-        "WAR": 0.3539,
-        "WAR Rank": 8
+        "WAR": 0.3613,
+        "WAR Rank": 11
+    },
+    {
+        "Player": "Kenny Gainwell",
+        "Player ID": "33538",
+        "Position": "RB",
+        "Team": "Pad D's",
+        "Team Key": "470.l.205662.t.10",
+        "Manager": "Sam",
+        "Weeks Rostered": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+        ],
+        "WAR": 0.3265,
+        "WAR Rank": 12
     },
     {
         "Player": "Keenan Allen",
@@ -176,10 +263,53 @@
             8,
             9,
             10,
-            11
+            11,
+            12
         ],
-        "WAR": 0.351,
-        "WAR Rank": 9
+        "WAR": 0.3078,
+        "WAR Rank": 13
+    },
+    {
+        "Player": "Jaguars",
+        "Player ID": "100030",
+        "Position": "DEF",
+        "Team": "Hunter\u2019s Hunters",
+        "Team Key": "470.l.205662.t.5",
+        "Manager": "Hunter",
+        "Weeks Rostered": [
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+        ],
+        "WAR": 0.2989,
+        "WAR Rank": 14
+    },
+    {
+        "Player": "Ryan Flournoy",
+        "Player ID": "41087",
+        "Position": "WR",
+        "Team": "Hunter\u2019s Hunters",
+        "Team Key": "470.l.205662.t.5",
+        "Manager": "Hunter",
+        "Weeks Rostered": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+        ],
+        "WAR": 0.2922,
+        "WAR Rank": 15
     },
     {
         "Player": "Malik Washington",
@@ -199,105 +329,11 @@
             8,
             9,
             10,
-            11
+            11,
+            12
         ],
-        "WAR": 0.3162,
-        "WAR Rank": 10
-    },
-    {
-        "Player": "Tyler Bass",
-        "Player ID": "32858",
-        "Position": "K",
-        "Team": "Ma\u00eetre Stick",
-        "Team Key": "470.l.205662.t.6",
-        "Manager": "Levi",
-        "Weeks Rostered": [
-            8,
-            9,
-            10,
-            11
-        ],
-        "WAR": 0.3128,
-        "WAR Rank": 11
-    },
-    {
-        "Player": "Kenny Gainwell",
-        "Player ID": "33538",
-        "Position": "RB",
-        "Team": "Pad D's",
-        "Team Key": "470.l.205662.t.10",
-        "Manager": "Sam",
-        "Weeks Rostered": [
-            3,
-            4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10,
-            11
-        ],
-        "WAR": 0.3119,
-        "WAR Rank": 12
-    },
-    {
-        "Player": "Tyler Allgeier",
-        "Player ID": "34107",
-        "Position": "RB",
-        "Team": "Ma\u00eetre Stick",
-        "Team Key": "470.l.205662.t.6",
-        "Manager": "Levi",
-        "Weeks Rostered": [
-            8,
-            9,
-            10,
-            11
-        ],
-        "WAR": 0.3039,
-        "WAR Rank": 13
-    },
-    {
-        "Player": "T.J. Hockenson",
-        "Player ID": "31840",
-        "Position": "TE",
-        "Team": "Revy\u2019s Konstruction",
-        "Team Key": "470.l.205662.t.11",
-        "Manager": "Connor",
-        "Weeks Rostered": [
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10,
-            11
-        ],
-        "WAR": 0.3031,
-        "WAR Rank": 14
-    },
-    {
-        "Player": "Jaguars",
-        "Player ID": "100030",
-        "Position": "DEF",
-        "Team": "Hunter\u2019s Hunters",
-        "Team Key": "470.l.205662.t.5",
-        "Manager": "Hunter",
-        "Weeks Rostered": [
-            3,
-            4,
-            5,
-            6,
-            8,
-            9,
-            10
-        ],
-        "WAR": 0.2984,
-        "WAR Rank": 15
+        "WAR": 0.2729,
+        "WAR Rank": 16
     },
     {
         "Player": "DeMario Douglas",
@@ -312,31 +348,10 @@
             8,
             9,
             10,
-            11
+            11,
+            12
         ],
-        "WAR": 0.281,
-        "WAR Rank": 16
-    },
-    {
-        "Player": "49ers",
-        "Player ID": "100025",
-        "Position": "DEF",
-        "Team": "Omaha Beach Real Estate",
-        "Team Key": "470.l.205662.t.8",
-        "Manager": "Andrew",
-        "Weeks Rostered": [
-            2,
-            3,
-            4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10,
-            11
-        ],
-        "WAR": 0.2636,
+        "WAR": 0.2458,
         "WAR Rank": 17
     },
     {
@@ -349,28 +364,24 @@
         "Weeks Rostered": [
             9,
             10,
-            11
+            11,
+            12
         ],
-        "WAR": 0.241,
+        "WAR": 0.2412,
         "WAR Rank": 18
     },
     {
-        "Player": "Kirk Cousins",
-        "Player ID": "25812",
+        "Player": "Cam Ward",
+        "Player ID": "41786",
         "Position": "QB",
-        "Team": "Girder\u2019s 6 Cookies",
-        "Team Key": "470.l.205662.t.3",
+        "Team": "Pad D's",
+        "Team Key": "470.l.205662.t.10",
         "Manager": "Sam",
         "Weeks Rostered": [
-            5,
-            6,
-            7,
-            8,
-            9,
-            10,
-            11
+            11,
+            12
         ],
-        "WAR": 0.2093,
+        "WAR": 0.2009,
         "WAR Rank": 19
     },
     {
@@ -384,46 +395,8 @@
             6,
             7
         ],
-        "WAR": 0.2003,
+        "WAR": 0.2,
         "WAR Rank": 20
-    },
-    {
-        "Player": "Germie Bernard",
-        "Player ID": "42669",
-        "Position": "WR",
-        "Team": "Tsuga\u2019s Tuck Shop",
-        "Team Key": "470.l.205662.t.14",
-        "Manager": "Caleb",
-        "Weeks Rostered": [
-            6,
-            7,
-            8,
-            9,
-            10,
-            11
-        ],
-        "WAR": 0.1857,
-        "WAR Rank": 21
-    },
-    {
-        "Player": "Pat Freiermuth",
-        "Player ID": "33443",
-        "Position": "TE",
-        "Team": "You gotta be Falcon kiddin me",
-        "Team Key": "470.l.205662.t.2",
-        "Manager": "DJ",
-        "Weeks Rostered": [
-            4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10,
-            11
-        ],
-        "WAR": 0.1854,
-        "WAR Rank": 22
     },
     {
         "Player": "Cairo Santos",
@@ -437,184 +410,11 @@
             8,
             9,
             10,
-            11
+            11,
+            12
         ],
-        "WAR": 0.1812,
-        "WAR Rank": 23
-    },
-    {
-        "Player": "Antonio Williams",
-        "Player ID": "42693",
-        "Position": "WR",
-        "Team": "You gotta be Falcon kiddin me",
-        "Team Key": "470.l.205662.t.2",
-        "Manager": "DJ",
-        "Weeks Rostered": [
-            2,
-            3,
-            4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10,
-            11
-        ],
-        "WAR": 0.175,
-        "WAR Rank": 24
-    },
-    {
-        "Player": "Dontayvion Wicks",
-        "Player ID": "40201",
-        "Position": "WR",
-        "Team": "The Sage's Playmakers",
-        "Team Key": "470.l.205662.t.13",
-        "Manager": "Josh",
-        "Weeks Rostered": [
-            1,
-            2,
-            3,
-            4,
-            5
-        ],
-        "WAR": 0.1691,
-        "WAR Rank": 25
-    },
-    {
-        "Player": "Rashod Bateman",
-        "Player ID": "33415",
-        "Position": "WR",
-        "Team": "Supernova\u2019s Studs",
-        "Team Key": "470.l.205662.t.12",
-        "Manager": "Gavin Brodie",
-        "Weeks Rostered": [
-            2,
-            3
-        ],
-        "WAR": 0.1623,
-        "WAR Rank": 26
-    },
-    {
-        "Player": "Dylan Sampson",
-        "Player ID": "41907",
-        "Position": "RB",
-        "Team": "The Sage's Playmakers",
-        "Team Key": "470.l.205662.t.13",
-        "Manager": "Josh",
-        "Weeks Rostered": [
-            8,
-            9,
-            10,
-            11
-        ],
-        "WAR": 0.1587,
-        "WAR Rank": 27
-    },
-    {
-        "Player": "Chase McLaughlin",
-        "Player ID": "32417",
-        "Position": "K",
-        "Team": "Omaha Beach Real Estate",
-        "Team Key": "470.l.205662.t.8",
-        "Manager": "Andrew",
-        "Weeks Rostered": [
-            7,
-            8,
-            9,
-            10
-        ],
-        "WAR": 0.1573,
-        "WAR Rank": 28
-    },
-    {
-        "Player": "Kayshon Boutte",
-        "Player ID": "40224",
-        "Position": "WR",
-        "Team": "Hunter\u2019s Hunters",
-        "Team Key": "470.l.205662.t.5",
-        "Manager": "Hunter",
-        "Weeks Rostered": [
-            6,
-            7,
-            8,
-            9,
-            10,
-            11
-        ],
-        "WAR": 0.1526,
-        "WAR Rank": 29
-    },
-    {
-        "Player": "Raiders",
-        "Player ID": "100013",
-        "Position": "DEF",
-        "Team": "Girder\u2019s 6 Cookies",
-        "Team Key": "470.l.205662.t.3",
-        "Manager": "Sam",
-        "Weeks Rostered": [
-            1,
-            2,
-            3,
-            4,
-            5
-        ],
-        "WAR": 0.146,
-        "WAR Rank": 30
-    },
-    {
-        "Player": "Packers",
-        "Player ID": "100009",
-        "Position": "DEF",
-        "Team": "Girder\u2019s 6 Cookies",
-        "Team Key": "470.l.205662.t.3",
-        "Manager": "Sam",
-        "Weeks Rostered": [
-            8,
-            9,
-            10
-        ],
-        "WAR": 0.145,
-        "WAR Rank": 31
-    },
-    {
-        "Player": "Bears",
-        "Player ID": "100003",
-        "Position": "DEF",
-        "Team": "Hunter\u2019s Hunters",
-        "Team Key": "470.l.205662.t.5",
-        "Manager": "Hunter",
-        "Weeks Rostered": [
-            11
-        ],
-        "WAR": 0.132,
-        "WAR Rank": 32
-    },
-    {
-        "Player": "Jets",
-        "Player ID": "100020",
-        "Position": "DEF",
-        "Team": "Big Bad Hokkkk",
-        "Team Key": "470.l.205662.t.4",
-        "Manager": "Nate",
-        "Weeks Rostered": [
-            5
-        ],
-        "WAR": 0.132,
-        "WAR Rank": 33
-    },
-    {
-        "Player": "Jameis Winston",
-        "Player ID": "28389",
-        "Position": "QB",
-        "Team": "Tsuga\u2019s Tuck Shop",
-        "Team Key": "470.l.205662.t.14",
-        "Manager": "Caleb",
-        "Weeks Rostered": [
-            5
-        ],
-        "WAR": 0.1294,
-        "WAR Rank": 34
+        "WAR": 0.1933,
+        "WAR Rank": 21
     },
     {
         "Player": "Bryce Young",
@@ -633,10 +433,255 @@
             8,
             9,
             10,
+            11,
+            12
+        ],
+        "WAR": 0.1906,
+        "WAR Rank": 22
+    },
+    {
+        "Player": "Germie Bernard",
+        "Player ID": "42669",
+        "Position": "WR",
+        "Team": "Tsuga\u2019s Tuck Shop",
+        "Team Key": "470.l.205662.t.14",
+        "Manager": "Caleb",
+        "Weeks Rostered": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+        ],
+        "WAR": 0.1834,
+        "WAR Rank": 23
+    },
+    {
+        "Player": "Commanders",
+        "Player ID": "100028",
+        "Position": "DEF",
+        "Team": "Hunter\u2019s Hunters",
+        "Team Key": "470.l.205662.t.5",
+        "Manager": "Hunter",
+        "Weeks Rostered": [
+            12
+        ],
+        "WAR": 0.1781,
+        "WAR Rank": 24
+    },
+    {
+        "Player": "Antonio Williams",
+        "Player ID": "42693",
+        "Position": "WR",
+        "Team": "You gotta be Falcon kiddin me",
+        "Team Key": "470.l.205662.t.2",
+        "Manager": "DJ",
+        "Weeks Rostered": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+        ],
+        "WAR": 0.1774,
+        "WAR Rank": 25
+    },
+    {
+        "Player": "Dylan Sampson",
+        "Player ID": "41907",
+        "Position": "RB",
+        "Team": "The Sage's Playmakers",
+        "Team Key": "470.l.205662.t.13",
+        "Manager": "Josh",
+        "Weeks Rostered": [
+            8,
+            9,
+            10,
+            11,
+            12
+        ],
+        "WAR": 0.1712,
+        "WAR Rank": 26
+    },
+    {
+        "Player": "Dontayvion Wicks",
+        "Player ID": "40201",
+        "Position": "WR",
+        "Team": "The Sage's Playmakers",
+        "Team Key": "470.l.205662.t.13",
+        "Manager": "Josh",
+        "Weeks Rostered": [
+            1,
+            2,
+            3,
+            4,
+            5
+        ],
+        "WAR": 0.1691,
+        "WAR Rank": 27
+    },
+    {
+        "Player": "Brandon McManus",
+        "Player ID": "27120",
+        "Position": "K",
+        "Team": "Hunter\u2019s Hunters",
+        "Team Key": "470.l.205662.t.5",
+        "Manager": "Hunter",
+        "Weeks Rostered": [
+            10,
+            11,
+            12
+        ],
+        "WAR": 0.1686,
+        "WAR Rank": 28
+    },
+    {
+        "Player": "Rashod Bateman",
+        "Player ID": "33415",
+        "Position": "WR",
+        "Team": "Supernova\u2019s Studs",
+        "Team Key": "470.l.205662.t.12",
+        "Manager": "Gavin Brodie",
+        "Weeks Rostered": [
+            2,
+            3
+        ],
+        "WAR": 0.1623,
+        "WAR Rank": 29
+    },
+    {
+        "Player": "Chase McLaughlin",
+        "Player ID": "32417",
+        "Position": "K",
+        "Team": "Omaha Beach Real Estate",
+        "Team Key": "470.l.205662.t.8",
+        "Manager": "Andrew",
+        "Weeks Rostered": [
+            7,
+            8,
+            9,
+            10
+        ],
+        "WAR": 0.1573,
+        "WAR Rank": 30
+    },
+    {
+        "Player": "Kayshon Boutte",
+        "Player ID": "40224",
+        "Position": "WR",
+        "Team": "Hunter\u2019s Hunters",
+        "Team Key": "470.l.205662.t.5",
+        "Manager": "Hunter",
+        "Weeks Rostered": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+        ],
+        "WAR": 0.1526,
+        "WAR Rank": 31
+    },
+    {
+        "Player": "Kirk Cousins",
+        "Player ID": "25812",
+        "Position": "QB",
+        "Team": "Girder\u2019s 6 Cookies",
+        "Team Key": "470.l.205662.t.3",
+        "Manager": "Sam",
+        "Weeks Rostered": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+        ],
+        "WAR": 0.1525,
+        "WAR Rank": 32
+    },
+    {
+        "Player": "Raiders",
+        "Player ID": "100013",
+        "Position": "DEF",
+        "Team": "Girder\u2019s 6 Cookies",
+        "Team Key": "470.l.205662.t.3",
+        "Manager": "Sam",
+        "Weeks Rostered": [
+            1,
+            2,
+            3,
+            4,
+            5
+        ],
+        "WAR": 0.1463,
+        "WAR Rank": 33
+    },
+    {
+        "Player": "Packers",
+        "Player ID": "100009",
+        "Position": "DEF",
+        "Team": "Girder\u2019s 6 Cookies",
+        "Team Key": "470.l.205662.t.3",
+        "Manager": "Sam",
+        "Weeks Rostered": [
+            8,
+            9,
+            10
+        ],
+        "WAR": 0.1451,
+        "WAR Rank": 34
+    },
+    {
+        "Player": "Jets",
+        "Player ID": "100020",
+        "Position": "DEF",
+        "Team": "Big Bad Hokkkk",
+        "Team Key": "470.l.205662.t.4",
+        "Manager": "Nate",
+        "Weeks Rostered": [
+            5
+        ],
+        "WAR": 0.1321,
+        "WAR Rank": 35
+    },
+    {
+        "Player": "Bears",
+        "Player ID": "100003",
+        "Position": "DEF",
+        "Team": "Hunter\u2019s Hunters",
+        "Team Key": "470.l.205662.t.5",
+        "Manager": "Hunter",
+        "Weeks Rostered": [
             11
         ],
-        "WAR": 0.1287,
-        "WAR Rank": 35
+        "WAR": 0.1321,
+        "WAR Rank": 36
+    },
+    {
+        "Player": "Jameis Winston",
+        "Player ID": "28389",
+        "Position": "QB",
+        "Team": "Tsuga\u2019s Tuck Shop",
+        "Team Key": "470.l.205662.t.14",
+        "Manager": "Caleb",
+        "Weeks Rostered": [
+            5
+        ],
+        "WAR": 0.1293,
+        "WAR Rank": 37
     },
     {
         "Player": "Dalton Schultz",
@@ -650,21 +695,8 @@
             3,
             4
         ],
-        "WAR": 0.1267,
-        "WAR Rank": 36
-    },
-    {
-        "Player": "Tyler Bass",
-        "Player ID": "32858",
-        "Position": "K",
-        "Team": "Revy\u2019s Konstruction",
-        "Team Key": "470.l.205662.t.11",
-        "Manager": "Connor",
-        "Weeks Rostered": [
-            6
-        ],
-        "WAR": 0.1202,
-        "WAR Rank": 37
+        "WAR": 0.1266,
+        "WAR Rank": 38
     },
     {
         "Player": "Chiefs",
@@ -677,8 +709,34 @@
             5,
             6
         ],
+        "WAR": 0.1203,
+        "WAR Rank": 39
+    },
+    {
+        "Player": "Tyler Bass",
+        "Player ID": "32858",
+        "Position": "K",
+        "Team": "Revy\u2019s Konstruction",
+        "Team Key": "470.l.205662.t.11",
+        "Manager": "Connor",
+        "Weeks Rostered": [
+            6
+        ],
         "WAR": 0.1202,
-        "WAR Rank": 38
+        "WAR Rank": 40
+    },
+    {
+        "Player": "Greg Dulcich",
+        "Player ID": "34036",
+        "Position": "TE",
+        "Team": "Supernova\u2019s Studs",
+        "Team Key": "470.l.205662.t.12",
+        "Manager": "Gavin Brodie",
+        "Weeks Rostered": [
+            12
+        ],
+        "WAR": 0.118,
+        "WAR Rank": 41
     },
     {
         "Player": "Geno Smith",
@@ -690,8 +748,8 @@
         "Weeks Rostered": [
             7
         ],
-        "WAR": 0.1144,
-        "WAR Rank": 39
+        "WAR": 0.1143,
+        "WAR Rank": 42
     },
     {
         "Player": "Chiefs",
@@ -706,8 +764,37 @@
             10,
             11
         ],
-        "WAR": 0.1094,
-        "WAR Rank": 40
+        "WAR": 0.1095,
+        "WAR Rank": 43
+    },
+    {
+        "Player": "Broncos",
+        "Player ID": "100007",
+        "Position": "DEF",
+        "Team": "Tsuga\u2019s Tuck Shop",
+        "Team Key": "470.l.205662.t.14",
+        "Manager": "Caleb",
+        "Weeks Rostered": [
+            10,
+            11,
+            12
+        ],
+        "WAR": 0.1086,
+        "WAR Rank": 44
+    },
+    {
+        "Player": "Jets",
+        "Player ID": "100020",
+        "Position": "DEF",
+        "Team": "No Punts Intented",
+        "Team Key": "470.l.205662.t.7",
+        "Manager": "Josh",
+        "Weeks Rostered": [
+            11,
+            12
+        ],
+        "WAR": 0.1086,
+        "WAR Rank": 45
     },
     {
         "Player": "Bears",
@@ -719,8 +806,8 @@
         "Weeks Rostered": [
             9
         ],
-        "WAR": 0.1084,
-        "WAR Rank": 41
+        "WAR": 0.1085,
+        "WAR Rank": 46
     },
     {
         "Player": "Keon Coleman",
@@ -733,7 +820,7 @@
             6
         ],
         "WAR": 0.1072,
-        "WAR Rank": 42
+        "WAR Rank": 47
     },
     {
         "Player": "Omar Cooper Jr.",
@@ -747,10 +834,32 @@
             8,
             9,
             10,
-            11
+            11,
+            12
         ],
-        "WAR": 0.1064,
-        "WAR Rank": 43
+        "WAR": 0.1065,
+        "WAR Rank": 48
+    },
+    {
+        "Player": "Pat Freiermuth",
+        "Player ID": "33443",
+        "Position": "TE",
+        "Team": "You gotta be Falcon kiddin me",
+        "Team Key": "470.l.205662.t.2",
+        "Manager": "DJ",
+        "Weeks Rostered": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+        ],
+        "WAR": 0.1034,
+        "WAR Rank": 49
     },
     {
         "Player": "Courtland Sutton",
@@ -763,7 +872,7 @@
             9
         ],
         "WAR": 0.1023,
-        "WAR Rank": 44
+        "WAR Rank": 50
     },
     {
         "Player": "Michael Penix Jr.",
@@ -776,7 +885,20 @@
             6
         ],
         "WAR": 0.0978,
-        "WAR Rank": 45
+        "WAR Rank": 51
+    },
+    {
+        "Player": "Jaguars",
+        "Player ID": "100030",
+        "Position": "DEF",
+        "Team": "Flow Brrr",
+        "Team Key": "470.l.205662.t.1",
+        "Manager": "Zach",
+        "Weeks Rostered": [
+            1
+        ],
+        "WAR": 0.0965,
+        "WAR Rank": 52
     },
     {
         "Player": "Commanders",
@@ -789,7 +911,20 @@
             8
         ],
         "WAR": 0.0965,
-        "WAR Rank": 46
+        "WAR Rank": 53
+    },
+    {
+        "Player": "Saints",
+        "Player ID": "100018",
+        "Position": "DEF",
+        "Team": "Girder\u2019s 6 Cookies",
+        "Team Key": "470.l.205662.t.3",
+        "Manager": "Sam",
+        "Weeks Rostered": [
+            6
+        ],
+        "WAR": 0.0965,
+        "WAR Rank": 54
     },
     {
         "Player": "Giants",
@@ -803,67 +938,22 @@
             10
         ],
         "WAR": 0.0965,
-        "WAR Rank": 47
+        "WAR Rank": 55
     },
     {
-        "Player": "Saints",
-        "Player ID": "100018",
-        "Position": "DEF",
-        "Team": "Girder\u2019s 6 Cookies",
-        "Team Key": "470.l.205662.t.3",
-        "Manager": "Sam",
-        "Weeks Rostered": [
-            6
-        ],
-        "WAR": 0.0965,
-        "WAR Rank": 48
-    },
-    {
-        "Player": "Broncos",
-        "Player ID": "100007",
-        "Position": "DEF",
-        "Team": "Tsuga\u2019s Tuck Shop",
-        "Team Key": "470.l.205662.t.14",
-        "Manager": "Caleb",
-        "Weeks Rostered": [
-            10,
-            11
-        ],
-        "WAR": 0.0965,
-        "WAR Rank": 49
-    },
-    {
-        "Player": "Jaguars",
-        "Player ID": "100030",
-        "Position": "DEF",
+        "Player": "Konata Mumpfield",
+        "Player ID": "42035",
+        "Position": "WR",
         "Team": "Flow Brrr",
         "Team Key": "470.l.205662.t.1",
         "Manager": "Zach",
         "Weeks Rostered": [
-            1
-        ],
-        "WAR": 0.0965,
-        "WAR Rank": 50
-    },
-    {
-        "Player": "MarShawn Lloyd",
-        "Player ID": "40971",
-        "Position": "RB",
-        "Team": "Revy\u2019s Konstruction",
-        "Team Key": "470.l.205662.t.11",
-        "Manager": "Connor",
-        "Weeks Rostered": [
-            4,
-            5,
-            6,
-            7,
-            8,
-            9,
             10,
-            11
+            11,
+            12
         ],
-        "WAR": 0.0963,
-        "WAR Rank": 51
+        "WAR": 0.0958,
+        "WAR Rank": 56
     },
     {
         "Player": "Aaron Rodgers",
@@ -879,7 +969,7 @@
             10
         ],
         "WAR": 0.0934,
-        "WAR Rank": 52
+        "WAR Rank": 57
     },
     {
         "Player": "Pat Bryant",
@@ -892,7 +982,7 @@
             3
         ],
         "WAR": 0.089,
-        "WAR Rank": 53
+        "WAR Rank": 58
     },
     {
         "Player": "Sam Darnold",
@@ -907,34 +997,35 @@
             5,
             6
         ],
-        "WAR": 0.0878,
-        "WAR Rank": 54
+        "WAR": 0.0875,
+        "WAR Rank": 59
     },
     {
-        "Player": "Cam Ward",
-        "Player ID": "41786",
-        "Position": "QB",
-        "Team": "Pad D's",
-        "Team Key": "470.l.205662.t.10",
-        "Manager": "Sam",
-        "Weeks Rostered": [
-            11
-        ],
-        "WAR": 0.0872,
-        "WAR Rank": 55
-    },
-    {
-        "Player": "Broncos",
-        "Player ID": "100007",
+        "Player": "Bengals",
+        "Player ID": "100004",
         "Position": "DEF",
-        "Team": "The Sage's Playmakers",
-        "Team Key": "470.l.205662.t.13",
-        "Manager": "Josh",
+        "Team": "Flow Brrr",
+        "Team Key": "470.l.205662.t.1",
+        "Manager": "Zach",
         "Weeks Rostered": [
-            5
+            5,
+            12
         ],
-        "WAR": 0.0845,
-        "WAR Rank": 56
+        "WAR": 0.0847,
+        "WAR Rank": 60
+    },
+    {
+        "Player": "Patriots",
+        "Player ID": "100017",
+        "Position": "DEF",
+        "Team": "Big Bad Hokkkk",
+        "Team Key": "470.l.205662.t.4",
+        "Manager": "Nate",
+        "Weeks Rostered": [
+            12
+        ],
+        "WAR": 0.0846,
+        "WAR Rank": 61
     },
     {
         "Player": "Colts",
@@ -946,8 +1037,8 @@
         "Weeks Rostered": [
             10
         ],
-        "WAR": 0.0845,
-        "WAR Rank": 57
+        "WAR": 0.0846,
+        "WAR Rank": 62
     },
     {
         "Player": "Dolphins",
@@ -959,8 +1050,21 @@
         "Weeks Rostered": [
             10
         ],
-        "WAR": 0.0845,
-        "WAR Rank": 58
+        "WAR": 0.0846,
+        "WAR Rank": 63
+    },
+    {
+        "Player": "Broncos",
+        "Player ID": "100007",
+        "Position": "DEF",
+        "Team": "The Sage's Playmakers",
+        "Team Key": "470.l.205662.t.13",
+        "Manager": "Josh",
+        "Weeks Rostered": [
+            5
+        ],
+        "WAR": 0.0846,
+        "WAR Rank": 64
     },
     {
         "Player": "Audric Estime",
@@ -973,8 +1077,24 @@
             9,
             10
         ],
-        "WAR": 0.0827,
-        "WAR Rank": 59
+        "WAR": 0.0826,
+        "WAR Rank": 65
+    },
+    {
+        "Player": "Austin Ekeler",
+        "Player ID": "30423",
+        "Position": "RB",
+        "Team": "Pad D's",
+        "Team Key": "470.l.205662.t.10",
+        "Manager": "Sam",
+        "Weeks Rostered": [
+            9,
+            10,
+            11,
+            12
+        ],
+        "WAR": 0.0809,
+        "WAR Rank": 66
     },
     {
         "Player": "Bo Nix",
@@ -995,8 +1115,8 @@
             10,
             11
         ],
-        "WAR": 0.0784,
-        "WAR Rank": 60
+        "WAR": 0.0777,
+        "WAR Rank": 67
     },
     {
         "Player": "Matt Gay",
@@ -1012,7 +1132,7 @@
             10
         ],
         "WAR": 0.0726,
-        "WAR Rank": 61
+        "WAR Rank": 68
     },
     {
         "Player": "Ravens",
@@ -1027,22 +1147,703 @@
             6
         ],
         "WAR": 0.0726,
-        "WAR Rank": 62
+        "WAR Rank": 69
     },
     {
-        "Player": "Austin Ekeler",
-        "Player ID": "30423",
+        "Player": "MarShawn Lloyd",
+        "Player ID": "40971",
         "Position": "RB",
+        "Team": "Revy\u2019s Konstruction",
+        "Team Key": "470.l.205662.t.11",
+        "Manager": "Connor",
+        "Weeks Rostered": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+        ],
+        "WAR": 0.069,
+        "WAR Rank": 70
+    },
+    {
+        "Player": "Chimere Dike",
+        "Player ID": "41903",
+        "Position": "WR",
+        "Team": "Omaha Beach Real Estate",
+        "Team Key": "470.l.205662.t.8",
+        "Manager": "Andrew",
+        "Weeks Rostered": [
+            10,
+            11,
+            12
+        ],
+        "WAR": 0.0643,
+        "WAR Rank": 71
+    },
+    {
+        "Player": "Mack Hollins",
+        "Player ID": "30231",
+        "Position": "WR",
+        "Team": "No Punts Intented",
+        "Team Key": "470.l.205662.t.7",
+        "Manager": "Josh",
+        "Weeks Rostered": [
+            12
+        ],
+        "WAR": 0.0624,
+        "WAR Rank": 72
+    },
+    {
+        "Player": "Bears",
+        "Player ID": "100003",
+        "Position": "DEF",
+        "Team": "Tsuga\u2019s Tuck Shop",
+        "Team Key": "470.l.205662.t.14",
+        "Manager": "Caleb",
+        "Weeks Rostered": [
+            3,
+            4,
+            5
+        ],
+        "WAR": 0.0608,
+        "WAR Rank": 73
+    },
+    {
+        "Player": "Lions",
+        "Player ID": "100008",
+        "Position": "DEF",
         "Team": "Pad D's",
         "Team Key": "470.l.205662.t.10",
         "Manager": "Sam",
+        "Weeks Rostered": [
+            8,
+            9
+        ],
+        "WAR": 0.0605,
+        "WAR Rank": 74
+    },
+    {
+        "Player": "Matt Gay",
+        "Player ID": "31977",
+        "Position": "K",
+        "Team": "Girder\u2019s 6 Cookies",
+        "Team Key": "470.l.205662.t.3",
+        "Manager": "Sam",
+        "Weeks Rostered": [
+            6
+        ],
+        "WAR": 0.0605,
+        "WAR Rank": 75
+    },
+    {
+        "Player": "Jason Sanders",
+        "Player ID": "31199",
+        "Position": "K",
+        "Team": "Supernova\u2019s Studs",
+        "Team Key": "470.l.205662.t.12",
+        "Manager": "Gavin Brodie",
+        "Weeks Rostered": [
+            12
+        ],
+        "WAR": 0.0605,
+        "WAR Rank": 76
+    },
+    {
+        "Player": "Trey Smack",
+        "Player ID": "42838",
+        "Position": "K",
+        "Team": "Ozzy Stick",
+        "Team Key": "470.l.205662.t.9",
+        "Manager": "ben",
+        "Weeks Rostered": [
+            6
+        ],
+        "WAR": 0.0605,
+        "WAR Rank": 77
+    },
+    {
+        "Player": "Falcons",
+        "Player ID": "100001",
+        "Position": "DEF",
+        "Team": "Omaha Beach Real Estate",
+        "Team Key": "470.l.205662.t.8",
+        "Manager": "Andrew",
+        "Weeks Rostered": [
+            4,
+            5,
+            6
+        ],
+        "WAR": 0.0605,
+        "WAR Rank": 78
+    },
+    {
+        "Player": "Ty Johnson",
+        "Player ID": "32018",
+        "Position": "RB",
+        "Team": "Supernova\u2019s Studs",
+        "Team Key": "470.l.205662.t.12",
+        "Manager": "Gavin Brodie",
         "Weeks Rostered": [
             9,
             10,
             11
         ],
-        "WAR": 0.0706,
-        "WAR Rank": 63
+        "WAR": 0.0587,
+        "WAR Rank": 79
+    },
+    {
+        "Player": "Devaughn Vele",
+        "Player ID": "41097",
+        "Position": "WR",
+        "Team": "Revy\u2019s Konstruction",
+        "Team Key": "470.l.205662.t.11",
+        "Manager": "Connor",
+        "Weeks Rostered": [
+            12
+        ],
+        "WAR": 0.0563,
+        "WAR Rank": 80
+    },
+    {
+        "Player": "Kyler Murray",
+        "Player ID": "31833",
+        "Position": "QB",
+        "Team": "The Sage's Playmakers",
+        "Team Key": "470.l.205662.t.13",
+        "Manager": "Josh",
+        "Weeks Rostered": [
+            4,
+            5,
+            6,
+            7,
+            8
+        ],
+        "WAR": 0.0555,
+        "WAR Rank": 81
+    },
+    {
+        "Player": "Elic Ayomanor",
+        "Player ID": "41904",
+        "Position": "WR",
+        "Team": "The Sage's Playmakers",
+        "Team Key": "470.l.205662.t.13",
+        "Manager": "Josh",
+        "Weeks Rostered": [
+            10,
+            11
+        ],
+        "WAR": 0.0555,
+        "WAR Rank": 82
+    },
+    {
+        "Player": "Tre' Harris",
+        "Player ID": "41840",
+        "Position": "WR",
+        "Team": "Ma\u00eetre Stick",
+        "Team Key": "470.l.205662.t.6",
+        "Manager": "Levi",
+        "Weeks Rostered": [
+            10,
+            11
+        ],
+        "WAR": 0.0535,
+        "WAR Rank": 83
+    },
+    {
+        "Player": "Kimani Vidal",
+        "Player ID": "41052",
+        "Position": "RB",
+        "Team": "Omaha Beach Real Estate",
+        "Team Key": "470.l.205662.t.8",
+        "Manager": "Andrew",
+        "Weeks Rostered": [
+            11,
+            12
+        ],
+        "WAR": 0.0503,
+        "WAR Rank": 84
+    },
+    {
+        "Player": "Raiders",
+        "Player ID": "100013",
+        "Position": "DEF",
+        "Team": "Supernova\u2019s Studs",
+        "Team Key": "470.l.205662.t.12",
+        "Manager": "Gavin Brodie",
+        "Weeks Rostered": [
+            8
+        ],
+        "WAR": 0.0484,
+        "WAR Rank": 85
+    },
+    {
+        "Player": "Browns",
+        "Player ID": "100005",
+        "Position": "DEF",
+        "Team": "The Sage's Playmakers",
+        "Team Key": "470.l.205662.t.13",
+        "Manager": "Josh",
+        "Weeks Rostered": [
+            4
+        ],
+        "WAR": 0.0484,
+        "WAR Rank": 86
+    },
+    {
+        "Player": "Bengals",
+        "Player ID": "100004",
+        "Position": "DEF",
+        "Team": "The Sage's Playmakers",
+        "Team Key": "470.l.205662.t.13",
+        "Manager": "Josh",
+        "Weeks Rostered": [
+            7,
+            8
+        ],
+        "WAR": 0.0484,
+        "WAR Rank": 87
+    },
+    {
+        "Player": "Browns",
+        "Player ID": "100005",
+        "Position": "DEF",
+        "Team": "No Punts Intented",
+        "Team Key": "470.l.205662.t.7",
+        "Manager": "Josh",
+        "Weeks Rostered": [
+            5
+        ],
+        "WAR": 0.0484,
+        "WAR Rank": 88
+    },
+    {
+        "Player": "Geno Smith",
+        "Player ID": "26662",
+        "Position": "QB",
+        "Team": "Ma\u00eetre Stick",
+        "Team Key": "470.l.205662.t.6",
+        "Manager": "Levi",
+        "Weeks Rostered": [
+            8
+        ],
+        "WAR": 0.0483,
+        "WAR Rank": 89
+    },
+    {
+        "Player": "Josh Cameron",
+        "Player ID": "42813",
+        "Position": "WR",
+        "Team": "Big Bad Hokkkk",
+        "Team Key": "470.l.205662.t.4",
+        "Manager": "Nate",
+        "Weeks Rostered": [
+            12
+        ],
+        "WAR": 0.0455,
+        "WAR Rank": 90
+    },
+    {
+        "Player": "Tyrone Tracy Jr.",
+        "Player ID": "41048",
+        "Position": "RB",
+        "Team": "Tsuga\u2019s Tuck Shop",
+        "Team Key": "470.l.205662.t.14",
+        "Manager": "Caleb",
+        "Weeks Rostered": [
+            7
+        ],
+        "WAR": 0.0435,
+        "WAR Rank": 91
+    },
+    {
+        "Player": "Tyler Allgeier",
+        "Player ID": "34107",
+        "Position": "RB",
+        "Team": "The Sage's Playmakers",
+        "Team Key": "470.l.205662.t.13",
+        "Manager": "Josh",
+        "Weeks Rostered": [
+            6,
+            7
+        ],
+        "WAR": 0.0433,
+        "WAR Rank": 92
+    },
+    {
+        "Player": "Sam Darnold",
+        "Player ID": "30973",
+        "Position": "QB",
+        "Team": "Pad D's",
+        "Team Key": "470.l.205662.t.10",
+        "Manager": "Sam",
+        "Weeks Rostered": [
+            8
+        ],
+        "WAR": 0.0425,
+        "WAR Rank": 93
+    },
+    {
+        "Player": "Will Shipley",
+        "Player ID": "41002",
+        "Position": "RB",
+        "Team": "The Sage's Playmakers",
+        "Team Key": "470.l.205662.t.13",
+        "Manager": "Josh",
+        "Weeks Rostered": [
+            5
+        ],
+        "WAR": 0.0387,
+        "WAR Rank": 94
+    },
+    {
+        "Player": "Cade Otton",
+        "Player ID": "34062",
+        "Position": "TE",
+        "Team": "Supernova\u2019s Studs",
+        "Team Key": "470.l.205662.t.12",
+        "Manager": "Gavin Brodie",
+        "Weeks Rostered": [
+            12
+        ],
+        "WAR": 0.0363,
+        "WAR Rank": 95
+    },
+    {
+        "Player": "Patriots",
+        "Player ID": "100017",
+        "Position": "DEF",
+        "Team": "Omaha Beach Real Estate",
+        "Team Key": "470.l.205662.t.8",
+        "Manager": "Andrew",
+        "Weeks Rostered": [
+            8
+        ],
+        "WAR": 0.0363,
+        "WAR Rank": 96
+    },
+    {
+        "Player": "Giants",
+        "Player ID": "100019",
+        "Position": "DEF",
+        "Team": "Ma\u00eetre Stick",
+        "Team Key": "470.l.205662.t.6",
+        "Manager": "Levi",
+        "Weeks Rostered": [
+            3
+        ],
+        "WAR": 0.0363,
+        "WAR Rank": 97
+    },
+    {
+        "Player": "Colts",
+        "Player ID": "100011",
+        "Position": "DEF",
+        "Team": "Supernova\u2019s Studs",
+        "Team Key": "470.l.205662.t.12",
+        "Manager": "Gavin Brodie",
+        "Weeks Rostered": [
+            4
+        ],
+        "WAR": 0.0363,
+        "WAR Rank": 98
+    },
+    {
+        "Player": "Mack Hollins",
+        "Player ID": "30231",
+        "Position": "WR",
+        "Team": "Girder\u2019s 6 Cookies",
+        "Team Key": "470.l.205662.t.3",
+        "Manager": "Sam",
+        "Weeks Rostered": [
+            10
+        ],
+        "WAR": 0.0334,
+        "WAR Rank": 99
+    },
+    {
+        "Player": "Kimani Vidal",
+        "Player ID": "41052",
+        "Position": "RB",
+        "Team": "No Punts Intented",
+        "Team Key": "470.l.205662.t.7",
+        "Manager": "Josh",
+        "Weeks Rostered": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+        ],
+        "WAR": 0.0331,
+        "WAR Rank": 100
+    },
+    {
+        "Player": "Deshaun Watson",
+        "Player ID": "30125",
+        "Position": "QB",
+        "Team": "Hunter\u2019s Hunters",
+        "Team Key": "470.l.205662.t.5",
+        "Manager": "Hunter",
+        "Weeks Rostered": [
+            12
+        ],
+        "WAR": 0.0289,
+        "WAR Rank": 101
+    },
+    {
+        "Player": "Ja'Kobi Lane",
+        "Player ID": "42702",
+        "Position": "WR",
+        "Team": "Revy\u2019s Konstruction",
+        "Team Key": "470.l.205662.t.11",
+        "Manager": "Connor",
+        "Weeks Rostered": [
+            10
+        ],
+        "WAR": 0.025,
+        "WAR Rank": 102
+    },
+    {
+        "Player": "Harrison Butker",
+        "Player ID": "30346",
+        "Position": "K",
+        "Team": "Pad D's",
+        "Team Key": "470.l.205662.t.10",
+        "Manager": "Sam",
+        "Weeks Rostered": [
+            11,
+            12
+        ],
+        "WAR": 0.0244,
+        "WAR Rank": 103
+    },
+    {
+        "Player": "Harrison Butker",
+        "Player ID": "30346",
+        "Position": "K",
+        "Team": "Ma\u00eetre Stick",
+        "Team Key": "470.l.205662.t.6",
+        "Manager": "Levi",
+        "Weeks Rostered": [
+            3,
+            4,
+            6,
+            7
+        ],
+        "WAR": 0.0243,
+        "WAR Rank": 104
+    },
+    {
+        "Player": "Browns",
+        "Player ID": "100005",
+        "Position": "DEF",
+        "Team": "Tsuga\u2019s Tuck Shop",
+        "Team Key": "470.l.205662.t.14",
+        "Manager": "Caleb",
+        "Weeks Rostered": [
+            6,
+            7,
+            8
+        ],
+        "WAR": 0.0243,
+        "WAR Rank": 105
+    },
+    {
+        "Player": "Lions",
+        "Player ID": "100008",
+        "Position": "DEF",
+        "Team": "Supernova\u2019s Studs",
+        "Team Key": "470.l.205662.t.12",
+        "Manager": "Gavin Brodie",
+        "Weeks Rostered": [
+            3
+        ],
+        "WAR": 0.0242,
+        "WAR Rank": 106
+    },
+    {
+        "Player": "Broncos",
+        "Player ID": "100007",
+        "Position": "DEF",
+        "Team": "Omaha Beach Real Estate",
+        "Team Key": "470.l.205662.t.8",
+        "Manager": "Andrew",
+        "Weeks Rostered": [
+            9
+        ],
+        "WAR": 0.0242,
+        "WAR Rank": 107
+    },
+    {
+        "Player": "Panthers",
+        "Player ID": "100029",
+        "Position": "DEF",
+        "Team": "Girder\u2019s 6 Cookies",
+        "Team Key": "470.l.205662.t.3",
+        "Manager": "Sam",
+        "Weeks Rostered": [
+            11
+        ],
+        "WAR": 0.0242,
+        "WAR Rank": 108
+    },
+    {
+        "Player": "Buccaneers",
+        "Player ID": "100027",
+        "Position": "DEF",
+        "Team": "Ma\u00eetre Stick",
+        "Team Key": "470.l.205662.t.6",
+        "Manager": "Levi",
+        "Weeks Rostered": [
+            6
+        ],
+        "WAR": 0.0242,
+        "WAR Rank": 109
+    },
+    {
+        "Player": "Giants",
+        "Player ID": "100019",
+        "Position": "DEF",
+        "Team": "Girder\u2019s 6 Cookies",
+        "Team Key": "470.l.205662.t.3",
+        "Manager": "Sam",
+        "Weeks Rostered": [
+            12
+        ],
+        "WAR": 0.0242,
+        "WAR Rank": 110
+    },
+    {
+        "Player": "Browns",
+        "Player ID": "100005",
+        "Position": "DEF",
+        "Team": "Ma\u00eetre Stick",
+        "Team Key": "470.l.205662.t.6",
+        "Manager": "Levi",
+        "Weeks Rostered": [
+            11,
+            12
+        ],
+        "WAR": 0.0242,
+        "WAR Rank": 111
+    },
+    {
+        "Player": "Kalif Raymond",
+        "Player ID": "29631",
+        "Position": "WR",
+        "Team": "Supernova\u2019s Studs",
+        "Team Key": "470.l.205662.t.12",
+        "Manager": "Gavin Brodie",
+        "Weeks Rostered": [
+            2
+        ],
+        "WAR": 0.0238,
+        "WAR Rank": 112
+    },
+    {
+        "Player": "Baker Mayfield",
+        "Player ID": "30971",
+        "Position": "QB",
+        "Team": "Ma\u00eetre Stick",
+        "Team Key": "470.l.205662.t.6",
+        "Manager": "Levi",
+        "Weeks Rostered": [
+            12
+        ],
+        "WAR": 0.0231,
+        "WAR Rank": 113
+    },
+    {
+        "Player": "Simi Fehoko",
+        "Player ID": "33567",
+        "Position": "WR",
+        "Team": "Big Bad Hokkkk",
+        "Team Key": "470.l.205662.t.4",
+        "Manager": "Nate",
+        "Weeks Rostered": [
+            12
+        ],
+        "WAR": 0.0226,
+        "WAR Rank": 114
+    },
+    {
+        "Player": "Tyler Goodson",
+        "Player ID": "34261",
+        "Position": "RB",
+        "Team": "Supernova\u2019s Studs",
+        "Team Key": "470.l.205662.t.12",
+        "Manager": "Gavin Brodie",
+        "Weeks Rostered": [
+            7,
+            8,
+            9,
+            10
+        ],
+        "WAR": 0.0213,
+        "WAR Rank": 115
+    },
+    {
+        "Player": "Mack Hollins",
+        "Player ID": "30231",
+        "Position": "WR",
+        "Team": "Flow Brrr",
+        "Team Key": "470.l.205662.t.1",
+        "Manager": "Zach",
+        "Weeks Rostered": [
+            4
+        ],
+        "WAR": 0.0155,
+        "WAR Rank": 116
+    },
+    {
+        "Player": "Justice Hill",
+        "Player ID": "31945",
+        "Position": "RB",
+        "Team": "Flow Brrr",
+        "Team Key": "470.l.205662.t.1",
+        "Manager": "Zach",
+        "Weeks Rostered": [
+            7
+        ],
+        "WAR": 0.0151,
+        "WAR Rank": 117
+    },
+    {
+        "Player": "Michael Mayer",
+        "Player ID": "40065",
+        "Position": "TE",
+        "Team": "Supernova\u2019s Studs",
+        "Team Key": "470.l.205662.t.12",
+        "Manager": "Gavin Brodie",
+        "Weeks Rostered": [
+            1
+        ],
+        "WAR": 0.0145,
+        "WAR Rank": 118
+    },
+    {
+        "Player": "Xavier Hutchinson",
+        "Player ID": "40232",
+        "Position": "WR",
+        "Team": "Supernova\u2019s Studs",
+        "Team Key": "470.l.205662.t.12",
+        "Manager": "Gavin Brodie",
+        "Weeks Rostered": [
+            2,
+            3
+        ],
+        "WAR": 0.0143,
+        "WAR Rank": 119
     },
     {
         "Player": "Kaelon Black",
@@ -1062,592 +1863,11 @@
             8,
             9,
             10,
-            11
+            11,
+            12
         ],
-        "WAR": 0.0636,
-        "WAR Rank": 64
-    },
-    {
-        "Player": "Bears",
-        "Player ID": "100003",
-        "Position": "DEF",
-        "Team": "Tsuga\u2019s Tuck Shop",
-        "Team Key": "470.l.205662.t.14",
-        "Manager": "Caleb",
-        "Weeks Rostered": [
-            3,
-            4,
-            5
-        ],
-        "WAR": 0.0607,
-        "WAR Rank": 65
-    },
-    {
-        "Player": "Falcons",
-        "Player ID": "100001",
-        "Position": "DEF",
-        "Team": "Omaha Beach Real Estate",
-        "Team Key": "470.l.205662.t.8",
-        "Manager": "Andrew",
-        "Weeks Rostered": [
-            4,
-            5,
-            6
-        ],
-        "WAR": 0.0605,
-        "WAR Rank": 66
-    },
-    {
-        "Player": "Harrison Butker",
-        "Player ID": "30346",
-        "Position": "K",
-        "Team": "Pad D's",
-        "Team Key": "470.l.205662.t.10",
-        "Manager": "Sam",
-        "Weeks Rostered": [
-            11
-        ],
-        "WAR": 0.0605,
-        "WAR Rank": 67
-    },
-    {
-        "Player": "Lions",
-        "Player ID": "100008",
-        "Position": "DEF",
-        "Team": "Pad D's",
-        "Team Key": "470.l.205662.t.10",
-        "Manager": "Sam",
-        "Weeks Rostered": [
-            8,
-            9
-        ],
-        "WAR": 0.0605,
-        "WAR Rank": 68
-    },
-    {
-        "Player": "Matt Gay",
-        "Player ID": "31977",
-        "Position": "K",
-        "Team": "Girder\u2019s 6 Cookies",
-        "Team Key": "470.l.205662.t.3",
-        "Manager": "Sam",
-        "Weeks Rostered": [
-            6
-        ],
-        "WAR": 0.0605,
-        "WAR Rank": 69
-    },
-    {
-        "Player": "Trey Smack",
-        "Player ID": "42838",
-        "Position": "K",
-        "Team": "Ozzy Stick",
-        "Team Key": "470.l.205662.t.9",
-        "Manager": "ben",
-        "Weeks Rostered": [
-            6
-        ],
-        "WAR": 0.0605,
-        "WAR Rank": 70
-    },
-    {
-        "Player": "Ty Johnson",
-        "Player ID": "32018",
-        "Position": "RB",
-        "Team": "Supernova\u2019s Studs",
-        "Team Key": "470.l.205662.t.12",
-        "Manager": "Gavin Brodie",
-        "Weeks Rostered": [
-            9,
-            10,
-            11
-        ],
-        "WAR": 0.0587,
-        "WAR Rank": 71
-    },
-    {
-        "Player": "Elic Ayomanor",
-        "Player ID": "41904",
-        "Position": "WR",
-        "Team": "The Sage's Playmakers",
-        "Team Key": "470.l.205662.t.13",
-        "Manager": "Josh",
-        "Weeks Rostered": [
-            10,
-            11
-        ],
-        "WAR": 0.0555,
-        "WAR Rank": 72
-    },
-    {
-        "Player": "Kyler Murray",
-        "Player ID": "31833",
-        "Position": "QB",
-        "Team": "The Sage's Playmakers",
-        "Team Key": "470.l.205662.t.13",
-        "Manager": "Josh",
-        "Weeks Rostered": [
-            4,
-            5,
-            6,
-            7,
-            8
-        ],
-        "WAR": 0.0555,
-        "WAR Rank": 73
-    },
-    {
-        "Player": "Tre' Harris",
-        "Player ID": "41840",
-        "Position": "WR",
-        "Team": "Ma\u00eetre Stick",
-        "Team Key": "470.l.205662.t.6",
-        "Manager": "Levi",
-        "Weeks Rostered": [
-            10,
-            11
-        ],
-        "WAR": 0.0535,
-        "WAR Rank": 74
-    },
-    {
-        "Player": "Konata Mumpfield",
-        "Player ID": "42035",
-        "Position": "WR",
-        "Team": "Flow Brrr",
-        "Team Key": "470.l.205662.t.1",
-        "Manager": "Zach",
-        "Weeks Rostered": [
-            10,
-            11
-        ],
-        "WAR": 0.0491,
-        "WAR Rank": 75
-    },
-    {
-        "Player": "Bengals",
-        "Player ID": "100004",
-        "Position": "DEF",
-        "Team": "The Sage's Playmakers",
-        "Team Key": "470.l.205662.t.13",
-        "Manager": "Josh",
-        "Weeks Rostered": [
-            7,
-            8
-        ],
-        "WAR": 0.0484,
-        "WAR Rank": 76
-    },
-    {
-        "Player": "Bengals",
-        "Player ID": "100004",
-        "Position": "DEF",
-        "Team": "Flow Brrr",
-        "Team Key": "470.l.205662.t.1",
-        "Manager": "Zach",
-        "Weeks Rostered": [
-            5
-        ],
-        "WAR": 0.0484,
-        "WAR Rank": 77
-    },
-    {
-        "Player": "Browns",
-        "Player ID": "100005",
-        "Position": "DEF",
-        "Team": "No Punts Intented",
-        "Team Key": "470.l.205662.t.7",
-        "Manager": "Josh",
-        "Weeks Rostered": [
-            5
-        ],
-        "WAR": 0.0484,
-        "WAR Rank": 78
-    },
-    {
-        "Player": "Brandon McManus",
-        "Player ID": "27120",
-        "Position": "K",
-        "Team": "Hunter\u2019s Hunters",
-        "Team Key": "470.l.205662.t.5",
-        "Manager": "Hunter",
-        "Weeks Rostered": [
-            10,
-            11
-        ],
-        "WAR": 0.0484,
-        "WAR Rank": 79
-    },
-    {
-        "Player": "Raiders",
-        "Player ID": "100013",
-        "Position": "DEF",
-        "Team": "Supernova\u2019s Studs",
-        "Team Key": "470.l.205662.t.12",
-        "Manager": "Gavin Brodie",
-        "Weeks Rostered": [
-            8
-        ],
-        "WAR": 0.0484,
-        "WAR Rank": 80
-    },
-    {
-        "Player": "Browns",
-        "Player ID": "100005",
-        "Position": "DEF",
-        "Team": "The Sage's Playmakers",
-        "Team Key": "470.l.205662.t.13",
-        "Manager": "Josh",
-        "Weeks Rostered": [
-            4
-        ],
-        "WAR": 0.0484,
-        "WAR Rank": 81
-    },
-    {
-        "Player": "Geno Smith",
-        "Player ID": "26662",
-        "Position": "QB",
-        "Team": "Ma\u00eetre Stick",
-        "Team Key": "470.l.205662.t.6",
-        "Manager": "Levi",
-        "Weeks Rostered": [
-            8
-        ],
-        "WAR": 0.0483,
-        "WAR Rank": 82
-    },
-    {
-        "Player": "Tyrone Tracy Jr.",
-        "Player ID": "41048",
-        "Position": "RB",
-        "Team": "Tsuga\u2019s Tuck Shop",
-        "Team Key": "470.l.205662.t.14",
-        "Manager": "Caleb",
-        "Weeks Rostered": [
-            7
-        ],
-        "WAR": 0.0436,
-        "WAR Rank": 83
-    },
-    {
-        "Player": "Tyler Allgeier",
-        "Player ID": "34107",
-        "Position": "RB",
-        "Team": "The Sage's Playmakers",
-        "Team Key": "470.l.205662.t.13",
-        "Manager": "Josh",
-        "Weeks Rostered": [
-            6,
-            7
-        ],
-        "WAR": 0.0434,
-        "WAR Rank": 84
-    },
-    {
-        "Player": "Sam Darnold",
-        "Player ID": "30973",
-        "Position": "QB",
-        "Team": "Pad D's",
-        "Team Key": "470.l.205662.t.10",
-        "Manager": "Sam",
-        "Weeks Rostered": [
-            8
-        ],
-        "WAR": 0.0425,
-        "WAR Rank": 85
-    },
-    {
-        "Player": "Chimere Dike",
-        "Player ID": "41903",
-        "Position": "WR",
-        "Team": "Omaha Beach Real Estate",
-        "Team Key": "470.l.205662.t.8",
-        "Manager": "Andrew",
-        "Weeks Rostered": [
-            10,
-            11
-        ],
-        "WAR": 0.0417,
-        "WAR Rank": 86
-    },
-    {
-        "Player": "Will Shipley",
-        "Player ID": "41002",
-        "Position": "RB",
-        "Team": "The Sage's Playmakers",
-        "Team Key": "470.l.205662.t.13",
-        "Manager": "Josh",
-        "Weeks Rostered": [
-            5
-        ],
-        "WAR": 0.0388,
-        "WAR Rank": 87
-    },
-    {
-        "Player": "Colts",
-        "Player ID": "100011",
-        "Position": "DEF",
-        "Team": "Supernova\u2019s Studs",
-        "Team Key": "470.l.205662.t.12",
-        "Manager": "Gavin Brodie",
-        "Weeks Rostered": [
-            4
-        ],
-        "WAR": 0.0363,
-        "WAR Rank": 88
-    },
-    {
-        "Player": "Patriots",
-        "Player ID": "100017",
-        "Position": "DEF",
-        "Team": "Omaha Beach Real Estate",
-        "Team Key": "470.l.205662.t.8",
-        "Manager": "Andrew",
-        "Weeks Rostered": [
-            8
-        ],
-        "WAR": 0.0363,
-        "WAR Rank": 89
-    },
-    {
-        "Player": "Giants",
-        "Player ID": "100019",
-        "Position": "DEF",
-        "Team": "Ma\u00eetre Stick",
-        "Team Key": "470.l.205662.t.6",
-        "Manager": "Levi",
-        "Weeks Rostered": [
-            3
-        ],
-        "WAR": 0.0363,
-        "WAR Rank": 90
-    },
-    {
-        "Player": "Mack Hollins",
-        "Player ID": "30231",
-        "Position": "WR",
-        "Team": "Girder\u2019s 6 Cookies",
-        "Team Key": "470.l.205662.t.3",
-        "Manager": "Sam",
-        "Weeks Rostered": [
-            10
-        ],
-        "WAR": 0.0334,
-        "WAR Rank": 91
-    },
-    {
-        "Player": "Kimani Vidal",
-        "Player ID": "41052",
-        "Position": "RB",
-        "Team": "No Punts Intented",
-        "Team Key": "470.l.205662.t.7",
-        "Manager": "Josh",
-        "Weeks Rostered": [
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10
-        ],
-        "WAR": 0.0329,
-        "WAR Rank": 92
-    },
-    {
-        "Player": "Kimani Vidal",
-        "Player ID": "41052",
-        "Position": "RB",
-        "Team": "Omaha Beach Real Estate",
-        "Team Key": "470.l.205662.t.8",
-        "Manager": "Andrew",
-        "Weeks Rostered": [
-            11
-        ],
-        "WAR": 0.0282,
-        "WAR Rank": 93
-    },
-    {
-        "Player": "Ja'Kobi Lane",
-        "Player ID": "42702",
-        "Position": "WR",
-        "Team": "Revy\u2019s Konstruction",
-        "Team Key": "470.l.205662.t.11",
-        "Manager": "Connor",
-        "Weeks Rostered": [
-            10
-        ],
-        "WAR": 0.025,
-        "WAR Rank": 94
-    },
-    {
-        "Player": "Harrison Butker",
-        "Player ID": "30346",
-        "Position": "K",
-        "Team": "Ma\u00eetre Stick",
-        "Team Key": "470.l.205662.t.6",
-        "Manager": "Levi",
-        "Weeks Rostered": [
-            3,
-            4,
-            6,
-            7
-        ],
-        "WAR": 0.0243,
-        "WAR Rank": 95
-    },
-    {
-        "Player": "Browns",
-        "Player ID": "100005",
-        "Position": "DEF",
-        "Team": "Tsuga\u2019s Tuck Shop",
-        "Team Key": "470.l.205662.t.14",
-        "Manager": "Caleb",
-        "Weeks Rostered": [
-            6,
-            7,
-            8
-        ],
-        "WAR": 0.0243,
-        "WAR Rank": 96
-    },
-    {
-        "Player": "Panthers",
-        "Player ID": "100029",
-        "Position": "DEF",
-        "Team": "Girder\u2019s 6 Cookies",
-        "Team Key": "470.l.205662.t.3",
-        "Manager": "Sam",
-        "Weeks Rostered": [
-            11
-        ],
-        "WAR": 0.0242,
-        "WAR Rank": 97
-    },
-    {
-        "Player": "Broncos",
-        "Player ID": "100007",
-        "Position": "DEF",
-        "Team": "Omaha Beach Real Estate",
-        "Team Key": "470.l.205662.t.8",
-        "Manager": "Andrew",
-        "Weeks Rostered": [
-            9
-        ],
-        "WAR": 0.0242,
-        "WAR Rank": 98
-    },
-    {
-        "Player": "Lions",
-        "Player ID": "100008",
-        "Position": "DEF",
-        "Team": "Supernova\u2019s Studs",
-        "Team Key": "470.l.205662.t.12",
-        "Manager": "Gavin Brodie",
-        "Weeks Rostered": [
-            3
-        ],
-        "WAR": 0.0242,
-        "WAR Rank": 99
-    },
-    {
-        "Player": "Buccaneers",
-        "Player ID": "100027",
-        "Position": "DEF",
-        "Team": "Ma\u00eetre Stick",
-        "Team Key": "470.l.205662.t.6",
-        "Manager": "Levi",
-        "Weeks Rostered": [
-            6
-        ],
-        "WAR": 0.0242,
-        "WAR Rank": 100
-    },
-    {
-        "Player": "Kalif Raymond",
-        "Player ID": "29631",
-        "Position": "WR",
-        "Team": "Supernova\u2019s Studs",
-        "Team Key": "470.l.205662.t.12",
-        "Manager": "Gavin Brodie",
-        "Weeks Rostered": [
-            2
-        ],
-        "WAR": 0.0238,
-        "WAR Rank": 101
-    },
-    {
-        "Player": "Tyler Goodson",
-        "Player ID": "34261",
-        "Position": "RB",
-        "Team": "Supernova\u2019s Studs",
-        "Team Key": "470.l.205662.t.12",
-        "Manager": "Gavin Brodie",
-        "Weeks Rostered": [
-            7,
-            8,
-            9,
-            10
-        ],
-        "WAR": 0.0213,
-        "WAR Rank": 102
-    },
-    {
-        "Player": "Mack Hollins",
-        "Player ID": "30231",
-        "Position": "WR",
-        "Team": "Flow Brrr",
-        "Team Key": "470.l.205662.t.1",
-        "Manager": "Zach",
-        "Weeks Rostered": [
-            4
-        ],
-        "WAR": 0.0155,
-        "WAR Rank": 103
-    },
-    {
-        "Player": "Justice Hill",
-        "Player ID": "31945",
-        "Position": "RB",
-        "Team": "Flow Brrr",
-        "Team Key": "470.l.205662.t.1",
-        "Manager": "Zach",
-        "Weeks Rostered": [
-            7
-        ],
-        "WAR": 0.0152,
-        "WAR Rank": 104
-    },
-    {
-        "Player": "Michael Mayer",
-        "Player ID": "40065",
-        "Position": "TE",
-        "Team": "Supernova\u2019s Studs",
-        "Team Key": "470.l.205662.t.12",
-        "Manager": "Gavin Brodie",
-        "Weeks Rostered": [
-            1
-        ],
-        "WAR": 0.0145,
-        "WAR Rank": 105
-    },
-    {
-        "Player": "Xavier Hutchinson",
-        "Player ID": "40232",
-        "Position": "WR",
-        "Team": "Supernova\u2019s Studs",
-        "Team Key": "470.l.205662.t.12",
-        "Manager": "Gavin Brodie",
-        "Weeks Rostered": [
-            2,
-            3
-        ],
-        "WAR": 0.0143,
-        "WAR Rank": 106
+        "WAR": 0.014,
+        "WAR Rank": 120
     },
     {
         "Player": "Seth McGowan",
@@ -1659,76 +1879,27 @@
         "Weeks Rostered": [
             8,
             9,
-            11
+            11,
+            12
         ],
-        "WAR": 0.0128,
-        "WAR Rank": 107
+        "WAR": 0.0129,
+        "WAR Rank": 121
     },
     {
-        "Player": "Commanders",
-        "Player ID": "100028",
-        "Position": "DEF",
-        "Team": "Tsuga\u2019s Tuck Shop",
-        "Team Key": "470.l.205662.t.14",
-        "Manager": "Caleb",
+        "Player": "Eddy Pineiro",
+        "Player ID": "31482",
+        "Position": "K",
+        "Team": "You gotta be Falcon kiddin me",
+        "Team Key": "470.l.205662.t.2",
+        "Manager": "DJ",
         "Weeks Rostered": [
             9,
-            10
+            10,
+            11,
+            12
         ],
-        "WAR": 0.0121,
-        "WAR Rank": 108
-    },
-    {
-        "Player": "Jets",
-        "Player ID": "100020",
-        "Position": "DEF",
-        "Team": "No Punts Intented",
-        "Team Key": "470.l.205662.t.7",
-        "Manager": "Josh",
-        "Weeks Rostered": [
-            11
-        ],
-        "WAR": 0.0121,
-        "WAR Rank": 109
-    },
-    {
-        "Player": "Patriots",
-        "Player ID": "100017",
-        "Position": "DEF",
-        "Team": "The Sage's Playmakers",
-        "Team Key": "470.l.205662.t.13",
-        "Manager": "Josh",
-        "Weeks Rostered": [
-            6
-        ],
-        "WAR": 0.0121,
-        "WAR Rank": 110
-    },
-    {
-        "Player": "Wil Lutz",
-        "Player ID": "29754",
-        "Position": "K",
-        "Team": "No Punts Intented",
-        "Team Key": "470.l.205662.t.7",
-        "Manager": "Josh",
-        "Weeks Rostered": [
-            11
-        ],
-        "WAR": 0.0121,
-        "WAR Rank": 111
-    },
-    {
-        "Player": "Commanders",
-        "Player ID": "100028",
-        "Position": "DEF",
-        "Team": "Ma\u00eetre Stick",
-        "Team Key": "470.l.205662.t.6",
-        "Manager": "Levi",
-        "Weeks Rostered": [
-            5
-        ],
-        "WAR": 0.0121,
-        "WAR Rank": 112
+        "WAR": 0.0122,
+        "WAR Rank": 122
     },
     {
         "Player": "Cameron Dicker",
@@ -1741,7 +1912,7 @@
             11
         ],
         "WAR": 0.0121,
-        "WAR Rank": 113
+        "WAR Rank": 123
     },
     {
         "Player": "Eagles",
@@ -1754,7 +1925,47 @@
             11
         ],
         "WAR": 0.0121,
-        "WAR Rank": 114
+        "WAR Rank": 124
+    },
+    {
+        "Player": "Patriots",
+        "Player ID": "100017",
+        "Position": "DEF",
+        "Team": "The Sage's Playmakers",
+        "Team Key": "470.l.205662.t.13",
+        "Manager": "Josh",
+        "Weeks Rostered": [
+            6
+        ],
+        "WAR": 0.0121,
+        "WAR Rank": 125
+    },
+    {
+        "Player": "Commanders",
+        "Player ID": "100028",
+        "Position": "DEF",
+        "Team": "Tsuga\u2019s Tuck Shop",
+        "Team Key": "470.l.205662.t.14",
+        "Manager": "Caleb",
+        "Weeks Rostered": [
+            9,
+            10
+        ],
+        "WAR": 0.0121,
+        "WAR Rank": 126
+    },
+    {
+        "Player": "Commanders",
+        "Player ID": "100028",
+        "Position": "DEF",
+        "Team": "Ma\u00eetre Stick",
+        "Team Key": "470.l.205662.t.6",
+        "Manager": "Levi",
+        "Weeks Rostered": [
+            5
+        ],
+        "WAR": 0.0121,
+        "WAR Rank": 127
     },
     {
         "Player": "Drew Stevens",
@@ -1767,7 +1978,20 @@
             9
         ],
         "WAR": 0.0121,
-        "WAR Rank": 115
+        "WAR Rank": 128
+    },
+    {
+        "Player": "Hunter Henry",
+        "Player ID": "29269",
+        "Position": "TE",
+        "Team": "Girder\u2019s 6 Cookies",
+        "Team Key": "470.l.205662.t.3",
+        "Manager": "Sam",
+        "Weeks Rostered": [
+            12
+        ],
+        "WAR": 0.0097,
+        "WAR Rank": 129
     },
     {
         "Player": "Keon Coleman",
@@ -1780,7 +2004,7 @@
             5
         ],
         "WAR": 0.0083,
-        "WAR Rank": 116
+        "WAR Rank": 130
     },
     {
         "Player": "Cade Otton",
@@ -1793,7 +2017,34 @@
             3
         ],
         "WAR": 0.0072,
-        "WAR Rank": 117
+        "WAR Rank": 131
+    },
+    {
+        "Player": "Ted Hurst III",
+        "Player ID": "42706",
+        "Position": "WR",
+        "Team": "The Sage's Playmakers",
+        "Team Key": "470.l.205662.t.13",
+        "Manager": "Josh",
+        "Weeks Rostered": [
+            12
+        ],
+        "WAR": 0.0071,
+        "WAR Rank": 132
+    },
+    {
+        "Player": "Pat Bryant",
+        "Player ID": "41860",
+        "Position": "WR",
+        "Team": "Girder\u2019s 6 Cookies",
+        "Team Key": "470.l.205662.t.3",
+        "Manager": "Sam",
+        "Weeks Rostered": [
+            11,
+            12
+        ],
+        "WAR": 0.0048,
+        "WAR Rank": 133
     },
     {
         "Player": "Malachi Fields",
@@ -1808,7 +2059,7 @@
             5
         ],
         "WAR": 0.003,
-        "WAR Rank": 118
+        "WAR Rank": 134
     },
     {
         "Player": "Eli Raridon",
@@ -1821,7 +2072,7 @@
             9
         ],
         "WAR": 0.0024,
-        "WAR Rank": 119
+        "WAR Rank": 135
     },
     {
         "Player": "Eddy Pineiro",
@@ -1839,22 +2090,7 @@
             6
         ],
         "WAR": 0.0002,
-        "WAR Rank": 120
-    },
-    {
-        "Player": "Eddy Pineiro",
-        "Player ID": "31482",
-        "Position": "K",
-        "Team": "You gotta be Falcon kiddin me",
-        "Team Key": "470.l.205662.t.2",
-        "Manager": "DJ",
-        "Weeks Rostered": [
-            9,
-            10,
-            11
-        ],
-        "WAR": 0.0001,
-        "WAR Rank": 121
+        "WAR Rank": 136
     },
     {
         "Player": "Luke Musgrave",
@@ -1871,113 +2107,7 @@
             5
         ],
         "WAR": 0.0,
-        "WAR Rank": 122
-    },
-    {
-        "Player": "Saints",
-        "Player ID": "100018",
-        "Position": "DEF",
-        "Team": "Tsuga\u2019s Tuck Shop",
-        "Team Key": "470.l.205662.t.14",
-        "Manager": "Caleb",
-        "Weeks Rostered": [
-            8,
-            9
-        ],
-        "WAR": 0.0,
-        "WAR Rank": 123
-    },
-    {
-        "Player": "Bam Knight",
-        "Player ID": "34357",
-        "Position": "RB",
-        "Team": "Ozzy Stick",
-        "Team Key": "470.l.205662.t.9",
-        "Manager": "ben",
-        "Weeks Rostered": [
-            7
-        ],
-        "WAR": 0.0,
-        "WAR Rank": 124
-    },
-    {
-        "Player": "Titans",
-        "Player ID": "100010",
-        "Position": "DEF",
-        "Team": "Pad D's",
-        "Team Key": "470.l.205662.t.10",
-        "Manager": "Sam",
-        "Weeks Rostered": [
-            7
-        ],
-        "WAR": 0.0,
-        "WAR Rank": 125
-    },
-    {
-        "Player": "Blake Grupe",
-        "Player ID": "40296",
-        "Position": "K",
-        "Team": "Pad D's",
-        "Team Key": "470.l.205662.t.10",
-        "Manager": "Sam",
-        "Weeks Rostered": [
-            6
-        ],
-        "WAR": 0.0,
-        "WAR Rank": 126
-    },
-    {
-        "Player": "Samaje Perine",
-        "Player ID": "30227",
-        "Position": "RB",
-        "Team": "Tsuga\u2019s Tuck Shop",
-        "Team Key": "470.l.205662.t.14",
-        "Manager": "Caleb",
-        "Weeks Rostered": [
-            6
-        ],
-        "WAR": 0.0,
-        "WAR Rank": 127
-    },
-    {
-        "Player": "Browns",
-        "Player ID": "100005",
-        "Position": "DEF",
-        "Team": "Ma\u00eetre Stick",
-        "Team Key": "470.l.205662.t.6",
-        "Manager": "Levi",
-        "Weeks Rostered": [
-            11
-        ],
-        "WAR": 0.0,
-        "WAR Rank": 128
-    },
-    {
-        "Player": "James Conner",
-        "Player ID": "30218",
-        "Position": "RB",
-        "Team": "Tsuga\u2019s Tuck Shop",
-        "Team Key": "470.l.205662.t.14",
-        "Manager": "Caleb",
-        "Weeks Rostered": [
-            1
-        ],
-        "WAR": 0.0,
-        "WAR Rank": 129
-    },
-    {
-        "Player": "Jonathon Brooks",
-        "Player ID": "40926",
-        "Position": "RB",
-        "Team": "The Sage's Playmakers",
-        "Team Key": "470.l.205662.t.13",
-        "Manager": "Josh",
-        "Weeks Rostered": [
-            10,
-            11
-        ],
-        "WAR": 0.0,
-        "WAR Rank": 130
+        "WAR Rank": 137
     },
     {
         "Player": "Trevor Etienne",
@@ -1994,53 +2124,20 @@
             5
         ],
         "WAR": 0.0,
-        "WAR Rank": 131
+        "WAR Rank": 138
     },
     {
-        "Player": "Drew Lock",
-        "Player ID": "31874",
-        "Position": "QB",
-        "Team": "Omaha Beach Real Estate",
-        "Team Key": "470.l.205662.t.8",
-        "Manager": "Andrew",
-        "Weeks Rostered": [
-            3
-        ],
-        "WAR": 0.0,
-        "WAR Rank": 132
-    },
-    {
-        "Player": "James Conner",
-        "Player ID": "30218",
+        "Player": "Sean Tucker",
+        "Player ID": "40742",
         "Position": "RB",
-        "Team": "Ma\u00eetre Stick",
-        "Team Key": "470.l.205662.t.6",
-        "Manager": "Levi",
+        "Team": "You gotta be Falcon kiddin me",
+        "Team Key": "470.l.205662.t.2",
+        "Manager": "DJ",
         "Weeks Rostered": [
-            2,
-            3,
-            4,
-            5,
-            6
+            1
         ],
         "WAR": 0.0,
-        "WAR Rank": 133
-    },
-    {
-        "Player": "Bam Knight",
-        "Player ID": "34357",
-        "Position": "RB",
-        "Team": "Revy\u2019s Konstruction",
-        "Team Key": "470.l.205662.t.11",
-        "Manager": "Connor",
-        "Weeks Rostered": [
-            8,
-            9,
-            10,
-            11
-        ],
-        "WAR": 0.0,
-        "WAR Rank": 134
+        "WAR Rank": 139
     },
     {
         "Player": "Tyrone Tracy Jr.",
@@ -2053,7 +2150,77 @@
             8
         ],
         "WAR": 0.0,
-        "WAR Rank": 135
+        "WAR Rank": 140
+    },
+    {
+        "Player": "Brandon Aiyuk",
+        "Player ID": "32695",
+        "Position": "WR",
+        "Team": "The Sage's Playmakers",
+        "Team Key": "470.l.205662.t.13",
+        "Manager": "Josh",
+        "Weeks Rostered": [
+            9,
+            12
+        ],
+        "WAR": 0.0,
+        "WAR Rank": 141
+    },
+    {
+        "Player": "Samaje Perine",
+        "Player ID": "30227",
+        "Position": "RB",
+        "Team": "Tsuga\u2019s Tuck Shop",
+        "Team Key": "470.l.205662.t.14",
+        "Manager": "Caleb",
+        "Weeks Rostered": [
+            6
+        ],
+        "WAR": 0.0,
+        "WAR Rank": 142
+    },
+    {
+        "Player": "Bam Knight",
+        "Player ID": "34357",
+        "Position": "RB",
+        "Team": "Revy\u2019s Konstruction",
+        "Team Key": "470.l.205662.t.11",
+        "Manager": "Connor",
+        "Weeks Rostered": [
+            8,
+            9,
+            10,
+            11,
+            12
+        ],
+        "WAR": 0.0,
+        "WAR Rank": 143
+    },
+    {
+        "Player": "Blake Grupe",
+        "Player ID": "40296",
+        "Position": "K",
+        "Team": "Pad D's",
+        "Team Key": "470.l.205662.t.10",
+        "Manager": "Sam",
+        "Weeks Rostered": [
+            6
+        ],
+        "WAR": 0.0,
+        "WAR Rank": 144
+    },
+    {
+        "Player": "Drew Lock",
+        "Player ID": "31874",
+        "Position": "QB",
+        "Team": "Omaha Beach Real Estate",
+        "Team Key": "470.l.205662.t.8",
+        "Manager": "Andrew",
+        "Weeks Rostered": [
+            3
+        ],
+        "WAR": 0.0,
+        "WAR Rank": 145
     },
     {
         "Player": "Michael Pittman Jr.",
@@ -2070,7 +2237,7 @@
             9
         ],
         "WAR": 0.0,
-        "WAR Rank": 136
+        "WAR Rank": 146
     },
     {
         "Player": "Roman Wilson",
@@ -2084,20 +2251,75 @@
             8
         ],
         "WAR": 0.0,
-        "WAR Rank": 137
+        "WAR Rank": 147
     },
     {
-        "Player": "Sean Tucker",
-        "Player ID": "40742",
+        "Player": "Titans",
+        "Player ID": "100010",
+        "Position": "DEF",
+        "Team": "Pad D's",
+        "Team Key": "470.l.205662.t.10",
+        "Manager": "Sam",
+        "Weeks Rostered": [
+            7
+        ],
+        "WAR": 0.0,
+        "WAR Rank": 148
+    },
+    {
+        "Player": "Bam Knight",
+        "Player ID": "34357",
         "Position": "RB",
-        "Team": "You gotta be Falcon kiddin me",
-        "Team Key": "470.l.205662.t.2",
-        "Manager": "DJ",
+        "Team": "Ozzy Stick",
+        "Team Key": "470.l.205662.t.9",
+        "Manager": "ben",
+        "Weeks Rostered": [
+            7
+        ],
+        "WAR": 0.0,
+        "WAR Rank": 149
+    },
+    {
+        "Player": "James Conner",
+        "Player ID": "30218",
+        "Position": "RB",
+        "Team": "Tsuga\u2019s Tuck Shop",
+        "Team Key": "470.l.205662.t.14",
+        "Manager": "Caleb",
         "Weeks Rostered": [
             1
         ],
         "WAR": 0.0,
-        "WAR Rank": 138
+        "WAR Rank": 150
+    },
+    {
+        "Player": "Jonathon Brooks",
+        "Player ID": "40926",
+        "Position": "RB",
+        "Team": "The Sage's Playmakers",
+        "Team Key": "470.l.205662.t.13",
+        "Manager": "Josh",
+        "Weeks Rostered": [
+            10,
+            11,
+            12
+        ],
+        "WAR": 0.0,
+        "WAR Rank": 151
+    },
+    {
+        "Player": "Saints",
+        "Player ID": "100018",
+        "Position": "DEF",
+        "Team": "Tsuga\u2019s Tuck Shop",
+        "Team Key": "470.l.205662.t.14",
+        "Manager": "Caleb",
+        "Weeks Rostered": [
+            8,
+            9
+        ],
+        "WAR": 0.0,
+        "WAR Rank": 152
     },
     {
         "Player": "Nate Carter",
@@ -2110,20 +2332,24 @@
             10
         ],
         "WAR": 0.0,
-        "WAR Rank": 139
+        "WAR Rank": 153
     },
     {
-        "Player": "Brandon Aiyuk",
-        "Player ID": "32695",
-        "Position": "WR",
-        "Team": "The Sage's Playmakers",
-        "Team Key": "470.l.205662.t.13",
-        "Manager": "Josh",
+        "Player": "James Conner",
+        "Player ID": "30218",
+        "Position": "RB",
+        "Team": "Ma\u00eetre Stick",
+        "Team Key": "470.l.205662.t.6",
+        "Manager": "Levi",
         "Weeks Rostered": [
-            9
+            2,
+            3,
+            4,
+            5,
+            6
         ],
         "WAR": 0.0,
-        "WAR Rank": 140
+        "WAR Rank": 154
     },
     {
         "Player": "Kendre Miller",
@@ -2139,24 +2365,7 @@
             9
         ],
         "WAR": -0.0001,
-        "WAR Rank": 141
-    },
-    {
-        "Player": "Chig Okonkwo",
-        "Player ID": "34099",
-        "Position": "TE",
-        "Team": "Tsuga\u2019s Tuck Shop",
-        "Team Key": "470.l.205662.t.14",
-        "Manager": "Caleb",
-        "Weeks Rostered": [
-            7,
-            8,
-            9,
-            10,
-            11
-        ],
-        "WAR": -0.0004,
-        "WAR Rank": 142
+        "WAR Rank": 155
     },
     {
         "Player": "Samaje Perine",
@@ -2171,7 +2380,7 @@
             9
         ],
         "WAR": -0.0017,
-        "WAR Rank": 143
+        "WAR Rank": 156
     },
     {
         "Player": "Rashod Bateman",
@@ -2184,7 +2393,7 @@
             4
         ],
         "WAR": -0.0047,
-        "WAR Rank": 144
+        "WAR Rank": 157
     },
     {
         "Player": "Darnell Washington",
@@ -2197,7 +2406,7 @@
             7
         ],
         "WAR": -0.0072,
-        "WAR Rank": 145
+        "WAR Rank": 158
     },
     {
         "Player": "Pat Freiermuth",
@@ -2210,33 +2419,7 @@
             2
         ],
         "WAR": -0.0072,
-        "WAR Rank": 146
-    },
-    {
-        "Player": "Pat Bryant",
-        "Player ID": "41860",
-        "Position": "WR",
-        "Team": "Girder\u2019s 6 Cookies",
-        "Team Key": "470.l.205662.t.3",
-        "Manager": "Sam",
-        "Weeks Rostered": [
-            11
-        ],
-        "WAR": -0.0095,
-        "WAR Rank": 147
-    },
-    {
-        "Player": "Darren Waller",
-        "Player ID": "28592",
-        "Position": "TE",
-        "Team": "Omaha Beach Real Estate",
-        "Team Key": "470.l.205662.t.8",
-        "Manager": "Andrew",
-        "Weeks Rostered": [
-            11
-        ],
-        "WAR": -0.0096,
-        "WAR Rank": 148
+        "WAR Rank": 159
     },
     {
         "Player": "Cardinals",
@@ -2250,7 +2433,7 @@
             7
         ],
         "WAR": -0.0114,
-        "WAR Rank": 149
+        "WAR Rank": 160
     },
     {
         "Player": "Chiefs",
@@ -2263,8 +2446,8 @@
             2,
             3
         ],
-        "WAR": -0.0117,
-        "WAR Rank": 150
+        "WAR": -0.0116,
+        "WAR Rank": 161
     },
     {
         "Player": "Ravens",
@@ -2278,7 +2461,7 @@
             2
         ],
         "WAR": -0.012,
-        "WAR Rank": 151
+        "WAR Rank": 162
     },
     {
         "Player": "Cowboys",
@@ -2291,59 +2474,7 @@
             7
         ],
         "WAR": -0.0121,
-        "WAR Rank": 152
-    },
-    {
-        "Player": "Panthers",
-        "Player ID": "100029",
-        "Position": "DEF",
-        "Team": "Tsuga\u2019s Tuck Shop",
-        "Team Key": "470.l.205662.t.14",
-        "Manager": "Caleb",
-        "Weeks Rostered": [
-            3
-        ],
-        "WAR": -0.0121,
-        "WAR Rank": 153
-    },
-    {
-        "Player": "Bills",
-        "Player ID": "100002",
-        "Position": "DEF",
-        "Team": "Big Bad Hokkkk",
-        "Team Key": "470.l.205662.t.4",
-        "Manager": "Nate",
-        "Weeks Rostered": [
-            4
-        ],
-        "WAR": -0.0121,
-        "WAR Rank": 154
-    },
-    {
-        "Player": "Bengals",
-        "Player ID": "100004",
-        "Position": "DEF",
-        "Team": "Pad D's",
-        "Team Key": "470.l.205662.t.10",
-        "Manager": "Sam",
-        "Weeks Rostered": [
-            10
-        ],
-        "WAR": -0.0121,
-        "WAR Rank": 155
-    },
-    {
-        "Player": "Lions",
-        "Player ID": "100008",
-        "Position": "DEF",
-        "Team": "You gotta be Falcon kiddin me",
-        "Team Key": "470.l.205662.t.2",
-        "Manager": "DJ",
-        "Weeks Rostered": [
-            11
-        ],
-        "WAR": -0.0121,
-        "WAR Rank": 156
+        "WAR Rank": 163
     },
     {
         "Player": "Broncos",
@@ -2356,7 +2487,20 @@
             7
         ],
         "WAR": -0.0121,
-        "WAR Rank": 157
+        "WAR Rank": 164
+    },
+    {
+        "Player": "Bills",
+        "Player ID": "100002",
+        "Position": "DEF",
+        "Team": "Big Bad Hokkkk",
+        "Team Key": "470.l.205662.t.4",
+        "Manager": "Nate",
+        "Weeks Rostered": [
+            4
+        ],
+        "WAR": -0.0121,
+        "WAR Rank": 165
     },
     {
         "Player": "Bears",
@@ -2369,7 +2513,33 @@
             7
         ],
         "WAR": -0.0121,
-        "WAR Rank": 158
+        "WAR Rank": 166
+    },
+    {
+        "Player": "Panthers",
+        "Player ID": "100029",
+        "Position": "DEF",
+        "Team": "Tsuga\u2019s Tuck Shop",
+        "Team Key": "470.l.205662.t.14",
+        "Manager": "Caleb",
+        "Weeks Rostered": [
+            3
+        ],
+        "WAR": -0.0121,
+        "WAR Rank": 167
+    },
+    {
+        "Player": "Bengals",
+        "Player ID": "100004",
+        "Position": "DEF",
+        "Team": "Pad D's",
+        "Team Key": "470.l.205662.t.10",
+        "Manager": "Sam",
+        "Weeks Rostered": [
+            10
+        ],
+        "WAR": -0.0121,
+        "WAR Rank": 168
     },
     {
         "Player": "Corey Kiner",
@@ -2381,22 +2551,39 @@
         "Weeks Rostered": [
             8
         ],
-        "WAR": -0.0139,
-        "WAR Rank": 159
+        "WAR": -0.0138,
+        "WAR Rank": 169
     },
     {
-        "Player": "Mike Gesicki",
-        "Player ID": "31012",
+        "Player": "Chig Okonkwo",
+        "Player ID": "34099",
         "Position": "TE",
-        "Team": "Revy\u2019s Konstruction",
-        "Team Key": "470.l.205662.t.11",
-        "Manager": "Connor",
+        "Team": "Tsuga\u2019s Tuck Shop",
+        "Team Key": "470.l.205662.t.14",
+        "Manager": "Caleb",
         "Weeks Rostered": [
+            7,
+            8,
+            9,
             10,
-            11
+            11,
+            12
         ],
-        "WAR": -0.0157,
-        "WAR Rank": 160
+        "WAR": -0.0149,
+        "WAR Rank": 170
+    },
+    {
+        "Player": "J.J. McCarthy",
+        "Player ID": "40905",
+        "Position": "QB",
+        "Team": "Ma\u00eetre Stick",
+        "Team Key": "470.l.205662.t.6",
+        "Manager": "Levi",
+        "Weeks Rostered": [
+            12
+        ],
+        "WAR": -0.0165,
+        "WAR Rank": 171
     },
     {
         "Player": "Darren Waller",
@@ -2409,7 +2596,7 @@
             4
         ],
         "WAR": -0.0169,
-        "WAR Rank": 161
+        "WAR Rank": 172
     },
     {
         "Player": "Tyler Huntley",
@@ -2421,8 +2608,8 @@
         "Weeks Rostered": [
             6
         ],
-        "WAR": -0.0191,
-        "WAR Rank": 162
+        "WAR": -0.0192,
+        "WAR Rank": 173
     },
     {
         "Player": "Jahan Dotson",
@@ -2438,7 +2625,7 @@
             10
         ],
         "WAR": -0.0211,
-        "WAR Rank": 163
+        "WAR Rank": 174
     },
     {
         "Player": "Tyjae Spears",
@@ -2456,22 +2643,8 @@
             8,
             9
         ],
-        "WAR": -0.0227,
-        "WAR Rank": 164
-    },
-    {
-        "Player": "Xavier Worthy",
-        "Player ID": "40877",
-        "Position": "WR",
-        "Team": "You gotta be Falcon kiddin me",
-        "Team Key": "470.l.205662.t.2",
-        "Manager": "DJ",
-        "Weeks Rostered": [
-            10,
-            11
-        ],
-        "WAR": -0.023,
-        "WAR Rank": 165
+        "WAR": -0.0224,
+        "WAR Rank": 175
     },
     {
         "Player": "Treylon Burks",
@@ -2484,7 +2657,21 @@
             11
         ],
         "WAR": -0.0235,
-        "WAR Rank": 166
+        "WAR Rank": 176
+    },
+    {
+        "Player": "Wil Lutz",
+        "Player ID": "29754",
+        "Position": "K",
+        "Team": "No Punts Intented",
+        "Team Key": "470.l.205662.t.7",
+        "Manager": "Josh",
+        "Weeks Rostered": [
+            11,
+            12
+        ],
+        "WAR": -0.024,
+        "WAR Rank": 177
     },
     {
         "Player": "Bengals",
@@ -2497,7 +2684,21 @@
             3
         ],
         "WAR": -0.0241,
-        "WAR Rank": 167
+        "WAR Rank": 178
+    },
+    {
+        "Player": "Lions",
+        "Player ID": "100008",
+        "Position": "DEF",
+        "Team": "You gotta be Falcon kiddin me",
+        "Team Key": "470.l.205662.t.2",
+        "Manager": "DJ",
+        "Weeks Rostered": [
+            11,
+            12
+        ],
+        "WAR": -0.0241,
+        "WAR Rank": 179
     },
     {
         "Player": "Tyler Bass",
@@ -2510,35 +2711,7 @@
             2
         ],
         "WAR": -0.0241,
-        "WAR Rank": 168
-    },
-    {
-        "Player": "Jaguars",
-        "Player ID": "100030",
-        "Position": "DEF",
-        "Team": "Pad D's",
-        "Team Key": "470.l.205662.t.10",
-        "Manager": "Sam",
-        "Weeks Rostered": [
-            11
-        ],
-        "WAR": -0.0241,
-        "WAR Rank": 169
-    },
-    {
-        "Player": "Michael Penix Jr.",
-        "Player ID": "40889",
-        "Position": "QB",
-        "Team": "Pad D's",
-        "Team Key": "470.l.205662.t.10",
-        "Manager": "Sam",
-        "Weeks Rostered": [
-            9,
-            10,
-            11
-        ],
-        "WAR": -0.0261,
-        "WAR Rank": 170
+        "WAR Rank": 180
     },
     {
         "Player": "Cyrus Allen",
@@ -2551,7 +2724,7 @@
             6
         ],
         "WAR": -0.027,
-        "WAR Rank": 171
+        "WAR Rank": 181
     },
     {
         "Player": "Jerry Jeudy",
@@ -2564,21 +2737,7 @@
             1
         ],
         "WAR": -0.0282,
-        "WAR Rank": 172
-    },
-    {
-        "Player": "Corey Kiner",
-        "Player ID": "42386",
-        "Position": "RB",
-        "Team": "Flow Brrr",
-        "Team Key": "470.l.205662.t.1",
-        "Manager": "Zach",
-        "Weeks Rostered": [
-            10,
-            11
-        ],
-        "WAR": -0.0287,
-        "WAR Rank": 173
+        "WAR Rank": 182
     },
     {
         "Player": "Malachi Fields",
@@ -2591,7 +2750,7 @@
             1
         ],
         "WAR": -0.0294,
-        "WAR Rank": 174
+        "WAR Rank": 183
     },
     {
         "Player": "Austin Ekeler",
@@ -2603,8 +2762,8 @@
         "Weeks Rostered": [
             5
         ],
-        "WAR": -0.0298,
-        "WAR Rank": 175
+        "WAR": -0.0297,
+        "WAR Rank": 184
     },
     {
         "Player": "Cade Otton",
@@ -2617,7 +2776,7 @@
             5
         ],
         "WAR": -0.03,
-        "WAR Rank": 176
+        "WAR Rank": 185
     },
     {
         "Player": "Raheim Sanders",
@@ -2632,8 +2791,8 @@
             4,
             5
         ],
-        "WAR": -0.032,
-        "WAR Rank": 177
+        "WAR": -0.0318,
+        "WAR Rank": 186
     },
     {
         "Player": "Michael Mayer",
@@ -2646,7 +2805,7 @@
             2
         ],
         "WAR": -0.0324,
-        "WAR Rank": 178
+        "WAR Rank": 187
     },
     {
         "Player": "Dalton Schultz",
@@ -2660,7 +2819,7 @@
             6
         ],
         "WAR": -0.0325,
-        "WAR Rank": 179
+        "WAR Rank": 188
     },
     {
         "Player": "Tutu Atwell",
@@ -2674,33 +2833,7 @@
             11
         ],
         "WAR": -0.034,
-        "WAR Rank": 180
-    },
-    {
-        "Player": "Devin Singletary",
-        "Player ID": "31906",
-        "Position": "RB",
-        "Team": "Big Bad Hokkkk",
-        "Team Key": "470.l.205662.t.4",
-        "Manager": "Nate",
-        "Weeks Rostered": [
-            11
-        ],
-        "WAR": -0.0344,
-        "WAR Rank": 181
-    },
-    {
-        "Player": "Cooper Kupp",
-        "Player ID": "30182",
-        "Position": "WR",
-        "Team": "Ozzy Stick",
-        "Team Key": "470.l.205662.t.9",
-        "Manager": "ben",
-        "Weeks Rostered": [
-            7
-        ],
-        "WAR": -0.0352,
-        "WAR Rank": 182
+        "WAR Rank": 189
     },
     {
         "Player": "Cairo Santos",
@@ -2714,8 +2847,34 @@
             2,
             5
         ],
-        "WAR": -0.0353,
-        "WAR Rank": 183
+        "WAR": -0.0352,
+        "WAR Rank": 190
+    },
+    {
+        "Player": "Cooper Kupp",
+        "Player ID": "30182",
+        "Position": "WR",
+        "Team": "Ozzy Stick",
+        "Team Key": "470.l.205662.t.9",
+        "Manager": "ben",
+        "Weeks Rostered": [
+            7
+        ],
+        "WAR": -0.0352,
+        "WAR Rank": 191
+    },
+    {
+        "Player": "Sean Tucker",
+        "Player ID": "40742",
+        "Position": "RB",
+        "Team": "Ma\u00eetre Stick",
+        "Team Key": "470.l.205662.t.6",
+        "Manager": "Levi",
+        "Weeks Rostered": [
+            12
+        ],
+        "WAR": -0.0354,
+        "WAR Rank": 192
     },
     {
         "Player": "Kendre Miller",
@@ -2727,8 +2886,8 @@
         "Weeks Rostered": [
             4
         ],
-        "WAR": -0.0355,
-        "WAR Rank": 184
+        "WAR": -0.0354,
+        "WAR Rank": 193
     },
     {
         "Player": "Dominic Zvada",
@@ -2742,7 +2901,7 @@
             7
         ],
         "WAR": -0.0359,
-        "WAR Rank": 185
+        "WAR Rank": 194
     },
     {
         "Player": "Buccaneers",
@@ -2754,21 +2913,8 @@
         "Weeks Rostered": [
             2
         ],
-        "WAR": -0.0361,
-        "WAR Rank": 186
-    },
-    {
-        "Player": "Eagles",
-        "Player ID": "100021",
-        "Position": "DEF",
-        "Team": "Revy\u2019s Konstruction",
-        "Team Key": "470.l.205662.t.11",
-        "Manager": "Connor",
-        "Weeks Rostered": [
-            6
-        ],
-        "WAR": -0.0361,
-        "WAR Rank": 187
+        "WAR": -0.036,
+        "WAR Rank": 195
     },
     {
         "Player": "Colts",
@@ -2780,8 +2926,21 @@
         "Weeks Rostered": [
             6
         ],
-        "WAR": -0.0361,
-        "WAR Rank": 188
+        "WAR": -0.036,
+        "WAR Rank": 196
+    },
+    {
+        "Player": "Eagles",
+        "Player ID": "100021",
+        "Position": "DEF",
+        "Team": "Revy\u2019s Konstruction",
+        "Team Key": "470.l.205662.t.11",
+        "Manager": "Connor",
+        "Weeks Rostered": [
+            6
+        ],
+        "WAR": -0.036,
+        "WAR Rank": 197
     },
     {
         "Player": "Falcons",
@@ -2793,8 +2952,22 @@
         "Weeks Rostered": [
             8
         ],
+        "WAR": -0.036,
+        "WAR Rank": 198
+    },
+    {
+        "Player": "Jaguars",
+        "Player ID": "100030",
+        "Position": "DEF",
+        "Team": "Pad D's",
+        "Team Key": "470.l.205662.t.10",
+        "Manager": "Sam",
+        "Weeks Rostered": [
+            11,
+            12
+        ],
         "WAR": -0.0361,
-        "WAR Rank": 189
+        "WAR Rank": 199
     },
     {
         "Player": "Kayshon Boutte",
@@ -2808,7 +2981,7 @@
             3
         ],
         "WAR": -0.0376,
-        "WAR Rank": 190
+        "WAR Rank": 200
     },
     {
         "Player": "AJ Dillon",
@@ -2820,8 +2993,26 @@
         "Weeks Rostered": [
             4
         ],
-        "WAR": -0.0377,
-        "WAR Rank": 191
+        "WAR": -0.0376,
+        "WAR Rank": 201
+    },
+    {
+        "Player": "Michael Mayer",
+        "Player ID": "40065",
+        "Position": "TE",
+        "Team": "Flow Brrr",
+        "Team Key": "470.l.205662.t.1",
+        "Manager": "Zach",
+        "Weeks Rostered": [
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+        ],
+        "WAR": -0.0383,
+        "WAR Rank": 202
     },
     {
         "Player": "C.J. Stroud",
@@ -2833,8 +3024,8 @@
         "Weeks Rostered": [
             3
         ],
-        "WAR": -0.0395,
-        "WAR Rank": 192
+        "WAR": -0.0396,
+        "WAR Rank": 203
     },
     {
         "Player": "Tre' Harris",
@@ -2847,7 +3038,7 @@
             5
         ],
         "WAR": -0.0398,
-        "WAR Rank": 193
+        "WAR Rank": 204
     },
     {
         "Player": "Chris Bell",
@@ -2860,7 +3051,7 @@
             1
         ],
         "WAR": -0.041,
-        "WAR Rank": 194
+        "WAR Rank": 205
     },
     {
         "Player": "Mason Taylor",
@@ -2872,8 +3063,8 @@
         "Weeks Rostered": [
             11
         ],
-        "WAR": -0.0419,
-        "WAR Rank": 195
+        "WAR": -0.042,
+        "WAR Rank": 206
     },
     {
         "Player": "Devin Singletary",
@@ -2886,8 +3077,8 @@
             9,
             10
         ],
-        "WAR": -0.0428,
-        "WAR Rank": 196
+        "WAR": -0.0427,
+        "WAR Rank": 207
     },
     {
         "Player": "Darren Waller",
@@ -2899,36 +3090,8 @@
         "Weeks Rostered": [
             10
         ],
-        "WAR": -0.0431,
-        "WAR Rank": 197
-    },
-    {
-        "Player": "Xavier Hutchinson",
-        "Player ID": "40232",
-        "Position": "WR",
-        "Team": "No Punts Intented",
-        "Team Key": "470.l.205662.t.7",
-        "Manager": "Josh",
-        "Weeks Rostered": [
-            11
-        ],
-        "WAR": -0.0433,
-        "WAR Rank": 198
-    },
-    {
-        "Player": "Sione Vaki",
-        "Player ID": "41006",
-        "Position": "RB",
-        "Team": "Supernova\u2019s Studs",
-        "Team Key": "470.l.205662.t.12",
-        "Manager": "Gavin Brodie",
-        "Weeks Rostered": [
-            9,
-            10,
-            11
-        ],
-        "WAR": -0.0434,
-        "WAR Rank": 199
+        "WAR": -0.0432,
+        "WAR Rank": 208
     },
     {
         "Player": "AJ Barner",
@@ -2941,7 +3104,33 @@
             8
         ],
         "WAR": -0.0443,
-        "WAR Rank": 200
+        "WAR Rank": 209
+    },
+    {
+        "Player": "Jaylen Wright",
+        "Player ID": "41010",
+        "Position": "RB",
+        "Team": "Ma\u00eetre Stick",
+        "Team Key": "470.l.205662.t.6",
+        "Manager": "Levi",
+        "Weeks Rostered": [
+            12
+        ],
+        "WAR": -0.0443,
+        "WAR Rank": 210
+    },
+    {
+        "Player": "Quentin Johnston",
+        "Player ID": "40051",
+        "Position": "WR",
+        "Team": "Revy\u2019s Konstruction",
+        "Team Key": "470.l.205662.t.11",
+        "Manager": "Connor",
+        "Weeks Rostered": [
+            12
+        ],
+        "WAR": -0.0444,
+        "WAR Rank": 211
     },
     {
         "Player": "Kayshon Boutte",
@@ -2954,7 +3143,7 @@
             1
         ],
         "WAR": -0.0456,
-        "WAR Rank": 201
+        "WAR Rank": 212
     },
     {
         "Player": "Devin Singletary",
@@ -2966,8 +3155,8 @@
         "Weeks Rostered": [
             2
         ],
-        "WAR": -0.0467,
-        "WAR Rank": 202
+        "WAR": -0.0465,
+        "WAR Rank": 213
     },
     {
         "Player": "Will Shipley",
@@ -2979,8 +3168,8 @@
         "Weeks Rostered": [
             11
         ],
-        "WAR": -0.0467,
-        "WAR Rank": 203
+        "WAR": -0.0465,
+        "WAR Rank": 214
     },
     {
         "Player": "Packers",
@@ -2994,8 +3183,24 @@
             3,
             4
         ],
-        "WAR": -0.047,
-        "WAR Rank": 204
+        "WAR": -0.0468,
+        "WAR Rank": 215
+    },
+    {
+        "Player": "Dalton Schultz",
+        "Player ID": "31107",
+        "Position": "TE",
+        "Team": "Ozzy Stick",
+        "Team Key": "470.l.205662.t.9",
+        "Manager": "ben",
+        "Weeks Rostered": [
+            9,
+            10,
+            11,
+            12
+        ],
+        "WAR": -0.0472,
+        "WAR Rank": 216
     },
     {
         "Player": "Trey Smack",
@@ -3009,8 +3214,47 @@
             3,
             4
         ],
-        "WAR": -0.0478,
-        "WAR Rank": 205
+        "WAR": -0.0477,
+        "WAR Rank": 217
+    },
+    {
+        "Player": "Jets",
+        "Player ID": "100020",
+        "Position": "DEF",
+        "Team": "Hunter\u2019s Hunters",
+        "Team Key": "470.l.205662.t.5",
+        "Manager": "Hunter",
+        "Weeks Rostered": [
+            7
+        ],
+        "WAR": -0.0479,
+        "WAR Rank": 218
+    },
+    {
+        "Player": "Cowboys",
+        "Player ID": "100006",
+        "Position": "DEF",
+        "Team": "Ozzy Stick",
+        "Team Key": "470.l.205662.t.9",
+        "Manager": "ben",
+        "Weeks Rostered": [
+            5
+        ],
+        "WAR": -0.0479,
+        "WAR Rank": 219
+    },
+    {
+        "Player": "Chargers",
+        "Player ID": "100024",
+        "Position": "DEF",
+        "Team": "The Sage's Playmakers",
+        "Team Key": "470.l.205662.t.13",
+        "Manager": "Josh",
+        "Weeks Rostered": [
+            11
+        ],
+        "WAR": -0.0479,
+        "WAR Rank": 220
     },
     {
         "Player": "Bills",
@@ -3022,21 +3266,8 @@
         "Weeks Rostered": [
             6
         ],
-        "WAR": -0.048,
-        "WAR Rank": 206
-    },
-    {
-        "Player": "Dominic Zvada",
-        "Player ID": "43171",
-        "Position": "K",
-        "Team": "Pad D's",
-        "Team Key": "470.l.205662.t.10",
-        "Manager": "Sam",
-        "Weeks Rostered": [
-            10
-        ],
-        "WAR": -0.048,
-        "WAR Rank": 207
+        "WAR": -0.0479,
+        "WAR Rank": 221
     },
     {
         "Player": "Trey Smack",
@@ -3049,46 +3280,20 @@
             8
         ],
         "WAR": -0.048,
-        "WAR Rank": 208
+        "WAR Rank": 222
     },
     {
-        "Player": "Chargers",
-        "Player ID": "100024",
-        "Position": "DEF",
-        "Team": "The Sage's Playmakers",
-        "Team Key": "470.l.205662.t.13",
-        "Manager": "Josh",
+        "Player": "Dominic Zvada",
+        "Player ID": "43171",
+        "Position": "K",
+        "Team": "Pad D's",
+        "Team Key": "470.l.205662.t.10",
+        "Manager": "Sam",
         "Weeks Rostered": [
-            11
+            10
         ],
         "WAR": -0.048,
-        "WAR Rank": 209
-    },
-    {
-        "Player": "Jets",
-        "Player ID": "100020",
-        "Position": "DEF",
-        "Team": "Hunter\u2019s Hunters",
-        "Team Key": "470.l.205662.t.5",
-        "Manager": "Hunter",
-        "Weeks Rostered": [
-            7
-        ],
-        "WAR": -0.048,
-        "WAR Rank": 210
-    },
-    {
-        "Player": "Cowboys",
-        "Player ID": "100006",
-        "Position": "DEF",
-        "Team": "Ozzy Stick",
-        "Team Key": "470.l.205662.t.9",
-        "Manager": "ben",
-        "Weeks Rostered": [
-            5
-        ],
-        "WAR": -0.048,
-        "WAR Rank": 211
+        "WAR Rank": 223
     },
     {
         "Player": "Jaylen Wright",
@@ -3100,8 +3305,8 @@
         "Weeks Rostered": [
             4
         ],
-        "WAR": -0.0489,
-        "WAR Rank": 212
+        "WAR": -0.0487,
+        "WAR Rank": 224
     },
     {
         "Player": "Emari Demercado",
@@ -3113,8 +3318,8 @@
         "Weeks Rostered": [
             1
         ],
-        "WAR": -0.0489,
-        "WAR Rank": 213
+        "WAR": -0.0487,
+        "WAR Rank": 225
     },
     {
         "Player": "Darius Cooper",
@@ -3126,8 +3331,8 @@
         "Weeks Rostered": [
             7
         ],
-        "WAR": -0.0502,
-        "WAR Rank": 214
+        "WAR": -0.0501,
+        "WAR Rank": 226
     },
     {
         "Player": "Kalif Raymond",
@@ -3140,7 +3345,7 @@
             4
         ],
         "WAR": -0.0513,
-        "WAR Rank": 215
+        "WAR Rank": 227
     },
     {
         "Player": "Keaton Mitchell",
@@ -3152,8 +3357,8 @@
         "Weeks Rostered": [
             10
         ],
-        "WAR": -0.0522,
-        "WAR Rank": 216
+        "WAR": -0.052,
+        "WAR Rank": 228
     },
     {
         "Player": "Konata Mumpfield",
@@ -3166,20 +3371,22 @@
             7
         ],
         "WAR": -0.0524,
-        "WAR Rank": 217
+        "WAR Rank": 229
     },
     {
-        "Player": "Kalif Raymond",
-        "Player ID": "29631",
-        "Position": "WR",
-        "Team": "Pad D's",
-        "Team Key": "470.l.205662.t.10",
-        "Manager": "Sam",
+        "Player": "Corey Kiner",
+        "Player ID": "42386",
+        "Position": "RB",
+        "Team": "Flow Brrr",
+        "Team Key": "470.l.205662.t.1",
+        "Manager": "Zach",
         "Weeks Rostered": [
-            11
+            10,
+            11,
+            12
         ],
-        "WAR": -0.0536,
-        "WAR Rank": 218
+        "WAR": -0.0538,
+        "WAR Rank": 230
     },
     {
         "Player": "Najee Harris",
@@ -3191,8 +3398,8 @@
         "Weeks Rostered": [
             6
         ],
-        "WAR": -0.0544,
-        "WAR Rank": 219
+        "WAR": -0.0542,
+        "WAR Rank": 231
     },
     {
         "Player": "Brandin Cooks",
@@ -3205,7 +3412,7 @@
             6
         ],
         "WAR": -0.0547,
-        "WAR Rank": 220
+        "WAR Rank": 232
     },
     {
         "Player": "Gunnar Helm",
@@ -3218,7 +3425,7 @@
             11
         ],
         "WAR": -0.055,
-        "WAR Rank": 221
+        "WAR Rank": 233
     },
     {
         "Player": "AJ Barner",
@@ -3231,7 +3438,20 @@
             1
         ],
         "WAR": -0.0562,
-        "WAR Rank": 222
+        "WAR Rank": 234
+    },
+    {
+        "Player": "Isaiah Davis",
+        "Player ID": "41031",
+        "Position": "RB",
+        "Team": "Girder\u2019s 6 Cookies",
+        "Team Key": "470.l.205662.t.3",
+        "Manager": "Sam",
+        "Weeks Rostered": [
+            4
+        ],
+        "WAR": -0.0564,
+        "WAR Rank": 235
     },
     {
         "Player": "Tank Bigsby",
@@ -3245,21 +3465,8 @@
             8,
             9
         ],
-        "WAR": -0.0566,
-        "WAR Rank": 223
-    },
-    {
-        "Player": "Isaiah Davis",
-        "Player ID": "41031",
-        "Position": "RB",
-        "Team": "Girder\u2019s 6 Cookies",
-        "Team Key": "470.l.205662.t.3",
-        "Manager": "Sam",
-        "Weeks Rostered": [
-            4
-        ],
-        "WAR": -0.0566,
-        "WAR Rank": 224
+        "WAR": -0.0564,
+        "WAR Rank": 236
     },
     {
         "Player": "Kaleb Johnson",
@@ -3271,8 +3478,22 @@
         "Weeks Rostered": [
             1
         ],
-        "WAR": -0.0566,
-        "WAR Rank": 225
+        "WAR": -0.0564,
+        "WAR Rank": 237
+    },
+    {
+        "Player": "Devin Singletary",
+        "Player ID": "31906",
+        "Position": "RB",
+        "Team": "Big Bad Hokkkk",
+        "Team Key": "470.l.205662.t.4",
+        "Manager": "Nate",
+        "Weeks Rostered": [
+            11,
+            12
+        ],
+        "WAR": -0.0583,
+        "WAR Rank": 238
     },
     {
         "Player": "Brevyn Spann-Ford",
@@ -3285,7 +3506,7 @@
             7
         ],
         "WAR": -0.0585,
-        "WAR Rank": 226
+        "WAR Rank": 239
     },
     {
         "Player": "Nick Folk",
@@ -3300,7 +3521,7 @@
             9
         ],
         "WAR": -0.059,
-        "WAR Rank": 227
+        "WAR Rank": 240
     },
     {
         "Player": "Titans",
@@ -3312,22 +3533,37 @@
         "Weeks Rostered": [
             1
         ],
-        "WAR": -0.0598,
-        "WAR Rank": 228
+        "WAR": -0.0597,
+        "WAR Rank": 241
     },
     {
-        "Player": "Buccaneers",
-        "Player ID": "100027",
-        "Position": "DEF",
-        "Team": "The Sage's Playmakers",
-        "Team Key": "470.l.205662.t.13",
-        "Manager": "Josh",
+        "Player": "Chase McLaughlin",
+        "Player ID": "32417",
+        "Position": "K",
+        "Team": "Tsuga\u2019s Tuck Shop",
+        "Team Key": "470.l.205662.t.14",
+        "Manager": "Caleb",
         "Weeks Rostered": [
-            10,
-            11
+            12
         ],
         "WAR": -0.0598,
-        "WAR Rank": 229
+        "WAR Rank": 242
+    },
+    {
+        "Player": "Sione Vaki",
+        "Player ID": "41006",
+        "Position": "RB",
+        "Team": "Supernova\u2019s Studs",
+        "Team Key": "470.l.205662.t.12",
+        "Manager": "Gavin Brodie",
+        "Weeks Rostered": [
+            9,
+            10,
+            11,
+            12
+        ],
+        "WAR": -0.0605,
+        "WAR Rank": 243
     },
     {
         "Player": "Kendrick Bourne",
@@ -3343,8 +3579,8 @@
             8,
             9
         ],
-        "WAR": -0.0611,
-        "WAR Rank": 230
+        "WAR": -0.061,
+        "WAR Rank": 244
     },
     {
         "Player": "Jaylin Noel",
@@ -3357,7 +3593,7 @@
             7
         ],
         "WAR": -0.0615,
-        "WAR Rank": 231
+        "WAR Rank": 245
     },
     {
         "Player": "Tommy Tremble",
@@ -3369,8 +3605,21 @@
         "Weeks Rostered": [
             11
         ],
-        "WAR": -0.062,
-        "WAR Rank": 232
+        "WAR": -0.0621,
+        "WAR Rank": 246
+    },
+    {
+        "Player": "John Metchie III",
+        "Player ID": "33999",
+        "Position": "WR",
+        "Team": "The Sage's Playmakers",
+        "Team Key": "470.l.205662.t.13",
+        "Manager": "Josh",
+        "Weeks Rostered": [
+            12
+        ],
+        "WAR": -0.0638,
+        "WAR Rank": 247
     },
     {
         "Player": "Mike Gesicki",
@@ -3383,8 +3632,21 @@
             5,
             9
         ],
-        "WAR": -0.0657,
-        "WAR Rank": 233
+        "WAR": -0.0658,
+        "WAR Rank": 248
+    },
+    {
+        "Player": "Jack Bech",
+        "Player ID": "41843",
+        "Position": "WR",
+        "Team": "Supernova\u2019s Studs",
+        "Team Key": "470.l.205662.t.12",
+        "Manager": "Gavin Brodie",
+        "Weeks Rostered": [
+            12
+        ],
+        "WAR": -0.066,
+        "WAR Rank": 249
     },
     {
         "Player": "DeMario Douglas",
@@ -3398,7 +3660,7 @@
             4
         ],
         "WAR": -0.0668,
-        "WAR Rank": 234
+        "WAR Rank": 250
     },
     {
         "Player": "Dohnte Meyers",
@@ -3411,7 +3673,7 @@
             11
         ],
         "WAR": -0.0672,
-        "WAR Rank": 235
+        "WAR Rank": 251
     },
     {
         "Player": "George Holani",
@@ -3430,8 +3692,8 @@
             8,
             9
         ],
-        "WAR": -0.0694,
-        "WAR Rank": 236
+        "WAR": -0.0691,
+        "WAR Rank": 252
     },
     {
         "Player": "Emmett Johnson",
@@ -3447,8 +3709,36 @@
             5,
             6
         ],
-        "WAR": -0.0732,
-        "WAR Rank": 237
+        "WAR": -0.073,
+        "WAR Rank": 253
+    },
+    {
+        "Player": "Darren Waller",
+        "Player ID": "28592",
+        "Position": "TE",
+        "Team": "Omaha Beach Real Estate",
+        "Team Key": "470.l.205662.t.8",
+        "Manager": "Andrew",
+        "Weeks Rostered": [
+            11,
+            12
+        ],
+        "WAR": -0.0764,
+        "WAR Rank": 254
+    },
+    {
+        "Player": "Kalif Raymond",
+        "Player ID": "29631",
+        "Position": "WR",
+        "Team": "Pad D's",
+        "Team Key": "470.l.205662.t.10",
+        "Manager": "Sam",
+        "Weeks Rostered": [
+            11,
+            12
+        ],
+        "WAR": -0.0771,
+        "WAR Rank": 255
     },
     {
         "Player": "Dontayvion Wicks",
@@ -3463,20 +3753,7 @@
             9
         ],
         "WAR": -0.0806,
-        "WAR Rank": 238
-    },
-    {
-        "Player": "Courtland Sutton",
-        "Player ID": "31010",
-        "Position": "WR",
-        "Team": "Pad D's",
-        "Team Key": "470.l.205662.t.10",
-        "Manager": "Sam",
-        "Weeks Rostered": [
-            11
-        ],
-        "WAR": -0.0806,
-        "WAR Rank": 239
+        "WAR Rank": 256
     },
     {
         "Player": "Ted Hurst III",
@@ -3489,7 +3766,20 @@
             7
         ],
         "WAR": -0.0806,
-        "WAR Rank": 240
+        "WAR Rank": 257
+    },
+    {
+        "Player": "Rashod Bateman",
+        "Player ID": "33415",
+        "Position": "WR",
+        "Team": "Ozzy Stick",
+        "Team Key": "470.l.205662.t.9",
+        "Manager": "ben",
+        "Weeks Rostered": [
+            12
+        ],
+        "WAR": -0.0806,
+        "WAR Rank": 258
     },
     {
         "Player": "Chris Brooks",
@@ -3503,8 +3793,8 @@
             2,
             3
         ],
-        "WAR": -0.0814,
-        "WAR Rank": 241
+        "WAR": -0.0811,
+        "WAR Rank": 259
     },
     {
         "Player": "Oronde Gadsden",
@@ -3517,23 +3807,39 @@
             3,
             4
         ],
-        "WAR": -0.0849,
-        "WAR Rank": 242
+        "WAR": -0.085,
+        "WAR Rank": 260
     },
     {
-        "Player": "Dalton Schultz",
-        "Player ID": "31107",
+        "Player": "Mike Gesicki",
+        "Player ID": "31012",
         "Position": "TE",
-        "Team": "Ozzy Stick",
-        "Team Key": "470.l.205662.t.9",
-        "Manager": "ben",
+        "Team": "Revy\u2019s Konstruction",
+        "Team Key": "470.l.205662.t.11",
+        "Manager": "Connor",
+        "Weeks Rostered": [
+            10,
+            11,
+            12
+        ],
+        "WAR": -0.086,
+        "WAR Rank": 261
+    },
+    {
+        "Player": "Michael Penix Jr.",
+        "Player ID": "40889",
+        "Position": "QB",
+        "Team": "Pad D's",
+        "Team Key": "470.l.205662.t.10",
+        "Manager": "Sam",
         "Weeks Rostered": [
             9,
             10,
-            11
+            11,
+            12
         ],
-        "WAR": -0.0907,
-        "WAR Rank": 243
+        "WAR": -0.0889,
+        "WAR Rank": 262
     },
     {
         "Player": "Darren Waller",
@@ -3546,7 +3852,34 @@
             6
         ],
         "WAR": -0.0946,
-        "WAR Rank": 244
+        "WAR Rank": 263
+    },
+    {
+        "Player": "Evan Engram",
+        "Player ID": "30136",
+        "Position": "TE",
+        "Team": "Omaha Beach Real Estate",
+        "Team Key": "470.l.205662.t.8",
+        "Manager": "Andrew",
+        "Weeks Rostered": [
+            12
+        ],
+        "WAR": -0.0946,
+        "WAR Rank": 264
+    },
+    {
+        "Player": "Xavier Hutchinson",
+        "Player ID": "40232",
+        "Position": "WR",
+        "Team": "No Punts Intented",
+        "Team Key": "470.l.205662.t.7",
+        "Manager": "Josh",
+        "Weeks Rostered": [
+            11,
+            12
+        ],
+        "WAR": -0.1002,
+        "WAR Rank": 265
     },
     {
         "Player": "Tyler Higbee",
@@ -3560,23 +3893,22 @@
             7
         ],
         "WAR": -0.1005,
-        "WAR Rank": 245
+        "WAR Rank": 266
     },
     {
-        "Player": "Tyler Higbee",
-        "Player ID": "29344",
-        "Position": "TE",
-        "Team": "No Punts Intented",
-        "Team Key": "470.l.205662.t.7",
-        "Manager": "Josh",
+        "Player": "Xavier Worthy",
+        "Player ID": "40877",
+        "Position": "WR",
+        "Team": "You gotta be Falcon kiddin me",
+        "Team Key": "470.l.205662.t.2",
+        "Manager": "DJ",
         "Weeks Rostered": [
-            8,
-            9,
             10,
-            11
+            11,
+            12
         ],
-        "WAR": -0.102,
-        "WAR Rank": 246
+        "WAR": -0.1036,
+        "WAR Rank": 267
     },
     {
         "Player": "Cam Ward",
@@ -3588,8 +3920,8 @@
         "Weeks Rostered": [
             5
         ],
-        "WAR": -0.1048,
-        "WAR Rank": 247
+        "WAR": -0.1051,
+        "WAR Rank": 268
     },
     {
         "Player": "Roschon Johnson",
@@ -3604,8 +3936,8 @@
             9,
             10
         ],
-        "WAR": -0.1127,
-        "WAR Rank": 248
+        "WAR": -0.1123,
+        "WAR Rank": 269
     },
     {
         "Player": "Panthers",
@@ -3618,8 +3950,67 @@
             6,
             7
         ],
-        "WAR": -0.1184,
-        "WAR Rank": 249
+        "WAR": -0.1182,
+        "WAR Rank": 270
+    },
+    {
+        "Player": "Buccaneers",
+        "Player ID": "100027",
+        "Position": "DEF",
+        "Team": "The Sage's Playmakers",
+        "Team Key": "470.l.205662.t.13",
+        "Manager": "Josh",
+        "Weeks Rostered": [
+            10,
+            11,
+            12
+        ],
+        "WAR": -0.1195,
+        "WAR Rank": 271
+    },
+    {
+        "Player": "Mason Taylor",
+        "Player ID": "41827",
+        "Position": "TE",
+        "Team": "Girder\u2019s 6 Cookies",
+        "Team Key": "470.l.205662.t.3",
+        "Manager": "Sam",
+        "Weeks Rostered": [
+            8,
+            9,
+            10
+        ],
+        "WAR": -0.1315,
+        "WAR Rank": 272
+    },
+    {
+        "Player": "Courtland Sutton",
+        "Player ID": "31010",
+        "Position": "WR",
+        "Team": "Pad D's",
+        "Team Key": "470.l.205662.t.10",
+        "Manager": "Sam",
+        "Weeks Rostered": [
+            11,
+            12
+        ],
+        "WAR": -0.1455,
+        "WAR Rank": 273
+    },
+    {
+        "Player": "Greg Dulcich",
+        "Player ID": "34036",
+        "Position": "TE",
+        "Team": "Big Bad Hokkkk",
+        "Team Key": "470.l.205662.t.4",
+        "Manager": "Nate",
+        "Weeks Rostered": [
+            8,
+            9,
+            10
+        ],
+        "WAR": -0.146,
+        "WAR Rank": 274
     },
     {
         "Player": "Mike Washington Jr.",
@@ -3636,60 +4027,11 @@
             8,
             9,
             10,
-            11
+            11,
+            12
         ],
-        "WAR": -0.1209,
-        "WAR Rank": 250
-    },
-    {
-        "Player": "Mason Taylor",
-        "Player ID": "41827",
-        "Position": "TE",
-        "Team": "Girder\u2019s 6 Cookies",
-        "Team Key": "470.l.205662.t.3",
-        "Manager": "Sam",
-        "Weeks Rostered": [
-            8,
-            9,
-            10
-        ],
-        "WAR": -0.1315,
-        "WAR Rank": 251
-    },
-    {
-        "Player": "Ja'Kobi Lane",
-        "Player ID": "42702",
-        "Position": "WR",
-        "Team": "Flow Brrr",
-        "Team Key": "470.l.205662.t.1",
-        "Manager": "Zach",
-        "Weeks Rostered": [
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
-            7,
-            11
-        ],
-        "WAR": -0.1434,
-        "WAR Rank": 252
-    },
-    {
-        "Player": "Greg Dulcich",
-        "Player ID": "34036",
-        "Position": "TE",
-        "Team": "Big Bad Hokkkk",
-        "Team Key": "470.l.205662.t.4",
-        "Manager": "Nate",
-        "Weeks Rostered": [
-            8,
-            9,
-            10
-        ],
-        "WAR": -0.1459,
-        "WAR Rank": 253
+        "WAR": -0.1558,
+        "WAR Rank": 275
     },
     {
         "Player": "Kalif Raymond",
@@ -3704,7 +4046,7 @@
             7
         ],
         "WAR": -0.1602,
-        "WAR Rank": 254
+        "WAR Rank": 276
     },
     {
         "Player": "Reggie Virgil",
@@ -3718,24 +4060,7 @@
             11
         ],
         "WAR": -0.1612,
-        "WAR Rank": 255
-    },
-    {
-        "Player": "Michael Mayer",
-        "Player ID": "40065",
-        "Position": "TE",
-        "Team": "Flow Brrr",
-        "Team Key": "470.l.205662.t.1",
-        "Manager": "Zach",
-        "Weeks Rostered": [
-            7,
-            8,
-            9,
-            10,
-            11
-        ],
-        "WAR": -0.1621,
-        "WAR Rank": 256
+        "WAR Rank": 277
     },
     {
         "Player": "Terrance Ferguson",
@@ -3752,7 +4077,24 @@
             10
         ],
         "WAR": -0.1672,
-        "WAR Rank": 257
+        "WAR Rank": 278
+    },
+    {
+        "Player": "Tyler Higbee",
+        "Player ID": "29344",
+        "Position": "TE",
+        "Team": "No Punts Intented",
+        "Team Key": "470.l.205662.t.7",
+        "Manager": "Josh",
+        "Weeks Rostered": [
+            8,
+            9,
+            10,
+            11,
+            12
+        ],
+        "WAR": -0.1688,
+        "WAR Rank": 279
     },
     {
         "Player": "Keon Coleman",
@@ -3768,7 +4110,7 @@
             11
         ],
         "WAR": -0.1876,
-        "WAR Rank": 258
+        "WAR Rank": 280
     },
     {
         "Player": "Malik Willis",
@@ -3782,8 +4124,8 @@
             3,
             9
         ],
-        "WAR": -0.1954,
-        "WAR Rank": 259
+        "WAR": -0.196,
+        "WAR Rank": 281
     },
     {
         "Player": "Kyler Murray",
@@ -3797,8 +4139,29 @@
             2,
             3
         ],
-        "WAR": -0.2052,
-        "WAR Rank": 260
+        "WAR": -0.2059,
+        "WAR Rank": 282
+    },
+    {
+        "Player": "Ja'Kobi Lane",
+        "Player ID": "42702",
+        "Position": "WR",
+        "Team": "Flow Brrr",
+        "Team Key": "470.l.205662.t.1",
+        "Manager": "Zach",
+        "Weeks Rostered": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            11,
+            12
+        ],
+        "WAR": -0.2239,
+        "WAR Rank": 283
     },
     {
         "Player": "Jacoby Brissett",
@@ -3815,9 +4178,10 @@
             8,
             9,
             10,
-            11
+            11,
+            12
         ],
-        "WAR": -0.2684,
-        "WAR Rank": 261
+        "WAR": -0.2765,
+        "WAR Rank": 284
     }
 ]
