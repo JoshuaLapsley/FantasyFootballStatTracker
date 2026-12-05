@@ -1,0 +1,943 @@
+{
+  "year": 2026,
+  "trades": [
+    {
+      "transaction_id": "134",
+      "date": "2026-09-29T08:20:43+00:00",
+      "players": [
+        {
+          "name": "Denzel Boston",
+          "position": "WR",
+          "from_team": "The Sage's Playmakers",
+          "to_team": "Girder’s 6 Cookies"
+        },
+        {
+          "name": "Matthew Golden",
+          "position": "WR",
+          "from_team": "Girder’s 6 Cookies",
+          "to_team": "The Sage's Playmakers"
+        }
+      ],
+      "managers": [
+        {
+          "team": "The Sage's Playmakers",
+          "weekly_points_gained": [
+            {
+              "week": 4,
+              "points_gained": 6.9
+            },
+            {
+              "week": 5,
+              "points_gained": 12.6
+            },
+            {
+              "week": 6,
+              "points_gained": 13.7
+            },
+            {
+              "week": 7,
+              "points_gained": 0.0
+            },
+            {
+              "week": 8,
+              "points_gained": 6.0
+            },
+            {
+              "week": 9,
+              "points_gained": 27.0
+            },
+            {
+              "week": 10,
+              "points_gained": 9.4
+            },
+            {
+              "week": 11,
+              "points_gained": 0.0
+            },
+            {
+              "week": 12,
+              "points_gained": -5.4
+            }
+          ],
+          "net_points_gained": 70.2,
+          "avg_points_gained_per_week": 7.8
+        },
+        {
+          "team": "Girder’s 6 Cookies",
+          "weekly_points_gained": [
+            {
+              "week": 4,
+              "points_gained": 1.2
+            },
+            {
+              "week": 5,
+              "points_gained": -6.7
+            },
+            {
+              "week": 6,
+              "points_gained": -19.9
+            },
+            {
+              "week": 7,
+              "points_gained": -5.8
+            },
+            {
+              "week": 8,
+              "points_gained": -11.2
+            },
+            {
+              "week": 9,
+              "points_gained": -16.6
+            },
+            {
+              "week": 10,
+              "points_gained": -9.4
+            },
+            {
+              "week": 11,
+              "points_gained": 0.0
+            },
+            {
+              "week": 12,
+              "points_gained": 10.6
+            }
+          ],
+          "net_points_gained": -57.8,
+          "avg_points_gained_per_week": -6.42
+        }
+      ]
+    },
+    {
+      "transaction_id": "137",
+      "date": "2026-09-30T08:38:08+00:00",
+      "players": [
+        {
+          "name": "Stefon Diggs",
+          "position": "WR",
+          "from_team": "The Sage's Playmakers",
+          "to_team": "Ozzy Stick"
+        },
+        {
+          "name": "Braelon Allen",
+          "position": "RB",
+          "from_team": "Ozzy Stick",
+          "to_team": "The Sage's Playmakers"
+        }
+      ],
+      "managers": [
+        {
+          "team": "The Sage's Playmakers",
+          "weekly_points_gained": [
+            {
+              "week": 4,
+              "points_gained": -15.1
+            },
+            {
+              "week": 5,
+              "points_gained": 13.6
+            },
+            {
+              "week": 6,
+              "points_gained": 7.4
+            },
+            {
+              "week": 7,
+              "points_gained": -0.7
+            },
+            {
+              "week": 8,
+              "points_gained": 10.5
+            },
+            {
+              "week": 9,
+              "points_gained": -4.9
+            },
+            {
+              "week": 10,
+              "points_gained": -11.7
+            },
+            {
+              "week": 11,
+              "points_gained": 5.0
+            },
+            {
+              "week": 12,
+              "points_gained": 18.0
+            }
+          ],
+          "net_points_gained": 22.1,
+          "avg_points_gained_per_week": 2.46
+        },
+        {
+          "team": "Ozzy Stick",
+          "weekly_points_gained": [
+            {
+              "week": 4,
+              "points_gained": 0.0
+            },
+            {
+              "week": 5,
+              "points_gained": -16.0
+            },
+            {
+              "week": 6,
+              "points_gained": 0.0
+            },
+            {
+              "week": 7,
+              "points_gained": -11.4
+            },
+            {
+              "week": 8,
+              "points_gained": 4.6
+            },
+            {
+              "week": 9,
+              "points_gained": 0.0
+            },
+            {
+              "week": 10,
+              "points_gained": 23.1
+            },
+            {
+              "week": 11,
+              "points_gained": -0.9
+            },
+            {
+              "week": 12,
+              "points_gained": 0.5
+            }
+          ],
+          "net_points_gained": -0.1,
+          "avg_points_gained_per_week": -0.01
+        }
+      ]
+    },
+    {
+      "transaction_id": "169",
+      "date": "2026-10-04T07:24:22+00:00",
+      "players": [
+        {
+          "name": "Ja'Marr Chase",
+          "position": "WR",
+          "from_team": "Girder’s 6 Cookies",
+          "to_team": "Big Bad Hokkkk"
+        },
+        {
+          "name": "Breece Hall",
+          "position": "RB",
+          "from_team": "Girder’s 6 Cookies",
+          "to_team": "Big Bad Hokkkk"
+        },
+        {
+          "name": "Chuba Hubbard",
+          "position": "RB",
+          "from_team": "Big Bad Hokkkk",
+          "to_team": "Girder’s 6 Cookies"
+        },
+        {
+          "name": "Zay Flowers",
+          "position": "WR",
+          "from_team": "Big Bad Hokkkk",
+          "to_team": "Girder’s 6 Cookies"
+        }
+      ],
+      "managers": [
+        {
+          "team": "Girder’s 6 Cookies",
+          "weekly_points_gained": [
+            {
+              "week": 4,
+              "points_gained": 46.0
+            },
+            {
+              "week": 5,
+              "points_gained": -5.1
+            },
+            {
+              "week": 6,
+              "points_gained": 12.8
+            },
+            {
+              "week": 7,
+              "points_gained": 12.1
+            },
+            {
+              "week": 8,
+              "points_gained": -17.8
+            },
+            {
+              "week": 9,
+              "points_gained": -24.3
+            },
+            {
+              "week": 10,
+              "points_gained": -3.3
+            },
+            {
+              "week": 11,
+              "points_gained": 15.3
+            },
+            {
+              "week": 12,
+              "points_gained": 61.2
+            }
+          ],
+          "net_points_gained": 96.9,
+          "avg_points_gained_per_week": 10.77
+        },
+        {
+          "team": "Big Bad Hokkkk",
+          "weekly_points_gained": [
+            {
+              "week": 4,
+              "points_gained": -33.0
+            },
+            {
+              "week": 5,
+              "points_gained": 5.1
+            },
+            {
+              "week": 6,
+              "points_gained": -21.5
+            },
+            {
+              "week": 7,
+              "points_gained": 2.9
+            },
+            {
+              "week": 8,
+              "points_gained": 13.1
+            },
+            {
+              "week": 9,
+              "points_gained": 24.3
+            },
+            {
+              "week": 10,
+              "points_gained": 3.3
+            },
+            {
+              "week": 11,
+              "points_gained": -15.3
+            },
+            {
+              "week": 12,
+              "points_gained": -61.2
+            }
+          ],
+          "net_points_gained": -82.3,
+          "avg_points_gained_per_week": -9.14
+        }
+      ]
+    },
+    {
+      "transaction_id": "212",
+      "date": "2026-10-12T07:47:47+00:00",
+      "players": [
+        {
+          "name": "Devaughn Vele",
+          "position": "WR",
+          "from_team": "Supernova’s Studs",
+          "to_team": "Flow Brrr"
+        },
+        {
+          "name": "Jared Goff",
+          "position": "QB",
+          "from_team": "Flow Brrr",
+          "to_team": "Supernova’s Studs"
+        }
+      ],
+      "managers": [
+        {
+          "team": "Supernova’s Studs",
+          "weekly_points_gained": [
+            {
+              "week": 6,
+              "points_gained": -0.3
+            },
+            {
+              "week": 7,
+              "points_gained": -6.86
+            },
+            {
+              "week": 8,
+              "points_gained": 0.0
+            },
+            {
+              "week": 9,
+              "points_gained": 6.3
+            },
+            {
+              "week": 10,
+              "points_gained": 7.42
+            },
+            {
+              "week": 11,
+              "points_gained": 5.36
+            },
+            {
+              "week": 12,
+              "points_gained": -0.22
+            }
+          ],
+          "net_points_gained": 11.7,
+          "avg_points_gained_per_week": 1.67
+        },
+        {
+          "team": "Flow Brrr",
+          "weekly_points_gained": [
+            {
+              "week": 6,
+              "points_gained": -9.0
+            },
+            {
+              "week": 7,
+              "points_gained": 19.26
+            },
+            {
+              "week": 8,
+              "points_gained": 0.0
+            },
+            {
+              "week": 9,
+              "points_gained": -4.3
+            },
+            {
+              "week": 10,
+              "points_gained": -7.7
+            },
+            {
+              "week": 11,
+              "points_gained": 0.0
+            },
+            {
+              "week": 12,
+              "points_gained": 0.0
+            }
+          ],
+          "net_points_gained": -1.74,
+          "avg_points_gained_per_week": -0.25
+        }
+      ]
+    },
+    {
+      "transaction_id": "244",
+      "date": "2026-10-16T07:49:29+00:00",
+      "players": [
+        {
+          "name": "Jalen Coker",
+          "position": "WR",
+          "from_team": "The Sage's Playmakers",
+          "to_team": "Supernova’s Studs"
+        },
+        {
+          "name": "Eddy Pineiro",
+          "position": "K",
+          "from_team": "The Sage's Playmakers",
+          "to_team": "Supernova’s Studs"
+        },
+        {
+          "name": "Ollie Gordon II",
+          "position": "RB",
+          "from_team": "Supernova’s Studs",
+          "to_team": "The Sage's Playmakers"
+        },
+        {
+          "name": "Brandon Aubrey",
+          "position": "K",
+          "from_team": "Supernova’s Studs",
+          "to_team": "The Sage's Playmakers"
+        }
+      ],
+      "managers": [
+        {
+          "team": "The Sage's Playmakers",
+          "weekly_points_gained": [
+            {
+              "week": 6,
+              "points_gained": -13.5
+            },
+            {
+              "week": 7,
+              "points_gained": 28.4
+            },
+            {
+              "week": 8,
+              "points_gained": 9.3
+            },
+            {
+              "week": 9,
+              "points_gained": -3.2
+            },
+            {
+              "week": 10,
+              "points_gained": 27.9
+            },
+            {
+              "week": 11,
+              "points_gained": 2.5
+            },
+            {
+              "week": 12,
+              "points_gained": -8.9
+            }
+          ],
+          "net_points_gained": 42.5,
+          "avg_points_gained_per_week": 6.07
+        },
+        {
+          "team": "Supernova’s Studs",
+          "weekly_points_gained": [
+            {
+              "week": 6,
+              "points_gained": 9.0
+            },
+            {
+              "week": 7,
+              "points_gained": -28.4
+            },
+            {
+              "week": 8,
+              "points_gained": -1.3
+            },
+            {
+              "week": 9,
+              "points_gained": -1.8
+            },
+            {
+              "week": 10,
+              "points_gained": -21.8
+            },
+            {
+              "week": 11,
+              "points_gained": -2.0
+            },
+            {
+              "week": 12,
+              "points_gained": 17.6
+            }
+          ],
+          "net_points_gained": -28.7,
+          "avg_points_gained_per_week": -4.1
+        }
+      ]
+    },
+    {
+      "transaction_id": "304",
+      "date": "2026-10-24T07:54:18+00:00",
+      "players": [
+        {
+          "name": "TreVeyon Henderson",
+          "position": "RB",
+          "from_team": "Maître Stick",
+          "to_team": "Tsuga’s Tuck Shop"
+        },
+        {
+          "name": "KC Concepcion Jr.",
+          "position": "WR",
+          "from_team": "Tsuga’s Tuck Shop",
+          "to_team": "Maître Stick"
+        }
+      ],
+      "managers": [
+        {
+          "team": "Maître Stick",
+          "weekly_points_gained": [
+            {
+              "week": 7,
+              "points_gained": 15.2
+            },
+            {
+              "week": 8,
+              "points_gained": 0.0
+            },
+            {
+              "week": 9,
+              "points_gained": 0.0
+            },
+            {
+              "week": 10,
+              "points_gained": 0.0
+            },
+            {
+              "week": 11,
+              "points_gained": 0.0
+            },
+            {
+              "week": 12,
+              "points_gained": 0.0
+            }
+          ],
+          "net_points_gained": 15.2,
+          "avg_points_gained_per_week": 2.53
+        },
+        {
+          "team": "Tsuga’s Tuck Shop",
+          "weekly_points_gained": [
+            {
+              "week": 7,
+              "points_gained": -19.6
+            },
+            {
+              "week": 8,
+              "points_gained": 0.0
+            },
+            {
+              "week": 9,
+              "points_gained": 0.0
+            },
+            {
+              "week": 10,
+              "points_gained": 7.3
+            },
+            {
+              "week": 11,
+              "points_gained": 0.0
+            },
+            {
+              "week": 12,
+              "points_gained": 0.0
+            }
+          ],
+          "net_points_gained": -12.3,
+          "avg_points_gained_per_week": -2.05
+        }
+      ]
+    },
+    {
+      "transaction_id": "350",
+      "date": "2026-10-30T07:58:17+00:00",
+      "players": [
+        {
+          "name": "KC Concepcion Jr.",
+          "position": "WR",
+          "from_team": "Maître Stick",
+          "to_team": "Revy’s Konstruction"
+        },
+        {
+          "name": "Harold Fannin Jr.",
+          "position": "TE",
+          "from_team": "Revy’s Konstruction",
+          "to_team": "Maître Stick"
+        }
+      ],
+      "managers": [
+        {
+          "team": "Maître Stick",
+          "weekly_points_gained": [
+            {
+              "week": 8,
+              "points_gained": 13.1
+            },
+            {
+              "week": 9,
+              "points_gained": 4.2
+            },
+            {
+              "week": 10,
+              "points_gained": 8.1
+            },
+            {
+              "week": 11,
+              "points_gained": 0.0
+            },
+            {
+              "week": 12,
+              "points_gained": 2.9
+            }
+          ],
+          "net_points_gained": 28.3,
+          "avg_points_gained_per_week": 5.66
+        },
+        {
+          "team": "Revy’s Konstruction",
+          "weekly_points_gained": [
+            {
+              "week": 8,
+              "points_gained": -16.7
+            },
+            {
+              "week": 9,
+              "points_gained": 6.6
+            },
+            {
+              "week": 10,
+              "points_gained": -4.4
+            },
+            {
+              "week": 11,
+              "points_gained": 0.0
+            },
+            {
+              "week": 12,
+              "points_gained": 0.4
+            }
+          ],
+          "net_points_gained": -14.1,
+          "avg_points_gained_per_week": -2.82
+        }
+      ]
+    },
+    {
+      "transaction_id": "357",
+      "date": "2026-11-01T07:40:17+00:00",
+      "players": [
+        {
+          "name": "Ollie Gordon II",
+          "position": "RB",
+          "from_team": "The Sage's Playmakers",
+          "to_team": "Maître Stick"
+        },
+        {
+          "name": "DJ Moore",
+          "position": "WR",
+          "from_team": "Maître Stick",
+          "to_team": "The Sage's Playmakers"
+        }
+      ],
+      "managers": [
+        {
+          "team": "The Sage's Playmakers",
+          "weekly_points_gained": [
+            {
+              "week": 8,
+              "points_gained": 1.7
+            },
+            {
+              "week": 9,
+              "points_gained": -0.8
+            },
+            {
+              "week": 10,
+              "points_gained": -5.8
+            },
+            {
+              "week": 11,
+              "points_gained": 14.4
+            },
+            {
+              "week": 12,
+              "points_gained": -8.0
+            }
+          ],
+          "net_points_gained": 1.5,
+          "avg_points_gained_per_week": 0.3
+        },
+        {
+          "team": "Maître Stick",
+          "weekly_points_gained": [
+            {
+              "week": 8,
+              "points_gained": -41.4
+            },
+            {
+              "week": 9,
+              "points_gained": 0.8
+            },
+            {
+              "week": 10,
+              "points_gained": -3.9
+            },
+            {
+              "week": 11,
+              "points_gained": -4.2
+            },
+            {
+              "week": 12,
+              "points_gained": -10.2
+            }
+          ],
+          "net_points_gained": -58.9,
+          "avg_points_gained_per_week": -11.78
+        }
+      ]
+    },
+    {
+      "transaction_id": "365",
+      "date": "2026-11-04T09:43:06+00:00",
+      "players": [
+        {
+          "name": "Jeremiyah Love",
+          "position": "RB",
+          "from_team": "Girder’s 6 Cookies",
+          "to_team": "Maître Stick"
+        },
+        {
+          "name": "Tyler Allgeier",
+          "position": "RB",
+          "from_team": "Maître Stick",
+          "to_team": "Girder’s 6 Cookies"
+        }
+      ],
+      "managers": [
+        {
+          "team": "Girder’s 6 Cookies",
+          "weekly_points_gained": [
+            {
+              "week": 9,
+              "points_gained": -0.4
+            },
+            {
+              "week": 10,
+              "points_gained": 0.0
+            },
+            {
+              "week": 11,
+              "points_gained": 0.0
+            },
+            {
+              "week": 12,
+              "points_gained": 10.2
+            }
+          ],
+          "net_points_gained": 9.8,
+          "avg_points_gained_per_week": 2.45
+        },
+        {
+          "team": "Maître Stick",
+          "weekly_points_gained": [
+            {
+              "week": 9,
+              "points_gained": 0.0
+            },
+            {
+              "week": 10,
+              "points_gained": 0.0
+            },
+            {
+              "week": 11,
+              "points_gained": 0.0
+            },
+            {
+              "week": 12,
+              "points_gained": 0.0
+            }
+          ],
+          "net_points_gained": 0.0,
+          "avg_points_gained_per_week": 0.0
+        }
+      ]
+    },
+    {
+      "transaction_id": "436",
+      "date": "2026-11-14T09:10:25+00:00",
+      "players": [
+        {
+          "name": "Braelon Allen",
+          "position": "RB",
+          "from_team": "The Sage's Playmakers",
+          "to_team": "No Punts Intented"
+        },
+        {
+          "name": "Josh Downs",
+          "position": "WR",
+          "from_team": "The Sage's Playmakers",
+          "to_team": "No Punts Intented"
+        },
+        {
+          "name": "Tyler Shough",
+          "position": "QB",
+          "from_team": "No Punts Intented",
+          "to_team": "The Sage's Playmakers"
+        },
+        {
+          "name": "Kimani Vidal",
+          "position": "RB",
+          "from_team": "No Punts Intented",
+          "to_team": "The Sage's Playmakers"
+        }
+      ],
+      "managers": [
+        {
+          "team": "The Sage's Playmakers",
+          "weekly_points_gained": [
+            {
+              "week": 10,
+              "points_gained": -1.92
+            },
+            {
+              "week": 11,
+              "points_gained": 0.28
+            },
+            {
+              "week": 12,
+              "points_gained": -0.78
+            }
+          ],
+          "net_points_gained": -2.42,
+          "avg_points_gained_per_week": -0.81
+        },
+        {
+          "team": "No Punts Intented",
+          "weekly_points_gained": [
+            {
+              "week": 10,
+              "points_gained": 0.0
+            },
+            {
+              "week": 11,
+              "points_gained": 12.3
+            },
+            {
+              "week": 12,
+              "points_gained": 1.5
+            }
+          ],
+          "net_points_gained": 13.8,
+          "avg_points_gained_per_week": 4.6
+        }
+      ]
+    },
+    {
+      "transaction_id": "480",
+      "date": "2026-11-21T09:02:41+00:00",
+      "players": [
+        {
+          "name": "Jordan Mason",
+          "position": "RB",
+          "from_team": "Big Bad Hokkkk",
+          "to_team": "Pad D's"
+        },
+        {
+          "name": "Mark Andrews",
+          "position": "TE",
+          "from_team": "Pad D's",
+          "to_team": "Big Bad Hokkkk"
+        }
+      ],
+      "managers": [
+        {
+          "team": "Big Bad Hokkkk",
+          "weekly_points_gained": [
+            {
+              "week": 11,
+              "points_gained": 3.3
+            },
+            {
+              "week": 12,
+              "points_gained": -4.0
+            }
+          ],
+          "net_points_gained": -0.7,
+          "avg_points_gained_per_week": -0.35
+        },
+        {
+          "team": "Pad D's",
+          "weekly_points_gained": [
+            {
+              "week": 11,
+              "points_gained": -3.3
+            },
+            {
+              "week": 12,
+              "points_gained": 9.5
+            }
+          ],
+          "net_points_gained": 6.2,
+          "avg_points_gained_per_week": 3.1
+        }
+      ]
+    }
+  ]
+}
