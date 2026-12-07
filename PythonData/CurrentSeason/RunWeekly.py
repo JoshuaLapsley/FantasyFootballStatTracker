@@ -155,11 +155,14 @@ create_bump_chart(
 )
 write_player_timelines()
 
+#Tells Website it has been updated (written into Data first so it gets copied).
+#Must run BEFORE the simulation: Simulate_ROS reads current_week from meta.json,
+#so writing it afterwards made the simulation use last week's number.
+write_meta(lg, DATA_DIR, year)
+
 #simulations
 run(2026)
 
-#Tells Website it has been updated (written into Data first so it gets copied)
-write_meta(lg, DATA_DIR, year)
 
 #Copy To Website
 
