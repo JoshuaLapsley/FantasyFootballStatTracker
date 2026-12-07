@@ -120,7 +120,9 @@ def main():
     if not args.no_bump:
         proj_week, done_week = proj_week + 1, done_week + 1
         if proj_week > LAST_WEEK or done_week > LAST_WEEK:
-            sys.exit(f"Week would go past {LAST_WEEK}; the season is over, nothing to do.")
+            # Not an error: the Tuesday schedule keeps firing all offseason.
+            print(f"Week would go past {LAST_WEEK}; the season is over, nothing to do.")
+            return
 
     # 1. Projections
     if not args.no_bump:
