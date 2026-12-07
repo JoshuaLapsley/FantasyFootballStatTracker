@@ -1,7 +1,7 @@
 """
 Render the WAR draft board images from the pre-computed draft value JSON.
 
-Reads:   ../Data/{YEAR}/DraftValue.JSON
+Reads:   ../Data/{YEAR}/DraftValue.json
 Writes:  ../Data/{YEAR}/War/draft_board_by_war_{YEAR}.png
          ../Data/{YEAR}/War/draft_board_by_war_{YEAR}_colorbar.png
 
@@ -33,7 +33,7 @@ SCRIPT_DIR = Path(__file__).resolve().parent
 # DATA
 # --------------------------------------------------------------------------
 def load_draft_value(year: int) -> list:
-    path = SCRIPT_DIR / ".." / "Data" / str(year) / "DraftValue.JSON"
+    path = SCRIPT_DIR / ".." / "Data" / str(year) / "DraftValue.json"
     with open(path, "r", encoding="utf-8") as f:
         return json.load(f)
 
