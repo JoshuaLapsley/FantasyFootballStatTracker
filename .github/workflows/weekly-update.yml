@@ -43,6 +43,18 @@ jobs:
             echo "Missing repo secret YAHOO_OAUTH2_JSON"; exit 1
           fi
           printf '%s' "$YAHOO_OAUTH2_JSON" > PythonData/CurrentSeason/oauth2.json
+          # Check the secret is the real oauth2.json (without printing it).
+          python - <<'PY'
+          import json, sys
+          try:
+              keys = set(json.load(open("PythonData/CurrentSeason/oauth2.json", encoding="utf-8-sig")))
+          except Exception as e:
+              sys.exit(f"YAHOO_OAUTH2_JSON is not valid JSON ({e}). Paste the whole oauth2.json file into the secret again.")
+          missing = {"consumer_key", "consumer_secret", "refresh_token"} - keys
+          if missing:
+              sys.exit(f"YAHOO_OAUTH2_JSON is missing {sorted(missing)}. Paste the whole oauth2.json file into the secret again.")
+          print("Yahoo credentials look OK.")
+          PY
 
       - name: Run weekly update
         working-directory: PythonData/CurrentSeason
