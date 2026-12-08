@@ -1,0 +1,149 @@
+[
+  {
+    "week": 13,
+    "status": "postevent",
+    "is_playoffs": false,
+    "is_consolation": false,
+    "teams": [
+      {
+        "team_key": "470.l.205662.t.1",
+        "name": "Flow Brrr",
+        "points": 85.64,
+        "projected_points": 115.58
+      },
+      {
+        "team_key": "470.l.205662.t.14",
+        "name": "Tsuga\u2019s Tuck Shop",
+        "points": 122.7,
+        "projected_points": 124.67
+      }
+    ],
+    "winner_team_key": "470.l.205662.t.14"
+  },
+  {
+    "week": 13,
+    "status": "postevent",
+    "is_playoffs": false,
+    "is_consolation": false,
+    "teams": [
+      {
+        "team_key": "470.l.205662.t.2",
+        "name": "You gotta be Falcon kiddin me",
+        "points": 116.66,
+        "projected_points": 123.7
+      },
+      {
+        "team_key": "470.l.205662.t.6",
+        "name": "Ma\u00eetre Stick",
+        "points": 105.72,
+        "projected_points": 123.87
+      }
+    ],
+    "winner_team_key": "470.l.205662.t.2"
+  },
+  {
+    "week": 13,
+    "status": "postevent",
+    "is_playoffs": false,
+    "is_consolation": false,
+    "teams": [
+      {
+        "team_key": "470.l.205662.t.3",
+        "name": "Girder\u2019s 6 Cookies",
+        "points": 124.48,
+        "projected_points": 99.17
+      },
+      {
+        "team_key": "470.l.205662.t.5",
+        "name": "Hunter\u2019s Hunters",
+        "points": 68.46,
+        "projected_points": 97.6
+      }
+    ],
+    "winner_team_key": "470.l.205662.t.3"
+  },
+  {
+    "week": 13,
+    "status": "postevent",
+    "is_playoffs": false,
+    "is_consolation": false,
+    "teams": [
+      {
+        "team_key": "470.l.205662.t.4",
+        "name": "Big Bad Hokkkk",
+        "points": 109.9,
+        "projected_points": 111.19
+      },
+      {
+        "team_key": "470.l.205662.t.11",
+        "name": "Revy\u2019s Konstruction",
+        "points": 78.36,
+        "projected_points": 95.65
+      }
+    ],
+    "winner_team_key": "470.l.205662.t.4"
+  },
+  {
+    "week": 13,
+    "status": "postevent",
+    "is_playoffs": false,
+    "is_consolation": false,
+    "teams": [
+      {
+        "team_key": "470.l.205662.t.7",
+        "name": "No Punts Intented",
+        "points": 114.68,
+        "projected_points": 113.36
+      },
+      {
+        "team_key": "470.l.205662.t.13",
+        "name": "The Sage's Playmakers",
+        "points": 137.28,
+        "projected_points": 118.19
+      }
+    ],
+    "winner_team_key": "470.l.205662.t.13"
+  },
+  {
+    "week": 13,
+    "status": "postevent",
+    "is_playoffs": false,
+    "is_consolation": false,
+    "teams": [
+      {
+        "team_key": "470.l.205662.t.8",
+        "name": "Omaha Beach Real Estate",
+        "points": 48.5,
+        "projected_points": 113.84
+      },
+      {
+        "team_key": "470.l.205662.t.9",
+        "name": "Ozzy Stick",
+        "points": 108.66,
+        "projected_points": 121.47
+      }
+    ],
+    "winner_team_key": "470.l.205662.t.9"
+  },
+  {
+    "week": 13,
+    "status": "postevent",
+    "is_playoffs": false,
+    "is_consolation": false,
+    "teams": [
+      {
+        "team_key": "470.l.205662.t.10",
+        "name": "Pad D's",
+        "points": 124.8,
+        "projected_points": 108.31
+      },
+      {
+        "team_key": "470.l.205662.t.12",
+        "name": "Supernova\u2019s Studs",
+        "points": 110.42,
+        "projected_points": 108.18
+      }
+    ],
+    "winner_team_key": "470.l.205662.t.10"
+  }
+]

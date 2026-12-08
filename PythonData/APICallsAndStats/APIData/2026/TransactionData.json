@@ -19021,5 +19021,86 @@
         "destination_team_name": null
       }
     ]
+  },
+  {
+    "transaction_id": "592",
+    "transaction_key": "470.l.205662.tr.592",
+    "type": "drop",
+    "status": "successful",
+    "timestamp": "1796738575",
+    "date": "2026-12-08T14:02:55+00:00",
+    "trader_team_key": null,
+    "trader_team_name": null,
+    "tradee_team_key": null,
+    "tradee_team_name": null,
+    "players": [
+      {
+        "player_id": "30423",
+        "player_name": "Austin Ekeler",
+        "position": "RB",
+        "nfl_team": "Was",
+        "movement_type": "drop",
+        "source_type": "team",
+        "source_team_key": "470.l.205662.t.10",
+        "source_team_name": "Pad D's",
+        "destination_type": "waivers",
+        "destination_team_key": null,
+        "destination_team_name": null
+      }
+    ]
+  },
+  {
+    "transaction_id": "593",
+    "transaction_key": "470.l.205662.tr.593",
+    "type": "drop",
+    "status": "successful",
+    "timestamp": "1796738875",
+    "date": "2026-12-08T14:07:55+00:00",
+    "trader_team_key": null,
+    "trader_team_name": null,
+    "tradee_team_key": null,
+    "tradee_team_name": null,
+    "players": [
+      {
+        "player_id": "40889",
+        "player_name": "Michael Penix Jr.",
+        "position": "QB",
+        "nfl_team": "Atl",
+        "movement_type": "drop",
+        "source_type": "team",
+        "source_team_key": "470.l.205662.t.10",
+        "source_team_name": "Pad D's",
+        "destination_type": "waivers",
+        "destination_team_key": null,
+        "destination_team_name": null
+      }
+    ]
+  },
+  {
+    "transaction_id": "594",
+    "transaction_key": "470.l.205662.tr.594",
+    "type": "drop",
+    "status": "successful",
+    "timestamp": "1796741270",
+    "date": "2026-12-08T14:47:50+00:00",
+    "trader_team_key": null,
+    "trader_team_name": null,
+    "tradee_team_key": null,
+    "tradee_team_name": null,
+    "players": [
+      {
+        "player_id": "34036",
+        "player_name": "Greg Dulcich",
+        "position": "TE",
+        "nfl_team": "Mia",
+        "movement_type": "drop",
+        "source_type": "team",
+        "source_team_key": "470.l.205662.t.12",
+        "source_team_name": "Supernova’s Studs",
+        "destination_type": "waivers",
+        "destination_team_key": null,
+        "destination_team_name": null
+      }
+    ]
   }
 ]
