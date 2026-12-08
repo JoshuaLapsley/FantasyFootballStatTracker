@@ -2,9 +2,12 @@ name: Weekly update
 
 on:
   schedule:
-    # Tuesdays 10:00 UTC = 5am EST (6am during daylight saving time).
-    # GitHub can start scheduled runs a few minutes late.
-    - cron: "0 10 * * 2"
+    # Tuesdays ~5:17am EST (6:17am during daylight saving time).
+    # GitHub can delay or even drop scheduled runs when it's busy, especially
+    # at the top of the hour, so this avoids :00 and has a backup run later.
+    # The backup does nothing if the first run already updated this week.
+    - cron: "17 10 * * 2"
+    - cron: "47 11 * * 2"
   workflow_dispatch:
     inputs:
       no_bump:
@@ -25,17 +28,34 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v5
+        with:
+          fetch-depth: 20
+
+      # A scheduled run skips itself if the bot already updated the site in
+      # the last 20 hours (the earlier Tuesday run worked), so the backup
+      # schedule can never increase the week twice. Manual runs always go.
+      - name: Check if this week is already done
+        id: guard
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] && \
+             [ -n "$(git log --since='20 hours ago' --author='github-actions' --grep='Automated weekly update' --format=%h)" ]; then
+            echo "Already updated this week; skipping."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
 
       - uses: actions/setup-python@v6
+        if: steps.guard.outputs.skip != 'true'
         with:
           python-version: "3.13"
           cache: pip
           cache-dependency-path: PythonData/requirements.txt
 
       - name: Install packages
+        if: steps.guard.outputs.skip != 'true'
         run: pip install -r PythonData/requirements.txt
 
       - name: Write Yahoo credentials
+        if: steps.guard.outputs.skip != 'true'
         env:
           YAHOO_OAUTH2_JSON: ${{ secrets.YAHOO_OAUTH2_JSON }}
         run: |
@@ -57,12 +77,14 @@ jobs:
           PY
 
       - name: Run weekly update
+        if: steps.guard.outputs.skip != 'true'
         working-directory: PythonData/CurrentSeason
         env:
           MPLBACKEND: Agg
         run: python WeeklyAutomation.py ${{ inputs.no_bump && '--no-bump' || '' }}
 
       - name: Commit and push (Render redeploys on push)
+        if: steps.guard.outputs.skip != 'true'
         run: |
           rm -f PythonData/CurrentSeason/oauth2.json
           git config user.name "github-actions[bot]"
