@@ -6,18 +6,8 @@
         "Pick": 1,
         "Round": 1,
         "Drafted By": "Ma\u00eetre Stick",
-        "WAR": 3.3488,
+        "WAR": 3.3479,
         "WAR Rank": 1
-    },
-    {
-        "Player": "Christian McCaffrey",
-        "Player ID": "30121",
-        "Position": "RB",
-        "Pick": 6,
-        "Round": 1,
-        "Drafted By": "You gotta be Falcon kiddin me",
-        "WAR": 2.4716,
-        "WAR Rank": 2
     },
     {
         "Player": "Jaxon Smith-Njigba",
@@ -26,8 +16,8 @@
         "Pick": 5,
         "Round": 1,
         "Drafted By": "No Punts Intented",
-        "WAR": 2.4615,
-        "WAR Rank": 3
+        "WAR": 2.8504,
+        "WAR Rank": 2
     },
     {
         "Player": "Chuba Hubbard",
@@ -36,7 +26,17 @@
         "Pick": 65,
         "Round": 5,
         "Drafted By": "Big Bad Hokkkk",
-        "WAR": 2.3864,
+        "WAR": 2.7758,
+        "WAR Rank": 3
+    },
+    {
+        "Player": "Christian McCaffrey",
+        "Player ID": "30121",
+        "Position": "RB",
+        "Pick": 6,
+        "Round": 1,
+        "Drafted By": "You gotta be Falcon kiddin me",
+        "WAR": 2.574,
         "WAR Rank": 4
     },
     {
@@ -46,7 +46,7 @@
         "Pick": 9,
         "Round": 1,
         "Drafted By": "Big Bad Hokkkk",
-        "WAR": 2.3683,
+        "WAR": 2.3698,
         "WAR Rank": 5
     },
     {
@@ -56,8 +56,18 @@
         "Pick": 2,
         "Round": 1,
         "Drafted By": "Omaha Beach Real Estate",
-        "WAR": 2.1174,
+        "WAR": 2.2295,
         "WAR Rank": 6
+    },
+    {
+        "Player": "James Cook III",
+        "Player ID": "34019",
+        "Position": "RB",
+        "Pick": 10,
+        "Round": 1,
+        "Drafted By": "Ozzy Stick",
+        "WAR": 2.1848,
+        "WAR Rank": 7
     },
     {
         "Player": "Kenneth Walker III",
@@ -66,8 +76,8 @@
         "Pick": 19,
         "Round": 2,
         "Drafted By": "Ozzy Stick",
-        "WAR": 2.0037,
-        "WAR Rank": 7
+        "WAR": 2.0686,
+        "WAR Rank": 8
     },
     {
         "Player": "Bucky Irving",
@@ -76,8 +86,8 @@
         "Pick": 51,
         "Round": 4,
         "Drafted By": "You gotta be Falcon kiddin me",
-        "WAR": 2.0017,
-        "WAR Rank": 8
+        "WAR": 2.0584,
+        "WAR Rank": 9
     },
     {
         "Player": "Javonte Williams",
@@ -87,27 +97,7 @@
         "Round": 3,
         "Drafted By": "Supernova\u2019s Studs",
         "WAR": 1.9824,
-        "WAR Rank": 9
-    },
-    {
-        "Player": "James Cook III",
-        "Player ID": "34019",
-        "Position": "RB",
-        "Pick": 10,
-        "Round": 1,
-        "Drafted By": "Ozzy Stick",
-        "WAR": 1.9267,
         "WAR Rank": 10
-    },
-    {
-        "Player": "Ja'Marr Chase",
-        "Player ID": "33393",
-        "Position": "WR",
-        "Pick": 3,
-        "Round": 1,
-        "Drafted By": "Girder\u2019s 6 Cookies",
-        "WAR": 1.7633,
-        "WAR Rank": 11
     },
     {
         "Player": "Amon-Ra St. Brown",
@@ -116,8 +106,8 @@
         "Pick": 7,
         "Round": 1,
         "Drafted By": "Hunter\u2019s Hunters",
-        "WAR": 1.7532,
-        "WAR Rank": 12
+        "WAR": 1.9708,
+        "WAR Rank": 11
     },
     {
         "Player": "Jonathan Taylor",
@@ -126,18 +116,18 @@
         "Pick": 8,
         "Round": 1,
         "Drafted By": "Supernova\u2019s Studs",
-        "WAR": 1.7243,
-        "WAR Rank": 13
+        "WAR": 1.9454,
+        "WAR Rank": 12
     },
     {
-        "Player": "D'Andre Swift",
-        "Player ID": "32705",
-        "Position": "RB",
-        "Pick": 47,
-        "Round": 4,
-        "Drafted By": "Ozzy Stick",
-        "WAR": 1.641,
-        "WAR Rank": 14
+        "Player": "Ja'Marr Chase",
+        "Player ID": "33393",
+        "Position": "WR",
+        "Pick": 3,
+        "Round": 1,
+        "Drafted By": "Girder\u2019s 6 Cookies",
+        "WAR": 1.8608,
+        "WAR Rank": 13
     },
     {
         "Player": "Christian Watson",
@@ -146,7 +136,17 @@
         "Pick": 52,
         "Round": 4,
         "Drafted By": "No Punts Intented",
-        "WAR": 1.6129,
+        "WAR": 1.7314,
+        "WAR Rank": 14
+    },
+    {
+        "Player": "Matthew Golden",
+        "Player ID": "41808",
+        "Position": "WR",
+        "Pick": 110,
+        "Round": 8,
+        "Drafted By": "Girder\u2019s 6 Cookies",
+        "WAR": 1.6787,
         "WAR Rank": 15
     },
     {
@@ -156,48 +156,18 @@
         "Pick": 11,
         "Round": 1,
         "Drafted By": "Revy\u2019s Konstruction",
-        "WAR": 1.5571,
+        "WAR": 1.6465,
         "WAR Rank": 16
     },
     {
-        "Player": "Derrick Henry",
-        "Player ID": "29279",
+        "Player": "D'Andre Swift",
+        "Player ID": "32705",
         "Position": "RB",
-        "Pick": 22,
-        "Round": 2,
-        "Drafted By": "Hunter\u2019s Hunters",
-        "WAR": 1.5414,
+        "Pick": 47,
+        "Round": 4,
+        "Drafted By": "Ozzy Stick",
+        "WAR": 1.641,
         "WAR Rank": 17
-    },
-    {
-        "Player": "Matthew Golden",
-        "Player ID": "41808",
-        "Position": "WR",
-        "Pick": 110,
-        "Round": 8,
-        "Drafted By": "Girder\u2019s 6 Cookies",
-        "WAR": 1.459,
-        "WAR Rank": 18
-    },
-    {
-        "Player": "Kyren Williams",
-        "Player ID": "34120",
-        "Position": "RB",
-        "Pick": 27,
-        "Round": 2,
-        "Drafted By": "Omaha Beach Real Estate",
-        "WAR": 1.4588,
-        "WAR Rank": 19
-    },
-    {
-        "Player": "Puka Nacua",
-        "Player ID": "40168",
-        "Position": "WR",
-        "Pick": 4,
-        "Round": 1,
-        "Drafted By": "Flow Brrr",
-        "WAR": 1.4559,
-        "WAR Rank": 20
     },
     {
         "Player": "Tony Pollard",
@@ -206,68 +176,18 @@
         "Pick": 76,
         "Round": 6,
         "Drafted By": "Big Bad Hokkkk",
-        "WAR": 1.3807,
-        "WAR Rank": 21
+        "WAR": 1.6169,
+        "WAR Rank": 18
     },
     {
-        "Player": "Trey McBride",
-        "Player ID": "34010",
-        "Position": "TE",
-        "Pick": 25,
+        "Player": "Derrick Henry",
+        "Player ID": "29279",
+        "Position": "RB",
+        "Pick": 22,
         "Round": 2,
-        "Drafted By": "Flow Brrr",
-        "WAR": 1.3655,
-        "WAR Rank": 22
-    },
-    {
-        "Player": "Tee Higgins",
-        "Player ID": "32703",
-        "Position": "WR",
-        "Pick": 35,
-        "Round": 3,
         "Drafted By": "Hunter\u2019s Hunters",
-        "WAR": 1.3406,
-        "WAR Rank": 23
-    },
-    {
-        "Player": "Jaylen Warren",
-        "Player ID": "34447",
-        "Position": "RB",
-        "Pick": 70,
-        "Round": 5,
-        "Drafted By": "Pad D's",
-        "WAR": 1.3216,
-        "WAR Rank": 24
-    },
-    {
-        "Player": "Rhamondre Stevenson",
-        "Player ID": "33508",
-        "Position": "RB",
-        "Pick": 81,
-        "Round": 6,
-        "Drafted By": "Flow Brrr",
-        "WAR": 1.3204,
-        "WAR Rank": 25
-    },
-    {
-        "Player": "Joe Burrow",
-        "Player ID": "32671",
-        "Position": "QB",
-        "Pick": 60,
-        "Round": 5,
-        "Drafted By": "Flow Brrr",
-        "WAR": 1.2806,
-        "WAR Rank": 26
-    },
-    {
-        "Player": "Bhayshul Tuten",
-        "Player ID": "41900",
-        "Position": "RB",
-        "Pick": 53,
-        "Round": 4,
-        "Drafted By": "Flow Brrr",
-        "WAR": 1.2571,
-        "WAR Rank": 27
+        "WAR": 1.5839,
+        "WAR Rank": 19
     },
     {
         "Player": "Chris Olave",
@@ -276,28 +196,88 @@
         "Pick": 28,
         "Round": 2,
         "Drafted By": "Ma\u00eetre Stick",
-        "WAR": 1.2531,
-        "WAR Rank": 28
+        "WAR": 1.4974,
+        "WAR Rank": 20
     },
     {
-        "Player": "Justin Jefferson",
-        "Player ID": "32692",
+        "Player": "Puka Nacua",
+        "Player ID": "40168",
         "Position": "WR",
-        "Pick": 13,
+        "Pick": 4,
         "Round": 1,
-        "Drafted By": "Tsuga\u2019s Tuck Shop",
-        "WAR": 1.2187,
-        "WAR Rank": 29
+        "Drafted By": "Flow Brrr",
+        "WAR": 1.4568,
+        "WAR Rank": 21
     },
     {
-        "Player": "George Pickens",
-        "Player ID": "34007",
-        "Position": "WR",
-        "Pick": 23,
+        "Player": "Kyren Williams",
+        "Player ID": "34120",
+        "Position": "RB",
+        "Pick": 27,
         "Round": 2,
-        "Drafted By": "You gotta be Falcon kiddin me",
-        "WAR": 1.212,
-        "WAR Rank": 30
+        "Drafted By": "Omaha Beach Real Estate",
+        "WAR": 1.4416,
+        "WAR Rank": 22
+    },
+    {
+        "Player": "Jaylen Warren",
+        "Player ID": "34447",
+        "Position": "RB",
+        "Pick": 70,
+        "Round": 5,
+        "Drafted By": "Pad D's",
+        "WAR": 1.3736,
+        "WAR Rank": 23
+    },
+    {
+        "Player": "Trey McBride",
+        "Player ID": "34010",
+        "Position": "TE",
+        "Pick": 25,
+        "Round": 2,
+        "Drafted By": "Flow Brrr",
+        "WAR": 1.3653,
+        "WAR Rank": 24
+    },
+    {
+        "Player": "Bhayshul Tuten",
+        "Player ID": "41900",
+        "Position": "RB",
+        "Pick": 53,
+        "Round": 4,
+        "Drafted By": "Flow Brrr",
+        "WAR": 1.3634,
+        "WAR Rank": 25
+    },
+    {
+        "Player": "Drake London",
+        "Player ID": "33963",
+        "Position": "WR",
+        "Pick": 15,
+        "Round": 2,
+        "Drafted By": "Pad D's",
+        "WAR": 1.3621,
+        "WAR Rank": 26
+    },
+    {
+        "Player": "Rhamondre Stevenson",
+        "Player ID": "33508",
+        "Position": "RB",
+        "Pick": 81,
+        "Round": 6,
+        "Drafted By": "Flow Brrr",
+        "WAR": 1.3497,
+        "WAR Rank": 27
+    },
+    {
+        "Player": "Tee Higgins",
+        "Player ID": "32703",
+        "Position": "WR",
+        "Pick": 35,
+        "Round": 3,
+        "Drafted By": "Hunter\u2019s Hunters",
+        "WAR": 1.3483,
+        "WAR Rank": 28
     },
     {
         "Player": "Zay Flowers",
@@ -306,7 +286,27 @@
         "Pick": 37,
         "Round": 3,
         "Drafted By": "Big Bad Hokkkk",
-        "WAR": 1.2015,
+        "WAR": 1.3438,
+        "WAR Rank": 29
+    },
+    {
+        "Player": "Josh Allen",
+        "Player ID": "30977",
+        "Position": "QB",
+        "Pick": 24,
+        "Round": 2,
+        "Drafted By": "No Punts Intented",
+        "WAR": 1.3375,
+        "WAR Rank": 30
+    },
+    {
+        "Player": "Justin Jefferson",
+        "Player ID": "32692",
+        "Position": "WR",
+        "Pick": 13,
+        "Round": 1,
+        "Drafted By": "Tsuga\u2019s Tuck Shop",
+        "WAR": 1.3192,
         "WAR Rank": 31
     },
     {
@@ -316,38 +316,8 @@
         "Pick": 38,
         "Round": 3,
         "Drafted By": "Ozzy Stick",
-        "WAR": 1.1814,
+        "WAR": 1.3156,
         "WAR Rank": 32
-    },
-    {
-        "Player": "Blake Corum",
-        "Player ID": "40962",
-        "Position": "RB",
-        "Pick": 85,
-        "Round": 7,
-        "Drafted By": "Ma\u00eetre Stick",
-        "WAR": 1.1564,
-        "WAR Rank": 33
-    },
-    {
-        "Player": "Brock Purdy",
-        "Player ID": "34218",
-        "Position": "QB",
-        "Pick": 140,
-        "Round": 10,
-        "Drafted By": "Ma\u00eetre Stick",
-        "WAR": 1.1308,
-        "WAR Rank": 34
-    },
-    {
-        "Player": "Drake London",
-        "Player ID": "33963",
-        "Position": "WR",
-        "Pick": 15,
-        "Round": 2,
-        "Drafted By": "Pad D's",
-        "WAR": 1.1291,
-        "WAR Rank": 35
     },
     {
         "Player": "Chase Brown",
@@ -356,27 +326,57 @@
         "Pick": 14,
         "Round": 1,
         "Drafted By": "Pad D's",
-        "WAR": 1.1009,
+        "WAR": 1.2927,
+        "WAR Rank": 33
+    },
+    {
+        "Player": "Joe Burrow",
+        "Player ID": "32671",
+        "Position": "QB",
+        "Pick": 60,
+        "Round": 5,
+        "Drafted By": "Flow Brrr",
+        "WAR": 1.2779,
+        "WAR Rank": 34
+    },
+    {
+        "Player": "Blake Corum",
+        "Player ID": "40962",
+        "Position": "RB",
+        "Pick": 85,
+        "Round": 7,
+        "Drafted By": "Ma\u00eetre Stick",
+        "WAR": 1.241,
+        "WAR Rank": 35
+    },
+    {
+        "Player": "George Pickens",
+        "Player ID": "34007",
+        "Position": "WR",
+        "Pick": 23,
+        "Round": 2,
+        "Drafted By": "You gotta be Falcon kiddin me",
+        "WAR": 1.2127,
         "WAR Rank": 36
     },
     {
-        "Player": "Josh Allen",
-        "Player ID": "30977",
+        "Player": "Brock Purdy",
+        "Player ID": "34218",
         "Position": "QB",
-        "Pick": 24,
-        "Round": 2,
-        "Drafted By": "No Punts Intented",
-        "WAR": 1.0895,
+        "Pick": 140,
+        "Round": 10,
+        "Drafted By": "Ma\u00eetre Stick",
+        "WAR": 1.1854,
         "WAR Rank": 37
     },
     {
-        "Player": "Jonah Coleman",
-        "Player ID": "42730",
-        "Position": "RB",
-        "Pick": 175,
-        "Round": 13,
-        "Drafted By": "Hunter\u2019s Hunters",
-        "WAR": 1.0589,
+        "Player": "Isaiah Likely",
+        "Player ID": "34095",
+        "Position": "TE",
+        "Pick": 129,
+        "Round": 10,
+        "Drafted By": "The Sage's Playmakers",
+        "WAR": 1.1612,
         "WAR Rank": 38
     },
     {
@@ -386,98 +386,28 @@
         "Pick": 30,
         "Round": 3,
         "Drafted By": "Omaha Beach Real Estate",
-        "WAR": 1.0518,
+        "WAR": 1.1314,
         "WAR Rank": 39
     },
     {
-        "Player": "Parker Washington",
-        "Player ID": "40234",
-        "Position": "WR",
-        "Pick": 66,
-        "Round": 5,
-        "Drafted By": "Ozzy Stick",
-        "WAR": 1.0275,
+        "Player": "Jonah Coleman",
+        "Player ID": "42730",
+        "Position": "RB",
+        "Pick": 175,
+        "Round": 13,
+        "Drafted By": "Hunter\u2019s Hunters",
+        "WAR": 1.1289,
         "WAR Rank": 40
     },
     {
-        "Player": "Isaiah Likely",
-        "Player ID": "34095",
-        "Position": "TE",
-        "Pick": 129,
-        "Round": 10,
-        "Drafted By": "The Sage's Playmakers",
-        "WAR": 1.0225,
+        "Player": "Jameson Williams",
+        "Player ID": "33967",
+        "Position": "WR",
+        "Pick": 55,
+        "Round": 4,
+        "Drafted By": "Omaha Beach Real Estate",
+        "WAR": 1.0966,
         "WAR Rank": 41
-    },
-    {
-        "Player": "DeVonta Smith",
-        "Player ID": "33398",
-        "Position": "WR",
-        "Pick": 32,
-        "Round": 3,
-        "Drafted By": "Flow Brrr",
-        "WAR": 1.0163,
-        "WAR Rank": 42
-    },
-    {
-        "Player": "Emmett Johnson",
-        "Player ID": "42796",
-        "Position": "RB",
-        "Pick": 192,
-        "Round": 14,
-        "Drafted By": "No Punts Intented",
-        "WAR": 1.0151,
-        "WAR Rank": 43
-    },
-    {
-        "Player": "Brock Bowers",
-        "Player ID": "40878",
-        "Position": "TE",
-        "Pick": 21,
-        "Round": 2,
-        "Drafted By": "Supernova\u2019s Studs",
-        "WAR": 1.0126,
-        "WAR Rank": 44
-    },
-    {
-        "Player": "Dak Prescott",
-        "Player ID": "29369",
-        "Position": "QB",
-        "Pick": 94,
-        "Round": 7,
-        "Drafted By": "Ozzy Stick",
-        "WAR": 1.0104,
-        "WAR Rank": 45
-    },
-    {
-        "Player": "Nico Collins",
-        "Player ID": "33477",
-        "Position": "WR",
-        "Pick": 18,
-        "Round": 2,
-        "Drafted By": "Revy\u2019s Konstruction",
-        "WAR": 0.9733,
-        "WAR Rank": 46
-    },
-    {
-        "Player": "George Kittle",
-        "Player ID": "30259",
-        "Position": "TE",
-        "Pick": 128,
-        "Round": 10,
-        "Drafted By": "Tsuga\u2019s Tuck Shop",
-        "WAR": 0.9397,
-        "WAR Rank": 47
-    },
-    {
-        "Player": "Aaron Jones Sr.",
-        "Player ID": "30295",
-        "Position": "RB",
-        "Pick": 108,
-        "Round": 8,
-        "Drafted By": "No Punts Intented",
-        "WAR": 0.9253,
-        "WAR Rank": 48
     },
     {
         "Player": "Carnell Tate",
@@ -486,7 +416,77 @@
         "Pick": 68,
         "Round": 5,
         "Drafted By": "The Sage's Playmakers",
-        "WAR": 0.8829,
+        "WAR": 1.0772,
+        "WAR Rank": 42
+    },
+    {
+        "Player": "Nico Collins",
+        "Player ID": "33477",
+        "Position": "WR",
+        "Pick": 18,
+        "Round": 2,
+        "Drafted By": "Revy\u2019s Konstruction",
+        "WAR": 1.0734,
+        "WAR Rank": 43
+    },
+    {
+        "Player": "Parker Washington",
+        "Player ID": "40234",
+        "Position": "WR",
+        "Pick": 66,
+        "Round": 5,
+        "Drafted By": "Ozzy Stick",
+        "WAR": 1.0278,
+        "WAR Rank": 44
+    },
+    {
+        "Player": "Brock Bowers",
+        "Player ID": "40878",
+        "Position": "TE",
+        "Pick": 21,
+        "Round": 2,
+        "Drafted By": "Supernova\u2019s Studs",
+        "WAR": 1.0184,
+        "WAR Rank": 45
+    },
+    {
+        "Player": "Dak Prescott",
+        "Player ID": "29369",
+        "Position": "QB",
+        "Pick": 94,
+        "Round": 7,
+        "Drafted By": "Ozzy Stick",
+        "WAR": 1.0112,
+        "WAR Rank": 46
+    },
+    {
+        "Player": "Aaron Jones Sr.",
+        "Player ID": "30295",
+        "Position": "RB",
+        "Pick": 108,
+        "Round": 8,
+        "Drafted By": "No Punts Intented",
+        "WAR": 0.9811,
+        "WAR Rank": 47
+    },
+    {
+        "Player": "George Kittle",
+        "Player ID": "30259",
+        "Position": "TE",
+        "Pick": 128,
+        "Round": 10,
+        "Drafted By": "Tsuga\u2019s Tuck Shop",
+        "WAR": 0.9759,
+        "WAR Rank": 48
+    },
+    {
+        "Player": "Emmett Johnson",
+        "Player ID": "42796",
+        "Position": "RB",
+        "Pick": 192,
+        "Round": 14,
+        "Drafted By": "No Punts Intented",
+        "WAR": 0.9628,
         "WAR Rank": 49
     },
     {
@@ -496,17 +496,17 @@
         "Pick": 62,
         "Round": 5,
         "Drafted By": "You gotta be Falcon kiddin me",
-        "WAR": 0.8609,
+        "WAR": 0.9461,
         "WAR Rank": 50
     },
     {
-        "Player": "Quinshon Judkins",
-        "Player ID": "41821",
-        "Position": "RB",
-        "Pick": 48,
-        "Round": 4,
-        "Drafted By": "Big Bad Hokkkk",
-        "WAR": 0.8588,
+        "Player": "DeVonta Smith",
+        "Player ID": "33398",
+        "Position": "WR",
+        "Pick": 32,
+        "Round": 3,
+        "Drafted By": "Flow Brrr",
+        "WAR": 0.9365,
         "WAR Rank": 51
     },
     {
@@ -516,8 +516,38 @@
         "Pick": 64,
         "Round": 5,
         "Drafted By": "Supernova\u2019s Studs",
-        "WAR": 0.8316,
+        "WAR": 0.8712,
         "WAR Rank": 52
+    },
+    {
+        "Player": "Jordan Love",
+        "Player ID": "32696",
+        "Position": "QB",
+        "Pick": 187,
+        "Round": 14,
+        "Drafted By": "Ozzy Stick",
+        "WAR": 0.8662,
+        "WAR Rank": 53
+    },
+    {
+        "Player": "Vikings",
+        "Player ID": "100016",
+        "Position": "DEF",
+        "Pick": 186,
+        "Round": 14,
+        "Drafted By": "Revy\u2019s Konstruction",
+        "WAR": 0.8636,
+        "WAR Rank": 54
+    },
+    {
+        "Player": "Quinshon Judkins",
+        "Player ID": "41821",
+        "Position": "RB",
+        "Pick": 48,
+        "Round": 4,
+        "Drafted By": "Big Bad Hokkkk",
+        "WAR": 0.859,
+        "WAR Rank": 55
     },
     {
         "Player": "Braelon Allen",
@@ -526,8 +556,18 @@
         "Pick": 178,
         "Round": 13,
         "Drafted By": "Ozzy Stick",
-        "WAR": 0.8153,
-        "WAR Rank": 53
+        "WAR": 0.8543,
+        "WAR Rank": 56
+    },
+    {
+        "Player": "Omarion Hampton",
+        "Player ID": "41807",
+        "Position": "RB",
+        "Pick": 16,
+        "Round": 2,
+        "Drafted By": "Tsuga\u2019s Tuck Shop",
+        "WAR": 0.8192,
+        "WAR Rank": 57
     },
     {
         "Player": "Ollie Gordon II",
@@ -536,18 +576,8 @@
         "Pick": 194,
         "Round": 14,
         "Drafted By": "Girder\u2019s 6 Cookies",
-        "WAR": 0.8136,
-        "WAR Rank": 54
-    },
-    {
-        "Player": "Jameson Williams",
-        "Player ID": "33967",
-        "Position": "WR",
-        "Pick": 55,
-        "Round": 4,
-        "Drafted By": "Omaha Beach Real Estate",
-        "WAR": 0.8102,
-        "WAR Rank": 55
+        "WAR": 0.8138,
+        "WAR Rank": 58
     },
     {
         "Player": "Tyler Allgeier",
@@ -557,17 +587,7 @@
         "Round": 9,
         "Drafted By": "Revy\u2019s Konstruction",
         "WAR": 0.7987,
-        "WAR Rank": 56
-    },
-    {
-        "Player": "Vikings",
-        "Player ID": "100016",
-        "Position": "DEF",
-        "Pick": 186,
-        "Round": 14,
-        "Drafted By": "Revy\u2019s Konstruction",
-        "WAR": 0.791,
-        "WAR Rank": 57
+        "WAR Rank": 59
     },
     {
         "Player": "Garrett Wilson",
@@ -576,8 +596,18 @@
         "Pick": 39,
         "Round": 3,
         "Drafted By": "Revy\u2019s Konstruction",
-        "WAR": 0.7655,
-        "WAR Rank": 58
+        "WAR": 0.7967,
+        "WAR Rank": 60
+    },
+    {
+        "Player": "Travis Kelce",
+        "Player ID": "26686",
+        "Position": "TE",
+        "Pick": 98,
+        "Round": 7,
+        "Drafted By": "Pad D's",
+        "WAR": 0.7867,
+        "WAR Rank": 61
     },
     {
         "Player": "Stefon Diggs",
@@ -586,18 +616,18 @@
         "Pick": 96,
         "Round": 7,
         "Drafted By": "The Sage's Playmakers",
-        "WAR": 0.7415,
-        "WAR Rank": 59
+        "WAR": 0.7627,
+        "WAR Rank": 62
     },
     {
-        "Player": "Omarion Hampton",
-        "Player ID": "41807",
-        "Position": "RB",
-        "Pick": 16,
-        "Round": 2,
-        "Drafted By": "Tsuga\u2019s Tuck Shop",
-        "WAR": 0.725,
-        "WAR Rank": 60
+        "Player": "Deebo Samuel Sr.",
+        "Player ID": "31868",
+        "Position": "WR",
+        "Pick": 137,
+        "Round": 10,
+        "Drafted By": "Flow Brrr",
+        "WAR": 0.7468,
+        "WAR Rank": 63
     },
     {
         "Player": "Cam Skattebo",
@@ -606,47 +636,17 @@
         "Pick": 41,
         "Round": 3,
         "Drafted By": "Tsuga\u2019s Tuck Shop",
-        "WAR": 0.7241,
-        "WAR Rank": 61
-    },
-    {
-        "Player": "Jordan Love",
-        "Player ID": "32696",
-        "Position": "QB",
-        "Pick": 187,
-        "Round": 14,
-        "Drafted By": "Ozzy Stick",
-        "WAR": 0.695,
-        "WAR Rank": 62
-    },
-    {
-        "Player": "Davante Adams",
-        "Player ID": "27581",
-        "Position": "WR",
-        "Pick": 49,
-        "Round": 4,
-        "Drafted By": "Supernova\u2019s Studs",
-        "WAR": 0.6945,
-        "WAR Rank": 63
-    },
-    {
-        "Player": "Michael Wilson",
-        "Player ID": "40121",
-        "Position": "WR",
-        "Pick": 84,
-        "Round": 6,
-        "Drafted By": "Ma\u00eetre Stick",
-        "WAR": 0.6889,
+        "WAR": 0.7382,
         "WAR Rank": 64
     },
     {
-        "Player": "Mike Evans",
-        "Player ID": "27535",
-        "Position": "WR",
-        "Pick": 69,
-        "Round": 5,
-        "Drafted By": "Tsuga\u2019s Tuck Shop",
-        "WAR": 0.6878,
+        "Player": "RJ Harvey",
+        "Player ID": "41845",
+        "Position": "RB",
+        "Pick": 99,
+        "Round": 8,
+        "Drafted By": "Pad D's",
+        "WAR": 0.72,
         "WAR Rank": 65
     },
     {
@@ -656,68 +656,18 @@
         "Pick": 26,
         "Round": 2,
         "Drafted By": "Girder\u2019s 6 Cookies",
-        "WAR": 0.6615,
+        "WAR": 0.7041,
         "WAR Rank": 66
     },
     {
-        "Player": "Deebo Samuel Sr.",
-        "Player ID": "31868",
+        "Player": "Davante Adams",
+        "Player ID": "27581",
         "Position": "WR",
-        "Pick": 137,
-        "Round": 10,
-        "Drafted By": "Flow Brrr",
-        "WAR": 0.6602,
+        "Pick": 49,
+        "Round": 4,
+        "Drafted By": "Supernova\u2019s Studs",
+        "WAR": 0.6951,
         "WAR Rank": 67
-    },
-    {
-        "Player": "Steelers",
-        "Player ID": "100023",
-        "Position": "DEF",
-        "Pick": 206,
-        "Round": 15,
-        "Drafted By": "Ozzy Stick",
-        "WAR": 0.6246,
-        "WAR Rank": 68
-    },
-    {
-        "Player": "Travis Kelce",
-        "Player ID": "26686",
-        "Position": "TE",
-        "Pick": 98,
-        "Round": 7,
-        "Drafted By": "Pad D's",
-        "WAR": 0.6088,
-        "WAR Rank": 69
-    },
-    {
-        "Player": "RJ Harvey",
-        "Player ID": "41845",
-        "Position": "RB",
-        "Pick": 99,
-        "Round": 8,
-        "Drafted By": "Pad D's",
-        "WAR": 0.5992,
-        "WAR Rank": 70
-    },
-    {
-        "Player": "Patrick Mahomes",
-        "Player ID": "30123",
-        "Position": "QB",
-        "Pick": 153,
-        "Round": 11,
-        "Drafted By": "Tsuga\u2019s Tuck Shop",
-        "WAR": 0.584,
-        "WAR Rank": 71
-    },
-    {
-        "Player": "Jacory Croskey-Merritt",
-        "Player ID": "42010",
-        "Position": "RB",
-        "Pick": 109,
-        "Round": 8,
-        "Drafted By": "Flow Brrr",
-        "WAR": 0.5741,
-        "WAR Rank": 72
     },
     {
         "Player": "Jalen Coker",
@@ -726,168 +676,28 @@
         "Pick": 124,
         "Round": 9,
         "Drafted By": "The Sage's Playmakers",
-        "WAR": 0.5711,
-        "WAR Rank": 73
+        "WAR": 0.6922,
+        "WAR Rank": 68
     },
     {
-        "Player": "Saquon Barkley",
-        "Player ID": "30972",
-        "Position": "RB",
-        "Pick": 12,
-        "Round": 1,
-        "Drafted By": "The Sage's Playmakers",
-        "WAR": 0.5602,
-        "WAR Rank": 74
-    },
-    {
-        "Player": "Cam Little",
-        "Player ID": "41062",
-        "Position": "K",
-        "Pick": 167,
-        "Round": 12,
-        "Drafted By": "Omaha Beach Real Estate",
-        "WAR": 0.554,
-        "WAR Rank": 75
-    },
-    {
-        "Player": "Alvin Kamara",
-        "Player ID": "30180",
-        "Position": "RB",
-        "Pick": 131,
-        "Round": 10,
-        "Drafted By": "Ozzy Stick",
-        "WAR": 0.5535,
-        "WAR Rank": 76
-    },
-    {
-        "Player": "KC Concepcion Jr.",
-        "Player ID": "42646",
+        "Player": "Michael Wilson",
+        "Player ID": "40121",
         "Position": "WR",
-        "Pick": 125,
-        "Round": 9,
-        "Drafted By": "Tsuga\u2019s Tuck Shop",
-        "WAR": 0.5412,
-        "WAR Rank": 77
-    },
-    {
-        "Player": "Kyle Monangai",
-        "Player ID": "42025",
-        "Position": "RB",
-        "Pick": 102,
-        "Round": 8,
-        "Drafted By": "Revy\u2019s Konstruction",
-        "WAR": 0.5381,
-        "WAR Rank": 78
-    },
-    {
-        "Player": "Jared Goff",
-        "Player ID": "29235",
-        "Position": "QB",
-        "Pick": 172,
-        "Round": 13,
-        "Drafted By": "Flow Brrr",
-        "WAR": 0.5353,
-        "WAR Rank": 79
-    },
-    {
-        "Player": "Harold Fannin Jr.",
-        "Player ID": "41877",
-        "Position": "TE",
-        "Pick": 67,
-        "Round": 5,
-        "Drafted By": "Revy\u2019s Konstruction",
-        "WAR": 0.5318,
-        "WAR Rank": 80
-    },
-    {
-        "Player": "Ka'imi Fairbairn",
-        "Player ID": "29792",
-        "Position": "K",
-        "Pick": 144,
-        "Round": 11,
-        "Drafted By": "Flow Brrr",
-        "WAR": 0.5293,
-        "WAR Rank": 81
-    },
-    {
-        "Player": "Trevor Lawrence",
-        "Player ID": "33389",
-        "Position": "QB",
-        "Pick": 95,
-        "Round": 7,
-        "Drafted By": "Revy\u2019s Konstruction",
-        "WAR": 0.5277,
-        "WAR Rank": 82
-    },
-    {
-        "Player": "DJ Moore",
-        "Player ID": "30994",
-        "Position": "WR",
-        "Pick": 57,
-        "Round": 5,
+        "Pick": 84,
+        "Round": 6,
         "Drafted By": "Ma\u00eetre Stick",
-        "WAR": 0.5228,
-        "WAR Rank": 83
+        "WAR": 0.689,
+        "WAR Rank": 69
     },
     {
-        "Player": "Emeka Egbuka",
-        "Player ID": "41804",
-        "Position": "WR",
-        "Pick": 34,
-        "Round": 3,
-        "Drafted By": "You gotta be Falcon kiddin me",
-        "WAR": 0.5176,
-        "WAR Rank": 84
-    },
-    {
-        "Player": "Drake Maye",
-        "Player ID": "40881",
-        "Position": "QB",
-        "Pick": 63,
-        "Round": 5,
-        "Drafted By": "Hunter\u2019s Hunters",
-        "WAR": 0.5165,
-        "WAR Rank": 85
-    },
-    {
-        "Player": "Will Reichard",
-        "Player ID": "41093",
-        "Position": "K",
-        "Pick": 199,
-        "Round": 15,
-        "Drafted By": "Girder\u2019s 6 Cookies",
-        "WAR": 0.5064,
-        "WAR Rank": 86
-    },
-    {
-        "Player": "Justice Hill",
-        "Player ID": "31945",
+        "Player": "Jacory Croskey-Merritt",
+        "Player ID": "42010",
         "Position": "RB",
-        "Pick": 204,
-        "Round": 15,
-        "Drafted By": "Supernova\u2019s Studs",
-        "WAR": 0.5025,
-        "WAR Rank": 87
-    },
-    {
-        "Player": "Caleb Williams",
-        "Player ID": "40900",
-        "Position": "QB",
-        "Pick": 90,
-        "Round": 7,
-        "Drafted By": "You gotta be Falcon kiddin me",
-        "WAR": 0.4996,
-        "WAR Rank": 88
-    },
-    {
-        "Player": "Khalil Shakir",
-        "Player ID": "34104",
-        "Position": "WR",
-        "Pick": 127,
-        "Round": 10,
-        "Drafted By": "Pad D's",
-        "WAR": 0.4982,
-        "WAR Rank": 89
+        "Pick": 109,
+        "Round": 8,
+        "Drafted By": "Flow Brrr",
+        "WAR": 0.6865,
+        "WAR Rank": 70
     },
     {
         "Player": "Jakobi Meyers",
@@ -896,28 +706,98 @@
         "Pick": 112,
         "Round": 8,
         "Drafted By": "Ma\u00eetre Stick",
-        "WAR": 0.4805,
-        "WAR Rank": 90
+        "WAR": 0.6813,
+        "WAR Rank": 71
     },
     {
-        "Player": "Woody Marks",
-        "Player ID": "41902",
-        "Position": "RB",
-        "Pick": 113,
-        "Round": 9,
+        "Player": "DJ Moore",
+        "Player ID": "30994",
+        "Position": "WR",
+        "Pick": 57,
+        "Round": 5,
         "Drafted By": "Ma\u00eetre Stick",
-        "WAR": 0.4729,
-        "WAR Rank": 91
+        "WAR": 0.6793,
+        "WAR Rank": 72
     },
     {
-        "Player": "T.J. Hockenson",
-        "Player ID": "31840",
-        "Position": "TE",
-        "Pick": 193,
-        "Round": 14,
+        "Player": "Kyle Monangai",
+        "Player ID": "42025",
+        "Position": "RB",
+        "Pick": 102,
+        "Round": 8,
+        "Drafted By": "Revy\u2019s Konstruction",
+        "WAR": 0.672,
+        "WAR Rank": 73
+    },
+    {
+        "Player": "Khalil Shakir",
+        "Player ID": "34104",
+        "Position": "WR",
+        "Pick": 127,
+        "Round": 10,
+        "Drafted By": "Pad D's",
+        "WAR": 0.6698,
+        "WAR Rank": 74
+    },
+    {
+        "Player": "Jared Goff",
+        "Player ID": "29235",
+        "Position": "QB",
+        "Pick": 172,
+        "Round": 13,
         "Drafted By": "Flow Brrr",
-        "WAR": 0.4605,
-        "WAR Rank": 92
+        "WAR": 0.6662,
+        "WAR Rank": 75
+    },
+    {
+        "Player": "KC Concepcion Jr.",
+        "Player ID": "42646",
+        "Position": "WR",
+        "Pick": 125,
+        "Round": 9,
+        "Drafted By": "Tsuga\u2019s Tuck Shop",
+        "WAR": 0.6604,
+        "WAR Rank": 76
+    },
+    {
+        "Player": "Mike Evans",
+        "Player ID": "27535",
+        "Position": "WR",
+        "Pick": 69,
+        "Round": 5,
+        "Drafted By": "Tsuga\u2019s Tuck Shop",
+        "WAR": 0.639,
+        "WAR Rank": 77
+    },
+    {
+        "Player": "Harold Fannin Jr.",
+        "Player ID": "41877",
+        "Position": "TE",
+        "Pick": 67,
+        "Round": 5,
+        "Drafted By": "Revy\u2019s Konstruction",
+        "WAR": 0.6342,
+        "WAR Rank": 78
+    },
+    {
+        "Player": "Ka'imi Fairbairn",
+        "Player ID": "29792",
+        "Position": "K",
+        "Pick": 144,
+        "Round": 11,
+        "Drafted By": "Flow Brrr",
+        "WAR": 0.626,
+        "WAR Rank": 79
+    },
+    {
+        "Player": "Steelers",
+        "Player ID": "100023",
+        "Position": "DEF",
+        "Pick": 206,
+        "Round": 15,
+        "Drafted By": "Ozzy Stick",
+        "WAR": 0.6126,
+        "WAR Rank": 80
     },
     {
         "Player": "Tre Tucker",
@@ -926,18 +806,38 @@
         "Pick": 139,
         "Round": 10,
         "Drafted By": "Omaha Beach Real Estate",
-        "WAR": 0.4552,
-        "WAR Rank": 93
+        "WAR": 0.6084,
+        "WAR Rank": 81
     },
     {
-        "Player": "Emanuel Wilson",
-        "Player ID": "40707",
+        "Player": "Justice Hill",
+        "Player ID": "31945",
         "Position": "RB",
-        "Pick": 208,
+        "Pick": 204,
         "Round": 15,
-        "Drafted By": "The Sage's Playmakers",
-        "WAR": 0.4387,
-        "WAR Rank": 94
+        "Drafted By": "Supernova\u2019s Studs",
+        "WAR": 0.5967,
+        "WAR Rank": 82
+    },
+    {
+        "Player": "Patrick Mahomes",
+        "Player ID": "30123",
+        "Position": "QB",
+        "Pick": 153,
+        "Round": 11,
+        "Drafted By": "Tsuga\u2019s Tuck Shop",
+        "WAR": 0.5958,
+        "WAR Rank": 83
+    },
+    {
+        "Player": "Cam Little",
+        "Player ID": "41062",
+        "Position": "K",
+        "Pick": 167,
+        "Round": 12,
+        "Drafted By": "Omaha Beach Real Estate",
+        "WAR": 0.5783,
+        "WAR Rank": 84
     },
     {
         "Player": "Zach Charbonnet",
@@ -946,8 +846,178 @@
         "Pick": 133,
         "Round": 10,
         "Drafted By": "Supernova\u2019s Studs",
-        "WAR": 0.4314,
+        "WAR": 0.5739,
+        "WAR Rank": 85
+    },
+    {
+        "Player": "Saquon Barkley",
+        "Player ID": "30972",
+        "Position": "RB",
+        "Pick": 12,
+        "Round": 1,
+        "Drafted By": "The Sage's Playmakers",
+        "WAR": 0.5731,
+        "WAR Rank": 86
+    },
+    {
+        "Player": "Josh Jacobs",
+        "Player ID": "31856",
+        "Position": "RB",
+        "Pick": 40,
+        "Round": 3,
+        "Drafted By": "The Sage's Playmakers",
+        "WAR": 0.5718,
+        "WAR Rank": 87
+    },
+    {
+        "Player": "Seahawks",
+        "Player ID": "100026",
+        "Position": "DEF",
+        "Pick": 163,
+        "Round": 12,
+        "Drafted By": "You gotta be Falcon kiddin me",
+        "WAR": 0.5557,
+        "WAR Rank": 88
+    },
+    {
+        "Player": "Emeka Egbuka",
+        "Player ID": "41804",
+        "Position": "WR",
+        "Pick": 34,
+        "Round": 3,
+        "Drafted By": "You gotta be Falcon kiddin me",
+        "WAR": 0.5401,
+        "WAR Rank": 89
+    },
+    {
+        "Player": "Travis Etienne Jr.",
+        "Player ID": "33413",
+        "Position": "RB",
+        "Pick": 46,
+        "Round": 4,
+        "Drafted By": "Revy\u2019s Konstruction",
+        "WAR": 0.5359,
+        "WAR Rank": 90
+    },
+    {
+        "Player": "Caleb Williams",
+        "Player ID": "40900",
+        "Position": "QB",
+        "Pick": 90,
+        "Round": 7,
+        "Drafted By": "You gotta be Falcon kiddin me",
+        "WAR": 0.5348,
+        "WAR Rank": 91
+    },
+    {
+        "Player": "Ladd McConkey",
+        "Player ID": "40908",
+        "Position": "WR",
+        "Pick": 44,
+        "Round": 4,
+        "Drafted By": "Tsuga\u2019s Tuck Shop",
+        "WAR": 0.5264,
+        "WAR Rank": 92
+    },
+    {
+        "Player": "Drake Maye",
+        "Player ID": "40881",
+        "Position": "QB",
+        "Pick": 63,
+        "Round": 5,
+        "Drafted By": "Hunter\u2019s Hunters",
+        "WAR": 0.5176,
+        "WAR Rank": 93
+    },
+    {
+        "Player": "Woody Marks",
+        "Player ID": "41902",
+        "Position": "RB",
+        "Pick": 113,
+        "Round": 9,
+        "Drafted By": "Ma\u00eetre Stick",
+        "WAR": 0.5143,
+        "WAR Rank": 94
+    },
+    {
+        "Player": "Alvin Kamara",
+        "Player ID": "30180",
+        "Position": "RB",
+        "Pick": 131,
+        "Round": 10,
+        "Drafted By": "Ozzy Stick",
+        "WAR": 0.5136,
         "WAR Rank": 95
+    },
+    {
+        "Player": "Will Reichard",
+        "Player ID": "41093",
+        "Position": "K",
+        "Pick": 199,
+        "Round": 15,
+        "Drafted By": "Girder\u2019s 6 Cookies",
+        "WAR": 0.4945,
+        "WAR Rank": 96
+    },
+    {
+        "Player": "T.J. Hockenson",
+        "Player ID": "31840",
+        "Position": "TE",
+        "Pick": 193,
+        "Round": 14,
+        "Drafted By": "Flow Brrr",
+        "WAR": 0.4822,
+        "WAR Rank": 97
+    },
+    {
+        "Player": "Emanuel Wilson",
+        "Player ID": "40707",
+        "Position": "RB",
+        "Pick": 208,
+        "Round": 15,
+        "Drafted By": "The Sage's Playmakers",
+        "WAR": 0.4644,
+        "WAR Rank": 98
+    },
+    {
+        "Player": "DK Metcalf",
+        "Player ID": "31896",
+        "Position": "WR",
+        "Pick": 82,
+        "Round": 6,
+        "Drafted By": "Girder\u2019s 6 Cookies",
+        "WAR": 0.463,
+        "WAR Rank": 99
+    },
+    {
+        "Player": "Trevor Lawrence",
+        "Player ID": "33389",
+        "Position": "QB",
+        "Pick": 95,
+        "Round": 7,
+        "Drafted By": "Revy\u2019s Konstruction",
+        "WAR": 0.4479,
+        "WAR Rank": 100
+    },
+    {
+        "Player": "Chris Boswell",
+        "Player ID": "28188",
+        "Position": "K",
+        "Pick": 188,
+        "Round": 14,
+        "Drafted By": "Big Bad Hokkkk",
+        "WAR": 0.4467,
+        "WAR Rank": 101
+    },
+    {
+        "Player": "Caleb Douglas",
+        "Player ID": "42697",
+        "Position": "WR",
+        "Pick": 138,
+        "Round": 10,
+        "Drafted By": "Girder\u2019s 6 Cookies",
+        "WAR": 0.4452,
+        "WAR Rank": 102
     },
     {
         "Player": "David Montgomery",
@@ -957,37 +1027,17 @@
         "Round": 4,
         "Drafted By": "Hunter\u2019s Hunters",
         "WAR": 0.4246,
-        "WAR Rank": 96
+        "WAR Rank": 103
     },
     {
-        "Player": "Seahawks",
-        "Player ID": "100026",
-        "Position": "DEF",
-        "Pick": 163,
-        "Round": 12,
-        "Drafted By": "You gotta be Falcon kiddin me",
-        "WAR": 0.4236,
-        "WAR Rank": 97
-    },
-    {
-        "Player": "Travis Etienne Jr.",
-        "Player ID": "33413",
-        "Position": "RB",
-        "Pick": 46,
-        "Round": 4,
+        "Player": "Evan McPherson",
+        "Player ID": "33537",
+        "Position": "K",
+        "Pick": 207,
+        "Round": 15,
         "Drafted By": "Revy\u2019s Konstruction",
-        "WAR": 0.4175,
-        "WAR Rank": 98
-    },
-    {
-        "Player": "Josh Jacobs",
-        "Player ID": "31856",
-        "Position": "RB",
-        "Pick": 40,
-        "Round": 3,
-        "Drafted By": "The Sage's Playmakers",
-        "WAR": 0.4149,
-        "WAR Rank": 99
+        "WAR": 0.3976,
+        "WAR Rank": 104
     },
     {
         "Player": "Rashee Rice",
@@ -996,88 +1046,18 @@
         "Pick": 29,
         "Round": 3,
         "Drafted By": "Ma\u00eetre Stick",
-        "WAR": 0.4102,
-        "WAR Rank": 100
-    },
-    {
-        "Player": "DK Metcalf",
-        "Player ID": "31896",
-        "Position": "WR",
-        "Pick": 82,
-        "Round": 6,
-        "Drafted By": "Girder\u2019s 6 Cookies",
-        "WAR": 0.4018,
-        "WAR Rank": 101
-    },
-    {
-        "Player": "Chris Boswell",
-        "Player ID": "28188",
-        "Position": "K",
-        "Pick": 188,
-        "Round": 14,
-        "Drafted By": "Big Bad Hokkkk",
-        "WAR": 0.3983,
-        "WAR Rank": 102
-    },
-    {
-        "Player": "Ladd McConkey",
-        "Player ID": "40908",
-        "Position": "WR",
-        "Pick": 44,
-        "Round": 4,
-        "Drafted By": "Tsuga\u2019s Tuck Shop",
-        "WAR": 0.3938,
-        "WAR Rank": 103
-    },
-    {
-        "Player": "Caleb Douglas",
-        "Player ID": "42697",
-        "Position": "WR",
-        "Pick": 138,
-        "Round": 10,
-        "Drafted By": "Girder\u2019s 6 Cookies",
-        "WAR": 0.3805,
-        "WAR Rank": 104
-    },
-    {
-        "Player": "Denzel Boston",
-        "Player ID": "42661",
-        "Position": "WR",
-        "Pick": 152,
-        "Round": 11,
-        "Drafted By": "The Sage's Playmakers",
-        "WAR": 0.3798,
+        "WAR": 0.3924,
         "WAR Rank": 105
     },
     {
-        "Player": "Broncos",
-        "Player ID": "100007",
-        "Position": "DEF",
-        "Pick": 162,
-        "Round": 12,
-        "Drafted By": "Hunter\u2019s Hunters",
-        "WAR": 0.3748,
+        "Player": "Dylan Sampson",
+        "Player ID": "41907",
+        "Position": "RB",
+        "Pick": 151,
+        "Round": 11,
+        "Drafted By": "Revy\u2019s Konstruction",
+        "WAR": 0.3755,
         "WAR Rank": 106
-    },
-    {
-        "Player": "Brandon Aubrey",
-        "Player ID": "40819",
-        "Position": "K",
-        "Pick": 105,
-        "Round": 8,
-        "Drafted By": "Supernova\u2019s Studs",
-        "WAR": 0.3519,
-        "WAR Rank": 107
-    },
-    {
-        "Player": "Sam LaPorta",
-        "Player ID": "40064",
-        "Position": "TE",
-        "Pick": 78,
-        "Round": 6,
-        "Drafted By": "Hunter\u2019s Hunters",
-        "WAR": 0.3433,
-        "WAR Rank": 108
     },
     {
         "Player": "Jaylen Waddle",
@@ -1086,8 +1066,8 @@
         "Pick": 45,
         "Round": 4,
         "Drafted By": "The Sage's Playmakers",
-        "WAR": 0.3403,
-        "WAR Rank": 109
+        "WAR": 0.3725,
+        "WAR Rank": 107
     },
     {
         "Player": "Jake Bates",
@@ -1096,7 +1076,27 @@
         "Pick": 150,
         "Round": 11,
         "Drafted By": "Ozzy Stick",
-        "WAR": 0.3374,
+        "WAR": 0.3616,
+        "WAR Rank": 108
+    },
+    {
+        "Player": "Brandon Aubrey",
+        "Player ID": "40819",
+        "Position": "K",
+        "Pick": 105,
+        "Round": 8,
+        "Drafted By": "Supernova\u2019s Studs",
+        "WAR": 0.3521,
+        "WAR Rank": 109
+    },
+    {
+        "Player": "Jordan Mason",
+        "Player ID": "34320",
+        "Position": "RB",
+        "Pick": 104,
+        "Round": 8,
+        "Drafted By": "Big Bad Hokkkk",
+        "WAR": 0.3393,
         "WAR Rank": 110
     },
     {
@@ -1106,8 +1106,38 @@
         "Pick": 201,
         "Round": 15,
         "Drafted By": "No Punts Intented",
-        "WAR": 0.3352,
+        "WAR": 0.3356,
         "WAR Rank": 111
+    },
+    {
+        "Player": "Denzel Boston",
+        "Player ID": "42661",
+        "Position": "WR",
+        "Pick": 152,
+        "Round": 11,
+        "Drafted By": "The Sage's Playmakers",
+        "WAR": 0.3355,
+        "WAR Rank": 112
+    },
+    {
+        "Player": "Broncos",
+        "Player ID": "100007",
+        "Position": "DEF",
+        "Pick": 162,
+        "Round": 12,
+        "Drafted By": "Hunter\u2019s Hunters",
+        "WAR": 0.3269,
+        "WAR Rank": 113
+    },
+    {
+        "Player": "Sam LaPorta",
+        "Player ID": "40064",
+        "Position": "TE",
+        "Pick": 78,
+        "Round": 6,
+        "Drafted By": "Hunter\u2019s Hunters",
+        "WAR": 0.3167,
+        "WAR Rank": 114
     },
     {
         "Player": "Chris Rodriguez Jr.",
@@ -1117,17 +1147,7 @@
         "Round": 9,
         "Drafted By": "Flow Brrr",
         "WAR": 0.305,
-        "WAR Rank": 112
-    },
-    {
-        "Player": "Samaje Perine",
-        "Player ID": "30227",
-        "Position": "RB",
-        "Pick": 203,
-        "Round": 15,
-        "Drafted By": "Hunter\u2019s Hunters",
-        "WAR": 0.2976,
-        "WAR Rank": 113
+        "WAR Rank": 115
     },
     {
         "Player": "Kenny Gainwell",
@@ -1136,27 +1156,7 @@
         "Pick": 97,
         "Round": 7,
         "Drafted By": "Tsuga\u2019s Tuck Shop",
-        "WAR": 0.2957,
-        "WAR Rank": 114
-    },
-    {
-        "Player": "Evan McPherson",
-        "Player ID": "33537",
-        "Position": "K",
-        "Pick": 207,
-        "Round": 15,
-        "Drafted By": "Revy\u2019s Konstruction",
-        "WAR": 0.2891,
-        "WAR Rank": 115
-    },
-    {
-        "Player": "Rachaad White",
-        "Player ID": "34047",
-        "Position": "RB",
-        "Pick": 100,
-        "Round": 8,
-        "Drafted By": "Tsuga\u2019s Tuck Shop",
-        "WAR": 0.2877,
+        "WAR": 0.2958,
         "WAR Rank": 116
     },
     {
@@ -1166,18 +1166,28 @@
         "Pick": 31,
         "Round": 3,
         "Drafted By": "Girder\u2019s 6 Cookies",
-        "WAR": 0.2813,
+        "WAR": 0.2814,
         "WAR Rank": 117
     },
     {
-        "Player": "Jordan Mason",
-        "Player ID": "34320",
+        "Player": "Samaje Perine",
+        "Player ID": "30227",
         "Position": "RB",
-        "Pick": 104,
-        "Round": 8,
-        "Drafted By": "Big Bad Hokkkk",
-        "WAR": 0.2681,
+        "Pick": 203,
+        "Round": 15,
+        "Drafted By": "Hunter\u2019s Hunters",
+        "WAR": 0.2758,
         "WAR Rank": 118
+    },
+    {
+        "Player": "Rachaad White",
+        "Player ID": "34047",
+        "Position": "RB",
+        "Pick": 100,
+        "Round": 8,
+        "Drafted By": "Tsuga\u2019s Tuck Shop",
+        "WAR": 0.2704,
+        "WAR Rank": 119
     },
     {
         "Player": "Adonai Mitchell",
@@ -1186,8 +1196,8 @@
         "Pick": 143,
         "Round": 11,
         "Drafted By": "Girder\u2019s 6 Cookies",
-        "WAR": 0.2673,
-        "WAR Rank": 119
+        "WAR": 0.2688,
+        "WAR Rank": 120
     },
     {
         "Player": "Dalton Kincaid",
@@ -1196,17 +1206,7 @@
         "Pick": 86,
         "Round": 7,
         "Drafted By": "Omaha Beach Real Estate",
-        "WAR": 0.2659,
-        "WAR Rank": 120
-    },
-    {
-        "Player": "Tyler Warren",
-        "Player ID": "41799",
-        "Position": "TE",
-        "Pick": 54,
-        "Round": 4,
-        "Drafted By": "Girder\u2019s 6 Cookies",
-        "WAR": 0.2655,
+        "WAR": 0.2634,
         "WAR Rank": 121
     },
     {
@@ -1216,38 +1216,18 @@
         "Pick": 165,
         "Round": 12,
         "Drafted By": "Flow Brrr",
-        "WAR": 0.2629,
+        "WAR": 0.263,
         "WAR Rank": 122
     },
     {
-        "Player": "Omar Cooper Jr.",
-        "Player ID": "42652",
-        "Position": "WR",
-        "Pick": 158,
-        "Round": 12,
-        "Drafted By": "Revy\u2019s Konstruction",
-        "WAR": 0.2548,
+        "Player": "Tyler Warren",
+        "Player ID": "41799",
+        "Position": "TE",
+        "Pick": 54,
+        "Round": 4,
+        "Drafted By": "Girder\u2019s 6 Cookies",
+        "WAR": 0.2462,
         "WAR Rank": 123
-    },
-    {
-        "Player": "Rams",
-        "Player ID": "100014",
-        "Position": "DEF",
-        "Pick": 164,
-        "Round": 12,
-        "Drafted By": "No Punts Intented",
-        "WAR": 0.2541,
-        "WAR Rank": 124
-    },
-    {
-        "Player": "Dylan Sampson",
-        "Player ID": "41907",
-        "Position": "RB",
-        "Pick": 151,
-        "Round": 11,
-        "Drafted By": "Revy\u2019s Konstruction",
-        "WAR": 0.2426,
-        "WAR Rank": 125
     },
     {
         "Player": "Texans",
@@ -1257,27 +1237,17 @@
         "Round": 9,
         "Drafted By": "Supernova\u2019s Studs",
         "WAR": 0.2308,
-        "WAR Rank": 126
+        "WAR Rank": 124
     },
     {
-        "Player": "Rico Dowdle",
-        "Player ID": "33100",
-        "Position": "RB",
-        "Pick": 87,
-        "Round": 7,
-        "Drafted By": "Girder\u2019s 6 Cookies",
-        "WAR": 0.2288,
-        "WAR Rank": 127
-    },
-    {
-        "Player": "Josh Downs",
-        "Player ID": "40126",
+        "Player": "Omar Cooper Jr.",
+        "Player ID": "42652",
         "Position": "WR",
-        "Pick": 73,
-        "Round": 6,
-        "Drafted By": "The Sage's Playmakers",
-        "WAR": 0.2271,
-        "WAR Rank": 128
+        "Pick": 158,
+        "Round": 12,
+        "Drafted By": "Revy\u2019s Konstruction",
+        "WAR": 0.2305,
+        "WAR Rank": 125
     },
     {
         "Player": "Wan'Dale Robinson",
@@ -1287,7 +1257,27 @@
         "Round": 9,
         "Drafted By": "No Punts Intented",
         "WAR": 0.2238,
-        "WAR Rank": 129
+        "WAR Rank": 126
+    },
+    {
+        "Player": "Rico Dowdle",
+        "Player ID": "33100",
+        "Position": "RB",
+        "Pick": 87,
+        "Round": 7,
+        "Drafted By": "Girder\u2019s 6 Cookies",
+        "WAR": 0.223,
+        "WAR Rank": 127
+    },
+    {
+        "Player": "J.K. Dobbins",
+        "Player ID": "32725",
+        "Position": "RB",
+        "Pick": 80,
+        "Round": 6,
+        "Drafted By": "No Punts Intented",
+        "WAR": 0.2223,
+        "WAR Rank": 128
     },
     {
         "Player": "Brian Robinson Jr.",
@@ -1296,17 +1286,27 @@
         "Pick": 149,
         "Round": 11,
         "Drafted By": "Big Bad Hokkkk",
-        "WAR": 0.221,
+        "WAR": 0.2209,
+        "WAR Rank": 129
+    },
+    {
+        "Player": "Rams",
+        "Player ID": "100014",
+        "Position": "DEF",
+        "Pick": 164,
+        "Round": 12,
+        "Drafted By": "No Punts Intented",
+        "WAR": 0.2062,
         "WAR Rank": 130
     },
     {
-        "Player": "Cameron Dicker",
-        "Player ID": "34344",
-        "Position": "K",
-        "Pick": 147,
-        "Round": 11,
-        "Drafted By": "Hunter\u2019s Hunters",
-        "WAR": 0.1947,
+        "Player": "Romeo Doubs",
+        "Player ID": "34088",
+        "Position": "WR",
+        "Pick": 122,
+        "Round": 9,
+        "Drafted By": "Ozzy Stick",
+        "WAR": 0.1898,
         "WAR Rank": 131
     },
     {
@@ -1316,48 +1316,28 @@
         "Pick": 145,
         "Round": 11,
         "Drafted By": "No Punts Intented",
-        "WAR": 0.1776,
+        "WAR": 0.1898,
         "WAR Rank": 132
     },
     {
-        "Player": "Jayden Daniels",
-        "Player ID": "40896",
-        "Position": "QB",
-        "Pick": 58,
-        "Round": 5,
-        "Drafted By": "Omaha Beach Real Estate",
-        "WAR": 0.1717,
+        "Player": "Josh Downs",
+        "Player ID": "40126",
+        "Position": "WR",
+        "Pick": 73,
+        "Round": 6,
+        "Drafted By": "The Sage's Playmakers",
+        "WAR": 0.1885,
         "WAR Rank": 133
     },
     {
-        "Player": "Romeo Doubs",
-        "Player ID": "34088",
-        "Position": "WR",
-        "Pick": 122,
-        "Round": 9,
-        "Drafted By": "Ozzy Stick",
-        "WAR": 0.161,
-        "WAR Rank": 134
-    },
-    {
-        "Player": "Lions",
-        "Player ID": "100008",
+        "Player": "Patriots",
+        "Player ID": "100017",
         "Position": "DEF",
-        "Pick": 195,
-        "Round": 14,
-        "Drafted By": "Omaha Beach Real Estate",
-        "WAR": 0.1591,
-        "WAR Rank": 135
-    },
-    {
-        "Player": "J.K. Dobbins",
-        "Player ID": "32725",
-        "Position": "RB",
-        "Pick": 80,
-        "Round": 6,
-        "Drafted By": "No Punts Intented",
-        "WAR": 0.1548,
-        "WAR Rank": 136
+        "Pick": 182,
+        "Round": 13,
+        "Drafted By": "Pad D's",
+        "WAR": 0.18,
+        "WAR Rank": 134
     },
     {
         "Player": "Makai Lemon",
@@ -1366,7 +1346,27 @@
         "Pick": 106,
         "Round": 8,
         "Drafted By": "Hunter\u2019s Hunters",
-        "WAR": 0.1542,
+        "WAR": 0.1746,
+        "WAR Rank": 135
+    },
+    {
+        "Player": "Cameron Dicker",
+        "Player ID": "34344",
+        "Position": "K",
+        "Pick": 147,
+        "Round": 11,
+        "Drafted By": "Hunter\u2019s Hunters",
+        "WAR": 0.1707,
+        "WAR Rank": 136
+    },
+    {
+        "Player": "Jayden Daniels",
+        "Player ID": "40896",
+        "Position": "QB",
+        "Pick": 58,
+        "Round": 5,
+        "Drafted By": "Omaha Beach Real Estate",
+        "WAR": 0.1682,
         "WAR Rank": 137
     },
     {
@@ -1376,17 +1376,17 @@
         "Pick": 61,
         "Round": 5,
         "Drafted By": "No Punts Intented",
-        "WAR": 0.1474,
+        "WAR": 0.1475,
         "WAR Rank": 138
     },
     {
-        "Player": "Tank Dell",
-        "Player ID": "40097",
-        "Position": "WR",
-        "Pick": 121,
-        "Round": 9,
-        "Drafted By": "Big Bad Hokkkk",
-        "WAR": 0.1416,
+        "Player": "Lions",
+        "Player ID": "100008",
+        "Position": "DEF",
+        "Pick": 195,
+        "Round": 14,
+        "Drafted By": "Omaha Beach Real Estate",
+        "WAR": 0.147,
         "WAR Rank": 139
     },
     {
@@ -1396,8 +1396,18 @@
         "Pick": 43,
         "Round": 4,
         "Drafted By": "Pad D's",
-        "WAR": 0.1344,
+        "WAR": 0.1345,
         "WAR Rank": 140
+    },
+    {
+        "Player": "Tank Dell",
+        "Player ID": "40097",
+        "Position": "WR",
+        "Pick": 121,
+        "Round": 9,
+        "Drafted By": "Big Bad Hokkkk",
+        "WAR": 0.1299,
+        "WAR Rank": 141
     },
     {
         "Player": "De'Von Achane",
@@ -1407,7 +1417,7 @@
         "Round": 2,
         "Drafted By": "The Sage's Playmakers",
         "WAR": 0.1154,
-        "WAR Rank": 141
+        "WAR Rank": 142
     },
     {
         "Player": "Dallas Goedert",
@@ -1416,28 +1426,28 @@
         "Pick": 119,
         "Round": 9,
         "Drafted By": "Hunter\u2019s Hunters",
-        "WAR": 0.1041,
-        "WAR Rank": 142
-    },
-    {
-        "Player": "Hunter Henry",
-        "Player ID": "29269",
-        "Position": "TE",
-        "Pick": 170,
-        "Round": 13,
-        "Drafted By": "Omaha Beach Real Estate",
-        "WAR": 0.1036,
+        "WAR": 0.104,
         "WAR Rank": 143
     },
     {
-        "Player": "Matthew Stafford",
-        "Player ID": "9265",
-        "Position": "QB",
-        "Pick": 160,
-        "Round": 12,
-        "Drafted By": "Big Bad Hokkkk",
-        "WAR": 0.1,
+        "Player": "Jordyn Tyson",
+        "Player ID": "42630",
+        "Position": "WR",
+        "Pick": 72,
+        "Round": 6,
+        "Drafted By": "Tsuga\u2019s Tuck Shop",
+        "WAR": 0.1015,
         "WAR Rank": 144
+    },
+    {
+        "Player": "Kaelon Black",
+        "Player ID": "42712",
+        "Position": "RB",
+        "Pick": 196,
+        "Round": 14,
+        "Drafted By": "Ma\u00eetre Stick",
+        "WAR": 0.0986,
+        "WAR Rank": 145
     },
     {
         "Player": "Jalen Hurts",
@@ -1447,77 +1457,17 @@
         "Round": 5,
         "Drafted By": "Girder\u2019s 6 Cookies",
         "WAR": 0.0971,
-        "WAR Rank": 145
-    },
-    {
-        "Player": "Brenton Strange",
-        "Player ID": "40078",
-        "Position": "TE",
-        "Pick": 146,
-        "Round": 11,
-        "Drafted By": "You gotta be Falcon kiddin me",
-        "WAR": 0.0966,
         "WAR Rank": 146
     },
     {
-        "Player": "Patriots",
-        "Player ID": "100017",
-        "Position": "DEF",
-        "Pick": 182,
+        "Player": "Hunter Henry",
+        "Player ID": "29269",
+        "Position": "TE",
+        "Pick": 170,
         "Round": 13,
-        "Drafted By": "Pad D's",
-        "WAR": 0.0954,
+        "Drafted By": "Omaha Beach Real Estate",
+        "WAR": 0.0951,
         "WAR Rank": 147
-    },
-    {
-        "Player": "Colston Loveland",
-        "Player ID": "41795",
-        "Position": "TE",
-        "Pick": 33,
-        "Round": 3,
-        "Drafted By": "No Punts Intented",
-        "WAR": 0.0853,
-        "WAR Rank": 148
-    },
-    {
-        "Player": "Kimani Vidal",
-        "Player ID": "41052",
-        "Position": "RB",
-        "Pick": 202,
-        "Round": 15,
-        "Drafted By": "You gotta be Falcon kiddin me",
-        "WAR": 0.0834,
-        "WAR Rank": 149
-    },
-    {
-        "Player": "MarShawn Lloyd",
-        "Player ID": "40971",
-        "Position": "RB",
-        "Pick": 168,
-        "Round": 12,
-        "Drafted By": "Ma\u00eetre Stick",
-        "WAR": 0.0824,
-        "WAR Rank": 150
-    },
-    {
-        "Player": "Tyler Loop",
-        "Player ID": "41988",
-        "Position": "K",
-        "Pick": 191,
-        "Round": 14,
-        "Drafted By": "You gotta be Falcon kiddin me",
-        "WAR": 0.074,
-        "WAR Rank": 151
-    },
-    {
-        "Player": "Tucker Kraft",
-        "Player ID": "40102",
-        "Position": "TE",
-        "Pick": 75,
-        "Round": 6,
-        "Drafted By": "Ozzy Stick",
-        "WAR": 0.056,
-        "WAR Rank": 152
     },
     {
         "Player": "Jordan Addison",
@@ -1526,27 +1476,77 @@
         "Pick": 92,
         "Round": 7,
         "Drafted By": "Supernova\u2019s Studs",
-        "WAR": 0.0537,
+        "WAR": 0.0897,
+        "WAR Rank": 148
+    },
+    {
+        "Player": "Jonathon Brooks",
+        "Player ID": "40926",
+        "Position": "RB",
+        "Pick": 91,
+        "Round": 7,
+        "Drafted By": "Hunter\u2019s Hunters",
+        "WAR": 0.0856,
+        "WAR Rank": 149
+    },
+    {
+        "Player": "Colston Loveland",
+        "Player ID": "41795",
+        "Position": "TE",
+        "Pick": 33,
+        "Round": 3,
+        "Drafted By": "No Punts Intented",
+        "WAR": 0.0851,
+        "WAR Rank": 150
+    },
+    {
+        "Player": "Kimani Vidal",
+        "Player ID": "41052",
+        "Position": "RB",
+        "Pick": 202,
+        "Round": 15,
+        "Drafted By": "You gotta be Falcon kiddin me",
+        "WAR": 0.0833,
+        "WAR Rank": 151
+    },
+    {
+        "Player": "MarShawn Lloyd",
+        "Player ID": "40971",
+        "Position": "RB",
+        "Pick": 168,
+        "Round": 12,
+        "Drafted By": "Ma\u00eetre Stick",
+        "WAR": 0.0823,
+        "WAR Rank": 152
+    },
+    {
+        "Player": "Tyler Loop",
+        "Player ID": "41988",
+        "Position": "K",
+        "Pick": 191,
+        "Round": 14,
+        "Drafted By": "You gotta be Falcon kiddin me",
+        "WAR": 0.0741,
         "WAR Rank": 153
     },
     {
-        "Player": "Xavier Worthy",
-        "Player ID": "40877",
-        "Position": "WR",
-        "Pick": 115,
-        "Round": 9,
-        "Drafted By": "Girder\u2019s 6 Cookies",
-        "WAR": 0.0468,
+        "Player": "Tucker Kraft",
+        "Player ID": "40102",
+        "Position": "TE",
+        "Pick": 75,
+        "Round": 6,
+        "Drafted By": "Ozzy Stick",
+        "WAR": 0.0644,
         "WAR Rank": 154
     },
     {
-        "Player": "Jordyn Tyson",
-        "Player ID": "42630",
-        "Position": "WR",
-        "Pick": 72,
-        "Round": 6,
-        "Drafted By": "Tsuga\u2019s Tuck Shop",
-        "WAR": 0.0462,
+        "Player": "Isiah Pacheco",
+        "Player ID": "34207",
+        "Position": "RB",
+        "Pick": 136,
+        "Round": 10,
+        "Drafted By": "No Punts Intented",
+        "WAR": 0.0436,
         "WAR Rank": 155
     },
     {
@@ -1556,27 +1556,27 @@
         "Pick": 176,
         "Round": 13,
         "Drafted By": "Supernova\u2019s Studs",
-        "WAR": 0.043,
+        "WAR": 0.0432,
         "WAR Rank": 156
     },
     {
-        "Player": "Germie Bernard",
-        "Player ID": "42669",
-        "Position": "WR",
-        "Pick": 189,
-        "Round": 14,
-        "Drafted By": "Supernova\u2019s Studs",
-        "WAR": 0.0325,
+        "Player": "Eddy Pineiro",
+        "Player ID": "31482",
+        "Position": "K",
+        "Pick": 181,
+        "Round": 13,
+        "Drafted By": "Tsuga\u2019s Tuck Shop",
+        "WAR": 0.0372,
         "WAR Rank": 157
     },
     {
-        "Player": "Kaelon Black",
-        "Player ID": "42712",
-        "Position": "RB",
-        "Pick": 196,
-        "Round": 14,
-        "Drafted By": "Ma\u00eetre Stick",
-        "WAR": 0.0034,
+        "Player": "Juwan Johnson",
+        "Player ID": "33113",
+        "Position": "TE",
+        "Pick": 173,
+        "Round": 13,
+        "Drafted By": "No Punts Intented",
+        "WAR": 0.0277,
         "WAR Rank": 158
     },
     {
@@ -1586,8 +1586,38 @@
         "Pick": 71,
         "Round": 6,
         "Drafted By": "Pad D's",
-        "WAR": 0.0003,
+        "WAR": 0.0219,
         "WAR Rank": 159
+    },
+    {
+        "Player": "Germie Bernard",
+        "Player ID": "42669",
+        "Position": "WR",
+        "Pick": 189,
+        "Round": 14,
+        "Drafted By": "Supernova\u2019s Studs",
+        "WAR": 0.0166,
+        "WAR Rank": 160
+    },
+    {
+        "Player": "Matthew Stafford",
+        "Player ID": "9265",
+        "Position": "QB",
+        "Pick": 160,
+        "Round": 12,
+        "Drafted By": "Big Bad Hokkkk",
+        "WAR": 0.0074,
+        "WAR Rank": 161
+    },
+    {
+        "Player": "Brenton Strange",
+        "Player ID": "40078",
+        "Position": "TE",
+        "Pick": 146,
+        "Round": 11,
+        "Drafted By": "You gotta be Falcon kiddin me",
+        "WAR": 0.0018,
+        "WAR Rank": 162
     },
     {
         "Player": "Jayden Higgins",
@@ -1597,17 +1627,7 @@
         "Round": 10,
         "Drafted By": "Revy\u2019s Konstruction",
         "WAR": 0.0,
-        "WAR Rank": 160
-    },
-    {
-        "Player": "Isiah Pacheco",
-        "Player ID": "34207",
-        "Position": "RB",
-        "Pick": 136,
-        "Round": 10,
-        "Drafted By": "No Punts Intented",
-        "WAR": 0.0,
-        "WAR Rank": 161
+        "WAR Rank": 163
     },
     {
         "Player": "Tyreek Hill",
@@ -1617,7 +1637,7 @@
         "Round": 12,
         "Drafted By": "Supernova\u2019s Studs",
         "WAR": 0.0,
-        "WAR Rank": 162
+        "WAR Rank": 164
     },
     {
         "Player": "Diego Pavia",
@@ -1627,17 +1647,17 @@
         "Round": 15,
         "Drafted By": "Pad D's",
         "WAR": 0.0,
-        "WAR Rank": 163
+        "WAR Rank": 165
     },
     {
-        "Player": "Keaton Mitchell",
-        "Player ID": "40641",
-        "Position": "RB",
-        "Pick": 118,
-        "Round": 9,
-        "Drafted By": "You gotta be Falcon kiddin me",
-        "WAR": -0.0033,
-        "WAR Rank": 164
+        "Player": "Ravens",
+        "Player ID": "100033",
+        "Position": "DEF",
+        "Pick": 200,
+        "Round": 15,
+        "Drafted By": "Flow Brrr",
+        "WAR": -0.0088,
+        "WAR Rank": 166
     },
     {
         "Player": "TreVeyon Henderson",
@@ -1647,7 +1667,7 @@
         "Round": 4,
         "Drafted By": "Ma\u00eetre Stick",
         "WAR": -0.0094,
-        "WAR Rank": 165
+        "WAR Rank": 167
     },
     {
         "Player": "Alec Pierce",
@@ -1657,7 +1677,7 @@
         "Round": 7,
         "Drafted By": "Flow Brrr",
         "WAR": -0.0199,
-        "WAR Rank": 166
+        "WAR Rank": 168
     },
     {
         "Player": "Jaxson Dart",
@@ -1666,268 +1686,8 @@
         "Pick": 107,
         "Round": 8,
         "Drafted By": "You gotta be Falcon kiddin me",
-        "WAR": -0.0223,
-        "WAR Rank": 167
-    },
-    {
-        "Player": "Eddy Pineiro",
-        "Player ID": "31482",
-        "Position": "K",
-        "Pick": 181,
-        "Round": 13,
-        "Drafted By": "Tsuga\u2019s Tuck Shop",
-        "WAR": -0.0233,
-        "WAR Rank": 168
-    },
-    {
-        "Player": "Tyrone Tracy Jr.",
-        "Player ID": "41048",
-        "Position": "RB",
-        "Pick": 114,
-        "Round": 9,
-        "Drafted By": "Omaha Beach Real Estate",
-        "WAR": -0.024,
+        "WAR": -0.0219,
         "WAR Rank": 169
-    },
-    {
-        "Player": "Jonathon Brooks",
-        "Player ID": "40926",
-        "Position": "RB",
-        "Pick": 91,
-        "Round": 7,
-        "Drafted By": "Hunter\u2019s Hunters",
-        "WAR": -0.0327,
-        "WAR Rank": 170
-    },
-    {
-        "Player": "Juwan Johnson",
-        "Player ID": "33113",
-        "Position": "TE",
-        "Pick": 173,
-        "Round": 13,
-        "Drafted By": "No Punts Intented",
-        "WAR": -0.0327,
-        "WAR Rank": 171
-    },
-    {
-        "Player": "Harrison Mevis",
-        "Player ID": "41312",
-        "Position": "K",
-        "Pick": 155,
-        "Round": 12,
-        "Drafted By": "Pad D's",
-        "WAR": -0.0355,
-        "WAR Rank": 172
-    },
-    {
-        "Player": "Tyjae Spears",
-        "Player ID": "40119",
-        "Position": "RB",
-        "Pick": 141,
-        "Round": 11,
-        "Drafted By": "Ma\u00eetre Stick",
-        "WAR": -0.0433,
-        "WAR Rank": 173
-    },
-    {
-        "Player": "James Conner",
-        "Player ID": "30218",
-        "Position": "RB",
-        "Pick": 180,
-        "Round": 13,
-        "Drafted By": "The Sage's Playmakers",
-        "WAR": -0.0565,
-        "WAR Rank": 174
-    },
-    {
-        "Player": "Kyle Pitts Sr.",
-        "Player ID": "33392",
-        "Position": "TE",
-        "Pick": 79,
-        "Round": 6,
-        "Drafted By": "You gotta be Falcon kiddin me",
-        "WAR": -0.0667,
-        "WAR Rank": 175
-    },
-    {
-        "Player": "Bo Nix",
-        "Player ID": "40875",
-        "Position": "QB",
-        "Pick": 157,
-        "Round": 12,
-        "Drafted By": "The Sage's Playmakers",
-        "WAR": -0.0668,
-        "WAR Rank": 176
-    },
-    {
-        "Player": "Eagles",
-        "Player ID": "100021",
-        "Position": "DEF",
-        "Pick": 185,
-        "Round": 14,
-        "Drafted By": "The Sage's Playmakers",
-        "WAR": -0.0686,
-        "WAR Rank": 177
-    },
-    {
-        "Player": "De'Zhaun Stribling",
-        "Player ID": "42655",
-        "Position": "WR",
-        "Pick": 156,
-        "Round": 12,
-        "Drafted By": "Tsuga\u2019s Tuck Shop",
-        "WAR": -0.0806,
-        "WAR Rank": 178
-    },
-    {
-        "Player": "Tank Bigsby",
-        "Player ID": "40095",
-        "Position": "RB",
-        "Pick": 142,
-        "Round": 11,
-        "Drafted By": "Omaha Beach Real Estate",
-        "WAR": -0.0852,
-        "WAR Rank": 179
-    },
-    {
-        "Player": "Chris Godwin Jr.",
-        "Player ID": "30197",
-        "Position": "WR",
-        "Pick": 83,
-        "Round": 6,
-        "Drafted By": "Omaha Beach Real Estate",
-        "WAR": -0.0854,
-        "WAR Rank": 180
-    },
-    {
-        "Player": "Jayden Reed",
-        "Player ID": "40063",
-        "Position": "WR",
-        "Pick": 103,
-        "Round": 8,
-        "Drafted By": "Ozzy Stick",
-        "WAR": -0.0885,
-        "WAR Rank": 181
-    },
-    {
-        "Player": "Jerry Jeudy",
-        "Player ID": "32685",
-        "Position": "WR",
-        "Pick": 171,
-        "Round": 13,
-        "Drafted By": "Girder\u2019s 6 Cookies",
-        "WAR": -0.0914,
-        "WAR Rank": 182
-    },
-    {
-        "Player": "Ravens",
-        "Player ID": "100033",
-        "Position": "DEF",
-        "Pick": 200,
-        "Round": 15,
-        "Drafted By": "Flow Brrr",
-        "WAR": -0.0933,
-        "WAR Rank": 183
-    },
-    {
-        "Player": "Chig Okonkwo",
-        "Player ID": "34099",
-        "Position": "TE",
-        "Pick": 179,
-        "Round": 13,
-        "Drafted By": "Revy\u2019s Konstruction",
-        "WAR": -0.0951,
-        "WAR Rank": 184
-    },
-    {
-        "Player": "Lamar Jackson",
-        "Player ID": "31002",
-        "Position": "QB",
-        "Pick": 42,
-        "Round": 3,
-        "Drafted By": "Pad D's",
-        "WAR": -0.0977,
-        "WAR Rank": 185
-    },
-    {
-        "Player": "A.J. Brown",
-        "Player ID": "31883",
-        "Position": "WR",
-        "Pick": 20,
-        "Round": 2,
-        "Drafted By": "Big Bad Hokkkk",
-        "WAR": -0.13,
-        "WAR Rank": 186
-    },
-    {
-        "Player": "Mike Washington Jr.",
-        "Player ID": "42744",
-        "Position": "RB",
-        "Pick": 183,
-        "Round": 14,
-        "Drafted By": "Pad D's",
-        "WAR": -0.1394,
-        "WAR Rank": 187
-    },
-    {
-        "Player": "Michael Pittman Jr.",
-        "Player ID": "32704",
-        "Position": "WR",
-        "Pick": 101,
-        "Round": 8,
-        "Drafted By": "The Sage's Playmakers",
-        "WAR": -0.1456,
-        "WAR Rank": 188
-    },
-    {
-        "Player": "Mark Andrews",
-        "Player ID": "31056",
-        "Position": "TE",
-        "Pick": 126,
-        "Round": 9,
-        "Drafted By": "Pad D's",
-        "WAR": -0.162,
-        "WAR Rank": 189
-    },
-    {
-        "Player": "Chargers",
-        "Player ID": "100024",
-        "Position": "DEF",
-        "Pick": 184,
-        "Round": 14,
-        "Drafted By": "Tsuga\u2019s Tuck Shop",
-        "WAR": -0.1787,
-        "WAR Rank": 190
-    },
-    {
-        "Player": "Jake Ferguson",
-        "Player ID": "34085",
-        "Position": "TE",
-        "Pick": 132,
-        "Round": 10,
-        "Drafted By": "Big Bad Hokkkk",
-        "WAR": -0.2057,
-        "WAR Rank": 191
-    },
-    {
-        "Player": "Greg Dulcich",
-        "Player ID": "34036",
-        "Position": "TE",
-        "Pick": 209,
-        "Round": 15,
-        "Drafted By": "Tsuga\u2019s Tuck Shop",
-        "WAR": -0.2114,
-        "WAR Rank": 192
-    },
-    {
-        "Player": "Courtland Sutton",
-        "Player ID": "31010",
-        "Position": "WR",
-        "Pick": 93,
-        "Round": 7,
-        "Drafted By": "Big Bad Hokkkk",
-        "WAR": -0.2143,
-        "WAR Rank": 193
     },
     {
         "Player": "Quentin Johnston",
@@ -1936,48 +1696,148 @@
         "Pick": 89,
         "Round": 7,
         "Drafted By": "No Punts Intented",
-        "WAR": -0.2369,
-        "WAR Rank": 194
+        "WAR": -0.0262,
+        "WAR Rank": 170
     },
     {
-        "Player": "Jalen McMillan",
-        "Player ID": "40954",
+        "Player": "Bo Nix",
+        "Player ID": "40875",
+        "Position": "QB",
+        "Pick": 157,
+        "Round": 12,
+        "Drafted By": "The Sage's Playmakers",
+        "WAR": -0.0278,
+        "WAR Rank": 171
+    },
+    {
+        "Player": "Xavier Worthy",
+        "Player ID": "40877",
         "Position": "WR",
-        "Pick": 134,
-        "Round": 10,
-        "Drafted By": "Hunter\u2019s Hunters",
-        "WAR": -0.2418,
-        "WAR Rank": 195
+        "Pick": 115,
+        "Round": 9,
+        "Drafted By": "Girder\u2019s 6 Cookies",
+        "WAR": -0.0335,
+        "WAR Rank": 172
     },
     {
-        "Player": "Baker Mayfield",
-        "Player ID": "30971",
-        "Position": "QB",
-        "Pick": 198,
-        "Round": 15,
+        "Player": "Harrison Mevis",
+        "Player ID": "41312",
+        "Position": "K",
+        "Pick": 155,
+        "Round": 12,
+        "Drafted By": "Pad D's",
+        "WAR": -0.0354,
+        "WAR Rank": 173
+    },
+    {
+        "Player": "Tyjae Spears",
+        "Player ID": "40119",
+        "Position": "RB",
+        "Pick": 141,
+        "Round": 11,
+        "Drafted By": "Ma\u00eetre Stick",
+        "WAR": -0.0434,
+        "WAR Rank": 174
+    },
+    {
+        "Player": "Tyrone Tracy Jr.",
+        "Player ID": "41048",
+        "Position": "RB",
+        "Pick": 114,
+        "Round": 9,
         "Drafted By": "Omaha Beach Real Estate",
-        "WAR": -0.2731,
-        "WAR Rank": 196
+        "WAR": -0.0562,
+        "WAR Rank": 175
     },
     {
-        "Player": "Sam Darnold",
-        "Player ID": "30973",
-        "Position": "QB",
-        "Pick": 190,
+        "Player": "James Conner",
+        "Player ID": "30218",
+        "Position": "RB",
+        "Pick": 180,
+        "Round": 13,
+        "Drafted By": "The Sage's Playmakers",
+        "WAR": -0.0566,
+        "WAR Rank": 176
+    },
+    {
+        "Player": "Keaton Mitchell",
+        "Player ID": "40641",
+        "Position": "RB",
+        "Pick": 118,
+        "Round": 9,
+        "Drafted By": "You gotta be Falcon kiddin me",
+        "WAR": -0.0599,
+        "WAR Rank": 177
+    },
+    {
+        "Player": "Chargers",
+        "Player ID": "100024",
+        "Position": "DEF",
+        "Pick": 184,
         "Round": 14,
-        "Drafted By": "Hunter\u2019s Hunters",
-        "WAR": -0.2826,
-        "WAR Rank": 197
+        "Drafted By": "Tsuga\u2019s Tuck Shop",
+        "WAR": -0.0702,
+        "WAR Rank": 178
     },
     {
-        "Player": "Kyler Murray",
-        "Player ID": "31833",
+        "Player": "De'Zhaun Stribling",
+        "Player ID": "42655",
+        "Position": "WR",
+        "Pick": 156,
+        "Round": 12,
+        "Drafted By": "Tsuga\u2019s Tuck Shop",
+        "WAR": -0.0804,
+        "WAR Rank": 179
+    },
+    {
+        "Player": "Eagles",
+        "Player ID": "100021",
+        "Position": "DEF",
+        "Pick": 185,
+        "Round": 14,
+        "Drafted By": "The Sage's Playmakers",
+        "WAR": -0.0806,
+        "WAR Rank": 180
+    },
+    {
+        "Player": "Kyle Pitts Sr.",
+        "Player ID": "33392",
+        "Position": "TE",
+        "Pick": 79,
+        "Round": 6,
+        "Drafted By": "You gotta be Falcon kiddin me",
+        "WAR": -0.0813,
+        "WAR Rank": 181
+    },
+    {
+        "Player": "Chris Godwin Jr.",
+        "Player ID": "30197",
+        "Position": "WR",
+        "Pick": 83,
+        "Round": 6,
+        "Drafted By": "Omaha Beach Real Estate",
+        "WAR": -0.0852,
+        "WAR Rank": 182
+    },
+    {
+        "Player": "Jayden Reed",
+        "Player ID": "40063",
+        "Position": "WR",
+        "Pick": 103,
+        "Round": 8,
+        "Drafted By": "Ozzy Stick",
+        "WAR": -0.0883,
+        "WAR Rank": 183
+    },
+    {
+        "Player": "Lamar Jackson",
+        "Player ID": "31002",
         "Position": "QB",
-        "Pick": 205,
-        "Round": 15,
-        "Drafted By": "Big Bad Hokkkk",
-        "WAR": -0.3208,
-        "WAR Rank": 198
+        "Pick": 42,
+        "Round": 3,
+        "Drafted By": "Pad D's",
+        "WAR": -0.097,
+        "WAR Rank": 184
     },
     {
         "Player": "Justin Herbert",
@@ -1986,18 +1846,148 @@
         "Pick": 77,
         "Round": 6,
         "Drafted By": "Supernova\u2019s Studs",
-        "WAR": -0.327,
-        "WAR Rank": 199
+        "WAR": -0.1072,
+        "WAR Rank": 185
     },
     {
-        "Player": "Rashid Shaheed",
-        "Player ID": "34659",
-        "Position": "WR",
-        "Pick": 111,
-        "Round": 8,
+        "Player": "Sam Darnold",
+        "Player ID": "30973",
+        "Position": "QB",
+        "Pick": 190,
+        "Round": 14,
+        "Drafted By": "Hunter\u2019s Hunters",
+        "WAR": -0.1099,
+        "WAR Rank": 186
+    },
+    {
+        "Player": "Baker Mayfield",
+        "Player ID": "30971",
+        "Position": "QB",
+        "Pick": 198,
+        "Round": 15,
         "Drafted By": "Omaha Beach Real Estate",
-        "WAR": -0.3302,
-        "WAR Rank": 200
+        "WAR": -0.1138,
+        "WAR Rank": 187
+    },
+    {
+        "Player": "A.J. Brown",
+        "Player ID": "31883",
+        "Position": "WR",
+        "Pick": 20,
+        "Round": 2,
+        "Drafted By": "Big Bad Hokkkk",
+        "WAR": -0.1298,
+        "WAR Rank": 188
+    },
+    {
+        "Player": "Mike Washington Jr.",
+        "Player ID": "42744",
+        "Position": "RB",
+        "Pick": 183,
+        "Round": 14,
+        "Drafted By": "Pad D's",
+        "WAR": -0.1302,
+        "WAR Rank": 189
+    },
+    {
+        "Player": "Jerry Jeudy",
+        "Player ID": "32685",
+        "Position": "WR",
+        "Pick": 171,
+        "Round": 13,
+        "Drafted By": "Girder\u2019s 6 Cookies",
+        "WAR": -0.1319,
+        "WAR Rank": 190
+    },
+    {
+        "Player": "Tank Bigsby",
+        "Player ID": "40095",
+        "Position": "RB",
+        "Pick": 142,
+        "Round": 11,
+        "Drafted By": "Omaha Beach Real Estate",
+        "WAR": -0.1364,
+        "WAR Rank": 191
+    },
+    {
+        "Player": "Chig Okonkwo",
+        "Player ID": "34099",
+        "Position": "TE",
+        "Pick": 179,
+        "Round": 13,
+        "Drafted By": "Revy\u2019s Konstruction",
+        "WAR": -0.1407,
+        "WAR Rank": 192
+    },
+    {
+        "Player": "Jalen McMillan",
+        "Player ID": "40954",
+        "Position": "WR",
+        "Pick": 134,
+        "Round": 10,
+        "Drafted By": "Hunter\u2019s Hunters",
+        "WAR": -0.1911,
+        "WAR Rank": 193
+    },
+    {
+        "Player": "Jake Ferguson",
+        "Player ID": "34085",
+        "Position": "TE",
+        "Pick": 132,
+        "Round": 10,
+        "Drafted By": "Big Bad Hokkkk",
+        "WAR": -0.2058,
+        "WAR Rank": 194
+    },
+    {
+        "Player": "Michael Pittman Jr.",
+        "Player ID": "32704",
+        "Position": "WR",
+        "Pick": 101,
+        "Round": 8,
+        "Drafted By": "The Sage's Playmakers",
+        "WAR": -0.2068,
+        "WAR Rank": 195
+    },
+    {
+        "Player": "Greg Dulcich",
+        "Player ID": "34036",
+        "Position": "TE",
+        "Pick": 209,
+        "Round": 15,
+        "Drafted By": "Tsuga\u2019s Tuck Shop",
+        "WAR": -0.2188,
+        "WAR Rank": 196
+    },
+    {
+        "Player": "Courtland Sutton",
+        "Player ID": "31010",
+        "Position": "WR",
+        "Pick": 93,
+        "Round": 7,
+        "Drafted By": "Big Bad Hokkkk",
+        "WAR": -0.2315,
+        "WAR Rank": 197
+    },
+    {
+        "Player": "Mark Andrews",
+        "Player ID": "31056",
+        "Position": "TE",
+        "Pick": 126,
+        "Round": 9,
+        "Drafted By": "Pad D's",
+        "WAR": -0.2348,
+        "WAR Rank": 198
+    },
+    {
+        "Player": "Kyler Murray",
+        "Player ID": "31833",
+        "Position": "QB",
+        "Pick": 205,
+        "Round": 15,
+        "Drafted By": "Big Bad Hokkkk",
+        "WAR": -0.32,
+        "WAR Rank": 199
     },
     {
         "Player": "Jaydon Blue",
@@ -2006,18 +1996,18 @@
         "Pick": 166,
         "Round": 12,
         "Drafted By": "Girder\u2019s 6 Cookies",
-        "WAR": -0.3397,
-        "WAR Rank": 201
+        "WAR": -0.3399,
+        "WAR Rank": 200
     },
     {
-        "Player": "Isaac TeSlaa",
-        "Player ID": "41865",
+        "Player": "Rashid Shaheed",
+        "Player ID": "34659",
         "Position": "WR",
-        "Pick": 174,
-        "Round": 13,
-        "Drafted By": "You gotta be Falcon kiddin me",
-        "WAR": -0.3592,
-        "WAR Rank": 202
+        "Pick": 111,
+        "Round": 8,
+        "Drafted By": "Omaha Beach Real Estate",
+        "WAR": -0.3681,
+        "WAR Rank": 201
     },
     {
         "Player": "Kenyon Sadiq",
@@ -2026,7 +2016,17 @@
         "Pick": 169,
         "Round": 13,
         "Drafted By": "Ma\u00eetre Stick",
-        "WAR": -0.369,
+        "WAR": -0.4123,
+        "WAR Rank": 202
+    },
+    {
+        "Player": "Isaac TeSlaa",
+        "Player ID": "41865",
+        "Position": "WR",
+        "Pick": 174,
+        "Round": 13,
+        "Drafted By": "You gotta be Falcon kiddin me",
+        "WAR": -0.4255,
         "WAR Rank": 203
     },
     {
@@ -2036,7 +2036,7 @@
         "Pick": 74,
         "Round": 6,
         "Drafted By": "Revy\u2019s Konstruction",
-        "WAR": -0.3893,
+        "WAR": -0.4466,
         "WAR Rank": 204
     },
     {
@@ -2046,28 +2046,8 @@
         "Pick": 197,
         "Round": 15,
         "Drafted By": "Ma\u00eetre Stick",
-        "WAR": -0.402,
+        "WAR": -0.4817,
         "WAR Rank": 205
-    },
-    {
-        "Player": "Jalen Nailor",
-        "Player ID": "34147",
-        "Position": "WR",
-        "Pick": 135,
-        "Round": 10,
-        "Drafted By": "You gotta be Falcon kiddin me",
-        "WAR": -0.4764,
-        "WAR Rank": 206
-    },
-    {
-        "Player": "Ray Davis",
-        "Player ID": "40980",
-        "Position": "RB",
-        "Pick": 159,
-        "Round": 12,
-        "Drafted By": "Ozzy Stick",
-        "WAR": -0.5143,
-        "WAR Rank": 207
     },
     {
         "Player": "Jauan Jennings",
@@ -2076,18 +2056,28 @@
         "Pick": 154,
         "Round": 11,
         "Drafted By": "Pad D's",
-        "WAR": -0.5165,
-        "WAR Rank": 208
+        "WAR": -0.5157,
+        "WAR Rank": 206
     },
     {
-        "Player": "Travis Hunter",
-        "Player ID": "99001",
+        "Player": "Jalen Nailor",
+        "Player ID": "34147",
         "Position": "WR",
-        "Pick": 148,
-        "Round": 11,
-        "Drafted By": "Supernova\u2019s Studs",
-        "WAR": -0.6055,
-        "WAR Rank": 209
+        "Pick": 135,
+        "Round": 10,
+        "Drafted By": "You gotta be Falcon kiddin me",
+        "WAR": -0.537,
+        "WAR Rank": 207
+    },
+    {
+        "Player": "Ray Davis",
+        "Player ID": "40980",
+        "Position": "RB",
+        "Pick": 159,
+        "Round": 12,
+        "Drafted By": "Ozzy Stick",
+        "WAR": -0.5647,
+        "WAR Rank": 208
     },
     {
         "Player": "Oronde Gadsden",
@@ -2096,7 +2086,17 @@
         "Pick": 177,
         "Round": 13,
         "Drafted By": "Big Bad Hokkkk",
-        "WAR": -0.6151,
+        "WAR": -0.5875,
+        "WAR Rank": 209
+    },
+    {
+        "Player": "Travis Hunter",
+        "Player ID": "99001",
+        "Position": "WR",
+        "Pick": 148,
+        "Round": 11,
+        "Drafted By": "Supernova\u2019s Studs",
+        "WAR": -0.6848,
         "WAR Rank": 210
     }
 ]

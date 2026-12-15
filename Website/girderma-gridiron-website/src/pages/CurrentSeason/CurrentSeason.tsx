@@ -36,10 +36,6 @@ const CURRENT_SEASON_TABS: TabConfig[] = [
   { header: 'Draft WAR Analysis', Component: () => <WARAnalysis year={year} /> },
   { header: 'Schedule Swap', Component: () => <ScheduleSwap year={year} /> },
   { header: 'Trade Evaluator', Component: () => <TradeEvaluator year={year} /> },
-  { header: 'Simulated Playoff Odds', Component: () => <SimulatedPlayoffOdds year={year} /> },
-  { header: 'Simulated Record Distribution', Component: () => <SimulatedRecordDistribution year={year} /> },
-  { header: 'Simulated Conditions', Component: () => <SimulatedConditions year={year} /> },
-  { header: 'Projected Team Points', Component: () => <ProjectedTeamPoints year={year} /> },
 
 ];
 

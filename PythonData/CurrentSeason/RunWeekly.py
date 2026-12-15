@@ -97,7 +97,7 @@ def write_meta(league, data_dir, year=2026):
 
 
 year = 2026
-completedWeeks = 12
+completedWeeks = 14
 
 # Where the generated data lives, and where the website reads it from
 DATA_DIR = SCRIPT_DIR / ".." / "APICallsAndStats" / "Data" / str(year)
@@ -161,8 +161,8 @@ write_player_timelines()
 write_meta(lg, DATA_DIR, year)
 
 #simulations
-run(2026)
-
+if(completedWeeks < 14):
+    run(year)
 
 #Copy To Website
 
