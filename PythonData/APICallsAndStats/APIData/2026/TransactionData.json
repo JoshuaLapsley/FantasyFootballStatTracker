@@ -363,7 +363,7 @@
         "player_id": "41935",
         "player_name": "Jaydon Blue",
         "position": "RB",
-        "nfl_team": "Phi",
+        "nfl_team": "NO",
         "movement_type": "drop",
         "source_type": "team",
         "source_team_key": "470.l.205662.t.3",
@@ -10771,7 +10771,7 @@
         "player_id": "41935",
         "player_name": "Jaydon Blue",
         "position": "RB",
-        "nfl_team": "Phi",
+        "nfl_team": "NO",
         "movement_type": "add",
         "source_type": "freeagents",
         "source_team_key": null,
@@ -11185,7 +11185,7 @@
         "player_id": "41935",
         "player_name": "Jaydon Blue",
         "position": "RB",
-        "nfl_team": "Phi",
+        "nfl_team": "NO",
         "movement_type": "drop",
         "source_type": "team",
         "source_team_key": "470.l.205662.t.6",
@@ -20292,5 +20292,1223 @@
     "tradee_team_key": null,
     "tradee_team_name": null,
     "players": []
+  },
+  {
+    "transaction_id": "632",
+    "transaction_key": "470.l.205662.tr.632",
+    "type": "drop",
+    "status": "successful",
+    "timestamp": "1797351342",
+    "date": "2026-12-15T16:15:42+00:00",
+    "trader_team_key": null,
+    "trader_team_name": null,
+    "tradee_team_key": null,
+    "tradee_team_name": null,
+    "players": [
+      {
+        "player_id": "40911",
+        "player_name": "Keon Coleman",
+        "position": "WR",
+        "nfl_team": "Buf",
+        "movement_type": "drop",
+        "source_type": "team",
+        "source_team_key": "470.l.205662.t.4",
+        "source_team_name": "Big Bad Hokkkk",
+        "destination_type": "waivers",
+        "destination_team_key": null,
+        "destination_team_name": null
+      }
+    ]
+  },
+  {
+    "transaction_id": "633",
+    "transaction_key": "470.l.205662.tr.633",
+    "type": "drop",
+    "status": "successful",
+    "timestamp": "1797353784",
+    "date": "2026-12-15T16:56:24+00:00",
+    "trader_team_key": null,
+    "trader_team_name": null,
+    "tradee_team_key": null,
+    "tradee_team_name": null,
+    "players": [
+      {
+        "player_id": "40971",
+        "player_name": "MarShawn Lloyd",
+        "position": "RB",
+        "nfl_team": "GB",
+        "movement_type": "drop",
+        "source_type": "team",
+        "source_team_key": "470.l.205662.t.11",
+        "source_team_name": "Revy’s Konstruction",
+        "destination_type": "waivers",
+        "destination_team_key": null,
+        "destination_team_name": null
+      }
+    ]
+  },
+  {
+    "transaction_id": "640",
+    "transaction_key": "470.l.205662.tr.640",
+    "type": "add/drop",
+    "status": "successful",
+    "timestamp": "1797412503",
+    "date": "2026-12-16T09:15:03+00:00",
+    "trader_team_key": null,
+    "trader_team_name": null,
+    "tradee_team_key": null,
+    "tradee_team_name": null,
+    "players": [
+      {
+        "player_id": "40875",
+        "player_name": "Bo Nix",
+        "position": "QB",
+        "nfl_team": "Den",
+        "movement_type": "add",
+        "source_type": "waivers",
+        "source_team_key": null,
+        "source_team_name": null,
+        "destination_type": "team",
+        "destination_team_key": "470.l.205662.t.11",
+        "destination_team_name": "Revy’s Konstruction"
+      },
+      {
+        "player_id": "41840",
+        "player_name": "Tre' Harris",
+        "position": "WR",
+        "nfl_team": "LAC",
+        "movement_type": "drop",
+        "source_type": "team",
+        "source_team_key": "470.l.205662.t.11",
+        "source_team_name": "Revy’s Konstruction",
+        "destination_type": "waivers",
+        "destination_team_key": null,
+        "destination_team_name": null
+      }
+    ]
+  },
+  {
+    "transaction_id": "639",
+    "transaction_key": "470.l.205662.tr.639",
+    "type": "add/drop",
+    "status": "successful",
+    "timestamp": "1797412503",
+    "date": "2026-12-16T09:15:03+00:00",
+    "trader_team_key": null,
+    "trader_team_name": null,
+    "tradee_team_key": null,
+    "tradee_team_name": null,
+    "players": [
+      {
+        "player_id": "42706",
+        "player_name": "Ted Hurst III",
+        "position": "WR",
+        "nfl_team": "TB",
+        "movement_type": "add",
+        "source_type": "waivers",
+        "source_team_key": null,
+        "source_team_name": null,
+        "destination_type": "team",
+        "destination_team_key": "470.l.205662.t.5",
+        "destination_team_name": "Hunter’s Hunters"
+      },
+      {
+        "player_id": "31905",
+        "player_name": "David Montgomery",
+        "position": "RB",
+        "nfl_team": "Hou",
+        "movement_type": "drop",
+        "source_type": "team",
+        "source_team_key": "470.l.205662.t.5",
+        "source_team_name": "Hunter’s Hunters",
+        "destination_type": "waivers",
+        "destination_team_key": null,
+        "destination_team_name": null
+      }
+    ]
+  },
+  {
+    "transaction_id": "638",
+    "transaction_key": "470.l.205662.tr.638",
+    "type": "add/drop",
+    "status": "successful",
+    "timestamp": "1797412503",
+    "date": "2026-12-16T09:15:03+00:00",
+    "trader_team_key": null,
+    "trader_team_name": null,
+    "tradee_team_key": null,
+    "tradee_team_name": null,
+    "players": [
+      {
+        "player_id": "100027",
+        "player_name": "Buccaneers",
+        "position": "DEF",
+        "nfl_team": "TB",
+        "movement_type": "add",
+        "source_type": "waivers",
+        "source_team_key": null,
+        "source_team_name": null,
+        "destination_type": "team",
+        "destination_team_key": "470.l.205662.t.11",
+        "destination_team_name": "Revy’s Konstruction"
+      },
+      {
+        "player_id": "31012",
+        "player_name": "Mike Gesicki",
+        "position": "TE",
+        "nfl_team": "Cin",
+        "movement_type": "drop",
+        "source_type": "team",
+        "source_team_key": "470.l.205662.t.11",
+        "source_team_name": "Revy’s Konstruction",
+        "destination_type": "waivers",
+        "destination_team_key": null,
+        "destination_team_name": null
+      }
+    ]
+  },
+  {
+    "transaction_id": "637",
+    "transaction_key": "470.l.205662.tr.637",
+    "type": "add/drop",
+    "status": "successful",
+    "timestamp": "1797412503",
+    "date": "2026-12-16T09:15:03+00:00",
+    "trader_team_key": null,
+    "trader_team_name": null,
+    "tradee_team_key": null,
+    "tradee_team_name": null,
+    "players": [
+      {
+        "player_id": "100028",
+        "player_name": "Commanders",
+        "position": "DEF",
+        "nfl_team": "Was",
+        "movement_type": "add",
+        "source_type": "waivers",
+        "source_team_key": null,
+        "source_team_name": null,
+        "destination_type": "team",
+        "destination_team_key": "470.l.205662.t.12",
+        "destination_team_name": "Supernova’s Studs"
+      },
+      {
+        "player_id": "100030",
+        "player_name": "Jaguars",
+        "position": "DEF",
+        "nfl_team": "Jax",
+        "movement_type": "drop",
+        "source_type": "team",
+        "source_team_key": "470.l.205662.t.12",
+        "source_team_name": "Supernova’s Studs",
+        "destination_type": "waivers",
+        "destination_team_key": null,
+        "destination_team_name": null
+      }
+    ]
+  },
+  {
+    "transaction_id": "636",
+    "transaction_key": "470.l.205662.tr.636",
+    "type": "add/drop",
+    "status": "successful",
+    "timestamp": "1797412503",
+    "date": "2026-12-16T09:15:03+00:00",
+    "trader_team_key": null,
+    "trader_team_name": null,
+    "tradee_team_key": null,
+    "tradee_team_name": null,
+    "players": [
+      {
+        "player_id": "40097",
+        "player_name": "Tank Dell",
+        "position": "WR",
+        "nfl_team": "Hou",
+        "movement_type": "add",
+        "source_type": "waivers",
+        "source_team_key": null,
+        "source_team_name": null,
+        "destination_type": "team",
+        "destination_team_key": "470.l.205662.t.5",
+        "destination_team_name": "Hunter’s Hunters"
+      },
+      {
+        "player_id": "40224",
+        "player_name": "Kayshon Boutte",
+        "position": "WR",
+        "nfl_team": "Hou",
+        "movement_type": "drop",
+        "source_type": "team",
+        "source_team_key": "470.l.205662.t.5",
+        "source_team_name": "Hunter’s Hunters",
+        "destination_type": "waivers",
+        "destination_team_key": null,
+        "destination_team_name": null
+      }
+    ]
+  },
+  {
+    "transaction_id": "635",
+    "transaction_key": "470.l.205662.tr.635",
+    "type": "add",
+    "status": "successful",
+    "timestamp": "1797412503",
+    "date": "2026-12-16T09:15:03+00:00",
+    "trader_team_key": null,
+    "trader_team_name": null,
+    "tradee_team_key": null,
+    "tradee_team_name": null,
+    "players": [
+      {
+        "player_id": "9265",
+        "player_name": "Matthew Stafford",
+        "position": "QB",
+        "nfl_team": "LAR",
+        "movement_type": "add",
+        "source_type": "waivers",
+        "source_team_key": null,
+        "source_team_name": null,
+        "destination_type": "team",
+        "destination_team_key": "470.l.205662.t.11",
+        "destination_team_name": "Revy’s Konstruction"
+      }
+    ]
+  },
+  {
+    "transaction_id": "634",
+    "transaction_key": "470.l.205662.tr.634",
+    "type": "add/drop",
+    "status": "successful",
+    "timestamp": "1797412503",
+    "date": "2026-12-16T09:15:03+00:00",
+    "trader_team_key": null,
+    "trader_team_name": null,
+    "tradee_team_key": null,
+    "tradee_team_name": null,
+    "players": [
+      {
+        "player_id": "42716",
+        "player_name": "Chris Bell",
+        "position": "WR",
+        "nfl_team": "Mia",
+        "movement_type": "add",
+        "source_type": "waivers",
+        "source_team_key": null,
+        "source_team_name": null,
+        "destination_type": "team",
+        "destination_team_key": "470.l.205662.t.4",
+        "destination_team_name": "Big Bad Hokkkk"
+      },
+      {
+        "player_id": "30142",
+        "player_name": "David Njoku",
+        "position": "TE",
+        "nfl_team": "LAC",
+        "movement_type": "drop",
+        "source_type": "team",
+        "source_team_key": "470.l.205662.t.4",
+        "source_team_name": "Big Bad Hokkkk",
+        "destination_type": "waivers",
+        "destination_team_key": null,
+        "destination_team_name": null
+      }
+    ]
+  },
+  {
+    "transaction_id": "643",
+    "transaction_key": "470.l.205662.tr.643",
+    "type": "drop",
+    "status": "successful",
+    "timestamp": "1797434331",
+    "date": "2026-12-16T15:18:51+00:00",
+    "trader_team_key": null,
+    "trader_team_name": null,
+    "tradee_team_key": null,
+    "tradee_team_name": null,
+    "players": [
+      {
+        "player_id": "41002",
+        "player_name": "Will Shipley",
+        "position": "RB",
+        "nfl_team": "Phi",
+        "movement_type": "drop",
+        "source_type": "team",
+        "source_team_key": "470.l.205662.t.14",
+        "source_team_name": "Tsuga’s Tuck Shop",
+        "destination_type": "waivers",
+        "destination_team_key": null,
+        "destination_team_name": null
+      }
+    ]
+  },
+  {
+    "transaction_id": "644",
+    "transaction_key": "470.l.205662.tr.644",
+    "type": "drop",
+    "status": "successful",
+    "timestamp": "1797434351",
+    "date": "2026-12-16T15:19:11+00:00",
+    "trader_team_key": null,
+    "trader_team_name": null,
+    "tradee_team_key": null,
+    "tradee_team_name": null,
+    "players": [
+      {
+        "player_id": "42859",
+        "player_name": "Seth McGowan",
+        "position": "RB",
+        "nfl_team": "Ind",
+        "movement_type": "drop",
+        "source_type": "team",
+        "source_team_key": "470.l.205662.t.14",
+        "source_team_name": "Tsuga’s Tuck Shop",
+        "destination_type": "waivers",
+        "destination_team_key": null,
+        "destination_team_name": null
+      }
+    ]
+  },
+  {
+    "transaction_id": "645",
+    "transaction_key": "470.l.205662.tr.645",
+    "type": "add",
+    "status": "successful",
+    "timestamp": "1797434357",
+    "date": "2026-12-16T15:19:17+00:00",
+    "trader_team_key": null,
+    "trader_team_name": null,
+    "tradee_team_key": null,
+    "tradee_team_name": null,
+    "players": [
+      {
+        "player_id": "42086",
+        "player_name": "Josh Williams",
+        "position": "RB",
+        "nfl_team": "TB",
+        "movement_type": "add",
+        "source_type": "freeagents",
+        "source_team_key": null,
+        "source_team_name": null,
+        "destination_type": "team",
+        "destination_team_key": "470.l.205662.t.14",
+        "destination_team_name": "Tsuga’s Tuck Shop"
+      }
+    ]
+  },
+  {
+    "transaction_id": "646",
+    "transaction_key": "470.l.205662.tr.646",
+    "type": "add/drop",
+    "status": "successful",
+    "timestamp": "1797435125",
+    "date": "2026-12-16T15:32:05+00:00",
+    "trader_team_key": null,
+    "trader_team_name": null,
+    "tradee_team_key": null,
+    "tradee_team_name": null,
+    "players": [
+      {
+        "player_id": "34062",
+        "player_name": "Cade Otton",
+        "position": "TE",
+        "nfl_team": "TB",
+        "movement_type": "add",
+        "source_type": "freeagents",
+        "source_team_key": null,
+        "source_team_name": null,
+        "destination_type": "team",
+        "destination_team_key": "470.l.205662.t.3",
+        "destination_team_name": "Girder’s 6 Cookies"
+      },
+      {
+        "player_id": "41019",
+        "player_name": "Audric Estime",
+        "position": "RB",
+        "nfl_team": "NO",
+        "movement_type": "drop",
+        "source_type": "team",
+        "source_team_key": "470.l.205662.t.3",
+        "source_team_name": "Girder’s 6 Cookies",
+        "destination_type": "waivers",
+        "destination_team_key": null,
+        "destination_team_name": null
+      }
+    ]
+  },
+  {
+    "transaction_id": "647",
+    "transaction_key": "470.l.205662.tr.647",
+    "type": "add/drop",
+    "status": "successful",
+    "timestamp": "1797435355",
+    "date": "2026-12-16T15:35:55+00:00",
+    "trader_team_key": null,
+    "trader_team_name": null,
+    "tradee_team_key": null,
+    "tradee_team_name": null,
+    "players": [
+      {
+        "player_id": "26662",
+        "player_name": "Geno Smith",
+        "position": "QB",
+        "nfl_team": "NYJ",
+        "movement_type": "add",
+        "source_type": "freeagents",
+        "source_team_key": null,
+        "source_team_name": null,
+        "destination_type": "team",
+        "destination_team_key": "470.l.205662.t.3",
+        "destination_team_name": "Girder’s 6 Cookies"
+      },
+      {
+        "player_id": "100001",
+        "player_name": "Falcons",
+        "position": "DEF",
+        "nfl_team": "Atl",
+        "movement_type": "drop",
+        "source_type": "team",
+        "source_team_key": "470.l.205662.t.3",
+        "source_team_name": "Girder’s 6 Cookies",
+        "destination_type": "waivers",
+        "destination_team_key": null,
+        "destination_team_name": null
+      }
+    ]
+  },
+  {
+    "transaction_id": "648",
+    "transaction_key": "470.l.205662.tr.648",
+    "type": "add/drop",
+    "status": "successful",
+    "timestamp": "1797457042",
+    "date": "2026-12-16T21:37:22+00:00",
+    "trader_team_key": null,
+    "trader_team_name": null,
+    "tradee_team_key": null,
+    "tradee_team_name": null,
+    "players": [
+      {
+        "player_id": "41046",
+        "player_name": "Anthony Gould",
+        "position": "WR",
+        "nfl_team": "Ind",
+        "movement_type": "add",
+        "source_type": "freeagents",
+        "source_team_key": null,
+        "source_team_name": null,
+        "destination_type": "team",
+        "destination_team_key": "470.l.205662.t.8",
+        "destination_team_name": "Omaha Beach Real Estate"
+      },
+      {
+        "player_id": "30182",
+        "player_name": "Cooper Kupp",
+        "position": "WR",
+        "nfl_team": "Sea",
+        "movement_type": "drop",
+        "source_type": "team",
+        "source_team_key": "470.l.205662.t.8",
+        "source_team_name": "Omaha Beach Real Estate",
+        "destination_type": "waivers",
+        "destination_team_key": null,
+        "destination_team_name": null
+      }
+    ]
+  },
+  {
+    "transaction_id": "649",
+    "transaction_key": "470.l.205662.tr.649",
+    "type": "add/drop",
+    "status": "successful",
+    "timestamp": "1797459999",
+    "date": "2026-12-16T22:26:39+00:00",
+    "trader_team_key": null,
+    "trader_team_name": null,
+    "tradee_team_key": null,
+    "tradee_team_name": null,
+    "players": [
+      {
+        "player_id": "100020",
+        "player_name": "Jets",
+        "position": "DEF",
+        "nfl_team": "NYJ",
+        "movement_type": "add",
+        "source_type": "freeagents",
+        "source_team_key": null,
+        "source_team_name": null,
+        "destination_type": "team",
+        "destination_team_key": "470.l.205662.t.8",
+        "destination_team_name": "Omaha Beach Real Estate"
+      },
+      {
+        "player_id": "30197",
+        "player_name": "Chris Godwin Jr.",
+        "position": "WR",
+        "nfl_team": "TB",
+        "movement_type": "drop",
+        "source_type": "team",
+        "source_team_key": "470.l.205662.t.8",
+        "source_team_name": "Omaha Beach Real Estate",
+        "destination_type": "waivers",
+        "destination_team_key": null,
+        "destination_team_name": null
+      }
+    ]
+  },
+  {
+    "transaction_id": "650",
+    "transaction_key": "470.l.205662.tr.650",
+    "type": "add/drop",
+    "status": "successful",
+    "timestamp": "1797460519",
+    "date": "2026-12-16T22:35:19+00:00",
+    "trader_team_key": null,
+    "trader_team_name": null,
+    "tradee_team_key": null,
+    "tradee_team_name": null,
+    "players": [
+      {
+        "player_id": "34099",
+        "player_name": "Chig Okonkwo",
+        "position": "TE",
+        "nfl_team": "Was",
+        "movement_type": "add",
+        "source_type": "freeagents",
+        "source_team_key": null,
+        "source_team_name": null,
+        "destination_type": "team",
+        "destination_team_key": "470.l.205662.t.4",
+        "destination_team_name": "Big Bad Hokkkk"
+      },
+      {
+        "player_id": "31056",
+        "player_name": "Mark Andrews",
+        "position": "TE",
+        "nfl_team": "Bal",
+        "movement_type": "drop",
+        "source_type": "team",
+        "source_team_key": "470.l.205662.t.4",
+        "source_team_name": "Big Bad Hokkkk",
+        "destination_type": "waivers",
+        "destination_team_key": null,
+        "destination_team_name": null
+      }
+    ]
+  },
+  {
+    "transaction_id": "651",
+    "transaction_key": "470.l.205662.tr.651",
+    "type": "add/drop",
+    "status": "successful",
+    "timestamp": "1797460536",
+    "date": "2026-12-16T22:35:36+00:00",
+    "trader_team_key": null,
+    "trader_team_name": null,
+    "tradee_team_key": null,
+    "tradee_team_name": null,
+    "players": [
+      {
+        "player_id": "100012",
+        "player_name": "Chiefs",
+        "position": "DEF",
+        "nfl_team": "KC",
+        "movement_type": "add",
+        "source_type": "freeagents",
+        "source_team_key": null,
+        "source_team_name": null,
+        "destination_type": "team",
+        "destination_team_key": "470.l.205662.t.4",
+        "destination_team_name": "Big Bad Hokkkk"
+      },
+      {
+        "player_id": "100029",
+        "player_name": "Panthers",
+        "position": "DEF",
+        "nfl_team": "Car",
+        "movement_type": "drop",
+        "source_type": "team",
+        "source_team_key": "470.l.205662.t.4",
+        "source_team_name": "Big Bad Hokkkk",
+        "destination_type": "waivers",
+        "destination_team_key": null,
+        "destination_team_name": null
+      }
+    ]
+  },
+  {
+    "transaction_id": "652",
+    "transaction_key": "470.l.205662.tr.652",
+    "type": "add/drop",
+    "status": "successful",
+    "timestamp": "1797518037",
+    "date": "2026-12-17T14:33:57+00:00",
+    "trader_team_key": null,
+    "trader_team_name": null,
+    "tradee_team_key": null,
+    "tradee_team_name": null,
+    "players": [
+      {
+        "player_id": "42838",
+        "player_name": "Trey Smack",
+        "position": "K",
+        "nfl_team": "GB",
+        "movement_type": "add",
+        "source_type": "freeagents",
+        "source_team_key": null,
+        "source_team_name": null,
+        "destination_type": "team",
+        "destination_team_key": "470.l.205662.t.4",
+        "destination_team_name": "Big Bad Hokkkk"
+      },
+      {
+        "player_id": "28188",
+        "player_name": "Chris Boswell",
+        "position": "K",
+        "nfl_team": "Pit",
+        "movement_type": "drop",
+        "source_type": "team",
+        "source_team_key": "470.l.205662.t.4",
+        "source_team_name": "Big Bad Hokkkk",
+        "destination_type": "waivers",
+        "destination_team_key": null,
+        "destination_team_name": null
+      }
+    ]
+  },
+  {
+    "transaction_id": "653",
+    "transaction_key": "470.l.205662.tr.653",
+    "type": "drop",
+    "status": "successful",
+    "timestamp": "1797520929",
+    "date": "2026-12-17T15:22:09+00:00",
+    "trader_team_key": null,
+    "trader_team_name": null,
+    "tradee_team_key": null,
+    "tradee_team_name": null,
+    "players": [
+      {
+        "player_id": "30161",
+        "player_name": "Joe Mixon",
+        "position": "RB",
+        "nfl_team": "Sea",
+        "movement_type": "drop",
+        "source_type": "team",
+        "source_team_key": "470.l.205662.t.6",
+        "source_team_name": "Maître Stick",
+        "destination_type": "waivers",
+        "destination_team_key": null,
+        "destination_team_name": null
+      }
+    ]
+  },
+  {
+    "transaction_id": "654",
+    "transaction_key": "470.l.205662.tr.654",
+    "type": "add/drop",
+    "status": "successful",
+    "timestamp": "1797520992",
+    "date": "2026-12-17T15:23:12+00:00",
+    "trader_team_key": null,
+    "trader_team_name": null,
+    "tradee_team_key": null,
+    "tradee_team_name": null,
+    "players": [
+      {
+        "player_id": "33403",
+        "player_name": "Mac Jones",
+        "position": "QB",
+        "nfl_team": "SF",
+        "movement_type": "add",
+        "source_type": "freeagents",
+        "source_team_key": null,
+        "source_team_name": null,
+        "destination_type": "team",
+        "destination_team_key": "470.l.205662.t.6",
+        "destination_team_name": "Maître Stick"
+      },
+      {
+        "player_id": "41048",
+        "player_name": "Tyrone Tracy Jr.",
+        "position": "RB",
+        "nfl_team": "NYG",
+        "movement_type": "drop",
+        "source_type": "team",
+        "source_team_key": "470.l.205662.t.6",
+        "source_team_name": "Maître Stick",
+        "destination_type": "waivers",
+        "destination_team_key": null,
+        "destination_team_name": null
+      }
+    ]
+  },
+  {
+    "transaction_id": "655",
+    "transaction_key": "470.l.205662.tr.655",
+    "type": "add",
+    "status": "successful",
+    "timestamp": "1797538214",
+    "date": "2026-12-17T20:10:14+00:00",
+    "trader_team_key": null,
+    "trader_team_name": null,
+    "tradee_team_key": null,
+    "tradee_team_name": null,
+    "players": [
+      {
+        "player_id": "41823",
+        "player_name": "TreVeyon Henderson",
+        "position": "RB",
+        "nfl_team": "NE",
+        "movement_type": "add",
+        "source_type": "freeagents",
+        "source_team_key": null,
+        "source_team_name": null,
+        "destination_type": "team",
+        "destination_team_key": "470.l.205662.t.6",
+        "destination_team_name": "Maître Stick"
+      }
+    ]
+  },
+  {
+    "transaction_id": "656",
+    "transaction_key": "470.l.205662.tr.656",
+    "type": "add/drop",
+    "status": "successful",
+    "timestamp": "1797556055",
+    "date": "2026-12-18T01:07:35+00:00",
+    "trader_team_key": null,
+    "trader_team_name": null,
+    "tradee_team_key": null,
+    "tradee_team_name": null,
+    "players": [
+      {
+        "player_id": "40926",
+        "player_name": "Jonathon Brooks",
+        "position": "RB",
+        "nfl_team": "Car",
+        "movement_type": "add",
+        "source_type": "freeagents",
+        "source_team_key": null,
+        "source_team_name": null,
+        "destination_type": "team",
+        "destination_team_key": "470.l.205662.t.4",
+        "destination_team_name": "Big Bad Hokkkk"
+      },
+      {
+        "player_id": "42716",
+        "player_name": "Chris Bell",
+        "position": "WR",
+        "nfl_team": "Mia",
+        "movement_type": "drop",
+        "source_type": "team",
+        "source_team_key": "470.l.205662.t.4",
+        "source_team_name": "Big Bad Hokkkk",
+        "destination_type": "waivers",
+        "destination_team_key": null,
+        "destination_team_name": null
+      }
+    ]
+  },
+  {
+    "transaction_id": "657",
+    "transaction_key": "470.l.205662.tr.657",
+    "type": "add/drop",
+    "status": "successful",
+    "timestamp": "1797559250",
+    "date": "2026-12-18T02:00:50+00:00",
+    "trader_team_key": null,
+    "trader_team_name": null,
+    "tradee_team_key": null,
+    "tradee_team_name": null,
+    "players": [
+      {
+        "player_id": "30423",
+        "player_name": "Austin Ekeler",
+        "position": "RB",
+        "nfl_team": "Was",
+        "movement_type": "add",
+        "source_type": "freeagents",
+        "source_team_key": null,
+        "source_team_name": null,
+        "destination_type": "team",
+        "destination_team_key": "470.l.205662.t.2",
+        "destination_team_name": "You gotta be Falcon kiddin me"
+      },
+      {
+        "player_id": "40993",
+        "player_name": "Bucky Irving",
+        "position": "RB",
+        "nfl_team": "TB",
+        "movement_type": "drop",
+        "source_type": "team",
+        "source_team_key": "470.l.205662.t.2",
+        "source_team_name": "You gotta be Falcon kiddin me",
+        "destination_type": "waivers",
+        "destination_team_key": null,
+        "destination_team_name": null
+      }
+    ]
+  },
+  {
+    "transaction_id": "658",
+    "transaction_key": "470.l.205662.tr.658",
+    "type": "add/drop",
+    "status": "successful",
+    "timestamp": "1797599125",
+    "date": "2026-12-18T13:05:25+00:00",
+    "trader_team_key": null,
+    "trader_team_name": null,
+    "tradee_team_key": null,
+    "tradee_team_name": null,
+    "players": [
+      {
+        "player_id": "100019",
+        "player_name": "Giants",
+        "position": "DEF",
+        "nfl_team": "NYG",
+        "movement_type": "add",
+        "source_type": "freeagents",
+        "source_team_key": null,
+        "source_team_name": null,
+        "destination_type": "team",
+        "destination_team_key": "470.l.205662.t.10",
+        "destination_team_name": "Pad D's"
+      },
+      {
+        "player_id": "100011",
+        "player_name": "Colts",
+        "position": "DEF",
+        "nfl_team": "Ind",
+        "movement_type": "drop",
+        "source_type": "team",
+        "source_team_key": "470.l.205662.t.10",
+        "source_team_name": "Pad D's",
+        "destination_type": "waivers",
+        "destination_team_key": null,
+        "destination_team_name": null
+      }
+    ]
+  },
+  {
+    "transaction_id": "659",
+    "transaction_key": "470.l.205662.tr.659",
+    "type": "drop",
+    "status": "successful",
+    "timestamp": "1797601089",
+    "date": "2026-12-18T13:38:09+00:00",
+    "trader_team_key": null,
+    "trader_team_name": null,
+    "tradee_team_key": null,
+    "tradee_team_name": null,
+    "players": [
+      {
+        "player_id": "31977",
+        "player_name": "Matt Gay",
+        "position": "K",
+        "nfl_team": "LV",
+        "movement_type": "drop",
+        "source_type": "team",
+        "source_team_key": "470.l.205662.t.13",
+        "source_team_name": "The Sage's Playmakers",
+        "destination_type": "waivers",
+        "destination_team_key": null,
+        "destination_team_name": null
+      }
+    ]
+  },
+  {
+    "transaction_id": "660",
+    "transaction_key": "470.l.205662.tr.660",
+    "type": "drop",
+    "status": "successful",
+    "timestamp": "1797601093",
+    "date": "2026-12-18T13:38:13+00:00",
+    "trader_team_key": null,
+    "trader_team_name": null,
+    "tradee_team_key": null,
+    "tradee_team_name": null,
+    "players": [
+      {
+        "player_id": "100013",
+        "player_name": "Raiders",
+        "position": "DEF",
+        "nfl_team": "LV",
+        "movement_type": "drop",
+        "source_type": "team",
+        "source_team_key": "470.l.205662.t.13",
+        "source_team_name": "The Sage's Playmakers",
+        "destination_type": "waivers",
+        "destination_team_key": null,
+        "destination_team_name": null
+      }
+    ]
+  },
+  {
+    "transaction_id": "661",
+    "transaction_key": "470.l.205662.tr.661",
+    "type": "drop",
+    "status": "successful",
+    "timestamp": "1797601129",
+    "date": "2026-12-18T13:38:49+00:00",
+    "trader_team_key": null,
+    "trader_team_name": null,
+    "tradee_team_key": null,
+    "tradee_team_name": null,
+    "players": [
+      {
+        "player_id": "40095",
+        "player_name": "Tank Bigsby",
+        "position": "RB",
+        "nfl_team": "Phi",
+        "movement_type": "drop",
+        "source_type": "team",
+        "source_team_key": "470.l.205662.t.13",
+        "source_team_name": "The Sage's Playmakers",
+        "destination_type": "waivers",
+        "destination_team_key": null,
+        "destination_team_name": null
+      }
+    ]
+  },
+  {
+    "transaction_id": "662",
+    "transaction_key": "470.l.205662.tr.662",
+    "type": "add",
+    "status": "successful",
+    "timestamp": "1797601212",
+    "date": "2026-12-18T13:40:12+00:00",
+    "trader_team_key": null,
+    "trader_team_name": null,
+    "tradee_team_key": null,
+    "tradee_team_name": null,
+    "players": [
+      {
+        "player_id": "100018",
+        "player_name": "Saints",
+        "position": "DEF",
+        "nfl_team": "NO",
+        "movement_type": "add",
+        "source_type": "freeagents",
+        "source_team_key": null,
+        "source_team_name": null,
+        "destination_type": "team",
+        "destination_team_key": "470.l.205662.t.13",
+        "destination_team_name": "The Sage's Playmakers"
+      }
+    ]
+  },
+  {
+    "transaction_id": "663",
+    "transaction_key": "470.l.205662.tr.663",
+    "type": "add/drop",
+    "status": "successful",
+    "timestamp": "1797607938",
+    "date": "2026-12-18T15:32:18+00:00",
+    "trader_team_key": null,
+    "trader_team_name": null,
+    "tradee_team_key": null,
+    "tradee_team_name": null,
+    "players": [
+      {
+        "player_id": "33471",
+        "player_name": "Tommy Tremble",
+        "position": "TE",
+        "nfl_team": "Car",
+        "movement_type": "add",
+        "source_type": "freeagents",
+        "source_team_key": null,
+        "source_team_name": null,
+        "destination_type": "team",
+        "destination_team_key": "470.l.205662.t.4",
+        "destination_team_name": "Big Bad Hokkkk"
+      },
+      {
+        "player_id": "34099",
+        "player_name": "Chig Okonkwo",
+        "position": "TE",
+        "nfl_team": "Was",
+        "movement_type": "drop",
+        "source_type": "team",
+        "source_team_key": "470.l.205662.t.4",
+        "source_team_name": "Big Bad Hokkkk",
+        "destination_type": "waivers",
+        "destination_team_key": null,
+        "destination_team_name": null
+      }
+    ]
+  },
+  {
+    "transaction_id": "664",
+    "transaction_key": "470.l.205662.tr.664",
+    "type": "add/drop",
+    "status": "successful",
+    "timestamp": "1797608014",
+    "date": "2026-12-18T15:33:34+00:00",
+    "trader_team_key": null,
+    "trader_team_name": null,
+    "tradee_team_key": null,
+    "tradee_team_name": null,
+    "players": [
+      {
+        "player_id": "29257",
+        "player_name": "Laquon Treadwell",
+        "position": "WR",
+        "nfl_team": "Ind",
+        "movement_type": "add",
+        "source_type": "freeagents",
+        "source_team_key": null,
+        "source_team_name": null,
+        "destination_type": "team",
+        "destination_team_key": "470.l.205662.t.4",
+        "destination_team_name": "Big Bad Hokkkk"
+      },
+      {
+        "player_id": "42813",
+        "player_name": "Josh Cameron",
+        "position": "WR",
+        "nfl_team": "Jax",
+        "movement_type": "drop",
+        "source_type": "team",
+        "source_team_key": "470.l.205662.t.4",
+        "source_team_name": "Big Bad Hokkkk",
+        "destination_type": "waivers",
+        "destination_team_key": null,
+        "destination_team_name": null
+      }
+    ]
+  },
+  {
+    "transaction_id": "666",
+    "transaction_key": "470.l.205662.tr.666",
+    "type": "add/drop",
+    "status": "successful",
+    "timestamp": "1797669595",
+    "date": "2026-12-19T08:39:55+00:00",
+    "trader_team_key": null,
+    "trader_team_name": null,
+    "tradee_team_key": null,
+    "tradee_team_name": null,
+    "players": [
+      {
+        "player_id": "40993",
+        "player_name": "Bucky Irving",
+        "position": "RB",
+        "nfl_team": "TB",
+        "movement_type": "add",
+        "source_type": "waivers",
+        "source_team_key": null,
+        "source_team_name": null,
+        "destination_type": "team",
+        "destination_team_key": "470.l.205662.t.6",
+        "destination_team_name": "Maître Stick"
+      },
+      {
+        "player_id": "42139",
+        "player_name": "Raheim Sanders",
+        "position": "RB",
+        "nfl_team": "Cle",
+        "movement_type": "drop",
+        "source_type": "team",
+        "source_team_key": "470.l.205662.t.6",
+        "source_team_name": "Maître Stick",
+        "destination_type": "waivers",
+        "destination_team_key": null,
+        "destination_team_name": null
+      }
+    ]
+  },
+  {
+    "transaction_id": "665",
+    "transaction_key": "470.l.205662.tr.665",
+    "type": "add/drop",
+    "status": "successful",
+    "timestamp": "1797669595",
+    "date": "2026-12-19T08:39:55+00:00",
+    "trader_team_key": null,
+    "trader_team_name": null,
+    "tradee_team_key": null,
+    "tradee_team_name": null,
+    "players": [
+      {
+        "player_id": "41048",
+        "player_name": "Tyrone Tracy Jr.",
+        "position": "RB",
+        "nfl_team": "NYG",
+        "movement_type": "add",
+        "source_type": "waivers",
+        "source_team_key": null,
+        "source_team_name": null,
+        "destination_type": "team",
+        "destination_team_key": "470.l.205662.t.2",
+        "destination_team_name": "You gotta be Falcon kiddin me"
+      },
+      {
+        "player_id": "42693",
+        "player_name": "Antonio Williams",
+        "position": "WR",
+        "nfl_team": "Was",
+        "movement_type": "drop",
+        "source_type": "team",
+        "source_team_key": "470.l.205662.t.2",
+        "source_team_name": "You gotta be Falcon kiddin me",
+        "destination_type": "waivers",
+        "destination_team_key": null,
+        "destination_team_name": null
+      }
+    ]
+  },
+  {
+    "transaction_id": "668",
+    "transaction_key": "470.l.205662.tr.668",
+    "type": "add",
+    "status": "successful",
+    "timestamp": "1797788207",
+    "date": "2026-12-20T17:36:47+00:00",
+    "trader_team_key": null,
+    "trader_team_name": null,
+    "tradee_team_key": null,
+    "tradee_team_name": null,
+    "players": [
+      {
+        "player_id": "34099",
+        "player_name": "Chig Okonkwo",
+        "position": "TE",
+        "nfl_team": "Was",
+        "movement_type": "add",
+        "source_type": "freeagents",
+        "source_team_key": null,
+        "source_team_name": null,
+        "destination_type": "team",
+        "destination_team_key": "470.l.205662.t.9",
+        "destination_team_name": "Ozzy Stick"
+      }
+    ]
+  },
+  {
+    "transaction_id": "669",
+    "transaction_key": "470.l.205662.tr.669",
+    "type": "add",
+    "status": "successful",
+    "timestamp": "1797790565",
+    "date": "2026-12-20T18:16:05+00:00",
+    "trader_team_key": null,
+    "trader_team_name": null,
+    "tradee_team_key": null,
+    "tradee_team_name": null,
+    "players": [
+      {
+        "player_id": "34357",
+        "player_name": "Bam Knight",
+        "position": "RB",
+        "nfl_team": "Ari",
+        "movement_type": "add",
+        "source_type": "freeagents",
+        "source_team_key": null,
+        "source_team_name": null,
+        "destination_type": "team",
+        "destination_team_key": "470.l.205662.t.13",
+        "destination_team_name": "The Sage's Playmakers"
+      }
+    ]
   }
 ]

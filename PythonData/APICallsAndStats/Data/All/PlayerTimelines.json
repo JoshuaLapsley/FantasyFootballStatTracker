@@ -426,6 +426,18 @@
           "team_key": "470.l.205662.t.10",
           "manager": "Sam",
           "destination": "waivers"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-18T02:00:50+00:00",
+          "transaction_id": "657",
+          "type": "added",
+          "team": "You gotta be Falcon kiddin me",
+          "team_key": "470.l.205662.t.2",
+          "manager": "DJ",
+          "source": "freeagents"
         }
       ]
     },
@@ -742,6 +754,18 @@
           "team_key": "470.l.205662.t.8",
           "manager": "Andrew",
           "source": "freeagents"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-16T21:37:22+00:00",
+          "transaction_id": "648",
+          "type": "dropped",
+          "team": "Omaha Beach Real Estate",
+          "team_key": "470.l.205662.t.8",
+          "manager": "Andrew",
+          "destination": "waivers"
         }
       ]
     },
@@ -2257,6 +2281,18 @@
           "team_key": "470.l.205662.t.6",
           "manager": "Levi",
           "source": "freeagents"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-17T15:22:09+00:00",
+          "transaction_id": "653",
+          "type": "dropped",
+          "team": "Maître Stick",
+          "team_key": "470.l.205662.t.6",
+          "manager": "Levi",
+          "destination": "waivers"
         }
       ]
     },
@@ -3024,6 +3060,18 @@
           "from_team": "Pad D's",
           "from_team_key": "470.l.205662.t.10",
           "from_manager": "Sam"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-16T22:35:19+00:00",
+          "transaction_id": "650",
+          "type": "dropped",
+          "team": "Big Bad Hokkkk",
+          "team_key": "470.l.205662.t.4",
+          "manager": "Nate",
+          "destination": "waivers"
         }
       ]
     },
@@ -5408,6 +5456,18 @@
           "round": 6,
           "pick": 83,
           "transaction_id": null
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-16T22:26:39+00:00",
+          "transaction_id": "649",
+          "type": "dropped",
+          "team": "Omaha Beach Real Estate",
+          "team_key": "470.l.205662.t.8",
+          "manager": "Andrew",
+          "destination": "waivers"
         }
       ]
     },
@@ -5606,6 +5666,18 @@
           "round": 4,
           "pick": 50,
           "transaction_id": null
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-16T09:15:03+00:00",
+          "transaction_id": "639",
+          "type": "dropped",
+          "team": "Hunter’s Hunters",
+          "team_key": "470.l.205662.t.5",
+          "manager": "Hunter",
+          "destination": "waivers"
         }
       ]
     },
@@ -7968,6 +8040,18 @@
           "team_key": "470.l.205662.t.4",
           "manager": "Nate",
           "source": "freeagents"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-16T09:15:03+00:00",
+          "transaction_id": "634",
+          "type": "dropped",
+          "team": "Big Bad Hokkkk",
+          "team_key": "470.l.205662.t.4",
+          "manager": "Nate",
+          "destination": "waivers"
         }
       ]
     },
@@ -12186,6 +12270,18 @@
           "team_key": "470.l.205662.t.13",
           "manager": "Josh",
           "destination": "waivers"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-16T15:35:55+00:00",
+          "transaction_id": "647",
+          "type": "added",
+          "team": "Girder’s 6 Cookies",
+          "team_key": "470.l.205662.t.3",
+          "manager": "Sam",
+          "source": "freeagents"
         }
       ]
     },
@@ -14559,6 +14655,18 @@
           "team_key": "470.l.205662.t.7",
           "manager": "Josh",
           "destination": "waivers"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-16T22:26:39+00:00",
+          "transaction_id": "649",
+          "type": "added",
+          "team": "Omaha Beach Real Estate",
+          "team_key": "470.l.205662.t.8",
+          "manager": "Andrew",
+          "source": "freeagents"
         }
       ]
     },
@@ -15518,6 +15626,42 @@
           "team_key": "470.l.205662.t.14",
           "manager": "Caleb",
           "destination": "waivers"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-16T22:35:19+00:00",
+          "transaction_id": "650",
+          "type": "added",
+          "team": "Big Bad Hokkkk",
+          "team_key": "470.l.205662.t.4",
+          "manager": "Nate",
+          "source": "freeagents"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-18T15:32:18+00:00",
+          "transaction_id": "663",
+          "type": "dropped",
+          "team": "Big Bad Hokkkk",
+          "team_key": "470.l.205662.t.4",
+          "manager": "Nate",
+          "destination": "waivers"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-20T17:36:47+00:00",
+          "transaction_id": "668",
+          "type": "added",
+          "team": "Ozzy Stick",
+          "team_key": "470.l.205662.t.9",
+          "manager": "ben",
+          "source": "freeagents"
         }
       ]
     },
@@ -15795,6 +15939,18 @@
           "team_key": "470.l.205662.t.13",
           "manager": "Josh",
           "source": "freeagents"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-18T13:38:49+00:00",
+          "transaction_id": "661",
+          "type": "dropped",
+          "team": "The Sage's Playmakers",
+          "team_key": "470.l.205662.t.13",
+          "manager": "Josh",
+          "destination": "waivers"
         }
       ]
     },
@@ -16877,6 +17033,18 @@
           "team_key": "470.l.205662.t.5",
           "manager": "Hunter",
           "destination": "waivers"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-16T09:15:03+00:00",
+          "transaction_id": "637",
+          "type": "added",
+          "team": "Supernova’s Studs",
+          "team_key": "470.l.205662.t.12",
+          "manager": "Gavin Brodie",
+          "source": "waivers"
         }
       ]
     },
@@ -18394,6 +18562,18 @@
           "team_key": "470.l.205662.t.13",
           "manager": "Josh",
           "source": "waivers"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-18T13:38:09+00:00",
+          "transaction_id": "659",
+          "type": "dropped",
+          "team": "The Sage's Playmakers",
+          "team_key": "470.l.205662.t.13",
+          "manager": "Josh",
+          "destination": "waivers"
         }
       ]
     },
@@ -20450,6 +20630,18 @@
           "team_key": "470.l.205662.t.4",
           "manager": "Nate",
           "destination": "waivers"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-16T22:35:36+00:00",
+          "transaction_id": "651",
+          "type": "added",
+          "team": "Big Bad Hokkkk",
+          "team_key": "470.l.205662.t.4",
+          "manager": "Nate",
+          "source": "freeagents"
         }
       ]
     },
@@ -21103,6 +21295,18 @@
           "team_key": "470.l.205662.t.14",
           "manager": "Caleb",
           "destination": "waivers"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-18T13:40:12+00:00",
+          "transaction_id": "662",
+          "type": "added",
+          "team": "The Sage's Playmakers",
+          "team_key": "470.l.205662.t.13",
+          "manager": "Josh",
+          "source": "freeagents"
         }
       ]
     },
@@ -23469,6 +23673,18 @@
           "team_key": "470.l.205662.t.3",
           "manager": "Sam",
           "destination": "waivers"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-18T13:05:25+00:00",
+          "transaction_id": "658",
+          "type": "added",
+          "team": "Pad D's",
+          "team_key": "470.l.205662.t.10",
+          "manager": "Sam",
+          "source": "freeagents"
         }
       ]
     },
@@ -24303,6 +24519,18 @@
           "team_key": "470.l.205662.t.13",
           "manager": "Josh",
           "destination": "waivers"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-16T09:15:03+00:00",
+          "transaction_id": "638",
+          "type": "added",
+          "team": "Revy’s Konstruction",
+          "team_key": "470.l.205662.t.11",
+          "manager": "Connor",
+          "source": "waivers"
         }
       ]
     },
@@ -25840,6 +26068,18 @@
           "team_key": "470.l.205662.t.12",
           "manager": "Gavin Brodie",
           "source": "waivers"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-16T09:15:03+00:00",
+          "transaction_id": "637",
+          "type": "dropped",
+          "team": "Supernova’s Studs",
+          "team_key": "470.l.205662.t.12",
+          "manager": "Gavin Brodie",
+          "destination": "waivers"
         }
       ]
     },
@@ -26194,6 +26434,18 @@
           "team_key": "470.l.205662.t.4",
           "manager": "Nate",
           "destination": "waivers"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-16T09:15:03+00:00",
+          "transaction_id": "636",
+          "type": "added",
+          "team": "Hunter’s Hunters",
+          "team_key": "470.l.205662.t.5",
+          "manager": "Hunter",
+          "source": "waivers"
         }
       ]
     },
@@ -28442,6 +28694,18 @@
           "team_key": "470.l.205662.t.4",
           "manager": "Nate",
           "destination": "waivers"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-16T09:15:03+00:00",
+          "transaction_id": "635",
+          "type": "added",
+          "team": "Revy’s Konstruction",
+          "team_key": "470.l.205662.t.11",
+          "manager": "Connor",
+          "source": "waivers"
         }
       ]
     },
@@ -29692,6 +29956,18 @@
           "team_key": "470.l.205662.t.13",
           "manager": "Josh",
           "source": "waivers"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-18T13:38:13+00:00",
+          "transaction_id": "660",
+          "type": "dropped",
+          "team": "The Sage's Playmakers",
+          "team_key": "470.l.205662.t.13",
+          "manager": "Josh",
+          "destination": "waivers"
         }
       ]
     },
@@ -31735,6 +32011,18 @@
           "team_key": "470.l.205662.t.3",
           "manager": "Sam",
           "source": "freeagents"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-16T15:35:55+00:00",
+          "transaction_id": "647",
+          "type": "dropped",
+          "team": "Girder’s 6 Cookies",
+          "team_key": "470.l.205662.t.3",
+          "manager": "Sam",
+          "destination": "waivers"
         }
       ]
     },
@@ -33219,6 +33507,18 @@
           "team_key": "470.l.205662.t.12",
           "manager": "Gavin Brodie",
           "destination": "waivers"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-16T15:32:05+00:00",
+          "transaction_id": "646",
+          "type": "added",
+          "team": "Girder’s 6 Cookies",
+          "team_key": "470.l.205662.t.3",
+          "manager": "Sam",
+          "source": "freeagents"
         }
       ]
     },
@@ -33484,6 +33784,18 @@
           "team_key": "470.l.205662.t.10",
           "manager": "Sam",
           "source": "freeagents"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-18T13:05:25+00:00",
+          "transaction_id": "658",
+          "type": "dropped",
+          "team": "Pad D's",
+          "team_key": "470.l.205662.t.10",
+          "manager": "Sam",
+          "destination": "waivers"
         }
       ]
     },
@@ -33767,6 +34079,18 @@
           "team_key": "470.l.205662.t.4",
           "manager": "Nate",
           "source": "freeagents"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-17T14:33:57+00:00",
+          "transaction_id": "652",
+          "type": "dropped",
+          "team": "Big Bad Hokkkk",
+          "team_key": "470.l.205662.t.4",
+          "manager": "Nate",
+          "destination": "waivers"
         }
       ]
     },
@@ -35041,6 +35365,18 @@
           "team_key": "470.l.205662.t.13",
           "manager": "Josh",
           "destination": "waivers"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-18T01:07:35+00:00",
+          "transaction_id": "656",
+          "type": "added",
+          "team": "Big Bad Hokkkk",
+          "team_key": "470.l.205662.t.4",
+          "manager": "Nate",
+          "source": "freeagents"
         }
       ]
     },
@@ -35547,6 +35883,18 @@
           "team_key": "470.l.205662.t.4",
           "manager": "Nate",
           "source": "freeagents"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-15T16:15:42+00:00",
+          "transaction_id": "632",
+          "type": "dropped",
+          "team": "Big Bad Hokkkk",
+          "team_key": "470.l.205662.t.4",
+          "manager": "Nate",
+          "destination": "waivers"
         }
       ]
     },
@@ -35887,6 +36235,30 @@
           "round": 4,
           "pick": 51,
           "transaction_id": null
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-18T02:00:50+00:00",
+          "transaction_id": "657",
+          "type": "dropped",
+          "team": "You gotta be Falcon kiddin me",
+          "team_key": "470.l.205662.t.2",
+          "manager": "DJ",
+          "destination": "waivers"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-19T08:39:55+00:00",
+          "transaction_id": "666",
+          "type": "added",
+          "team": "Maître Stick",
+          "team_key": "470.l.205662.t.6",
+          "manager": "Levi",
+          "source": "waivers"
         }
       ]
     },
@@ -37804,6 +38176,18 @@
           "team_key": "470.l.205662.t.11",
           "manager": "Connor",
           "source": "freeagents"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-16T09:15:03+00:00",
+          "transaction_id": "638",
+          "type": "dropped",
+          "team": "Revy’s Konstruction",
+          "team_key": "470.l.205662.t.11",
+          "manager": "Connor",
+          "destination": "waivers"
         }
       ]
     },
@@ -39053,6 +39437,30 @@
           "team_key": "470.l.205662.t.6",
           "manager": "Levi",
           "source": "freeagents"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-17T15:23:12+00:00",
+          "transaction_id": "654",
+          "type": "dropped",
+          "team": "Maître Stick",
+          "team_key": "470.l.205662.t.6",
+          "manager": "Levi",
+          "destination": "waivers"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-19T08:39:55+00:00",
+          "transaction_id": "665",
+          "type": "added",
+          "team": "You gotta be Falcon kiddin me",
+          "team_key": "470.l.205662.t.2",
+          "manager": "DJ",
+          "source": "waivers"
         }
       ]
     },
@@ -40576,6 +40984,18 @@
           "team_key": "470.l.205662.t.3",
           "manager": "Sam",
           "destination": "waivers"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-16T09:15:03+00:00",
+          "transaction_id": "640",
+          "type": "added",
+          "team": "Revy’s Konstruction",
+          "team_key": "470.l.205662.t.11",
+          "manager": "Connor",
+          "source": "waivers"
         }
       ]
     },
@@ -41071,6 +41491,18 @@
           "team_key": "470.l.205662.t.3",
           "manager": "Sam",
           "source": "waivers"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-16T15:32:05+00:00",
+          "transaction_id": "646",
+          "type": "dropped",
+          "team": "Girder’s 6 Cookies",
+          "team_key": "470.l.205662.t.3",
+          "manager": "Sam",
+          "destination": "waivers"
         }
       ]
     },
@@ -42415,6 +42847,18 @@
           "team_key": "470.l.205662.t.14",
           "manager": "Caleb",
           "destination": "waivers"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-17T20:10:14+00:00",
+          "transaction_id": "655",
+          "type": "added",
+          "team": "Maître Stick",
+          "team_key": "470.l.205662.t.6",
+          "manager": "Levi",
+          "source": "freeagents"
         }
       ]
     },
@@ -44498,6 +44942,18 @@
           "team_key": "470.l.205662.t.5",
           "manager": "Hunter",
           "source": "waivers"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-16T09:15:03+00:00",
+          "transaction_id": "636",
+          "type": "dropped",
+          "team": "Hunter’s Hunters",
+          "team_key": "470.l.205662.t.5",
+          "manager": "Hunter",
+          "destination": "waivers"
         }
       ]
     },
@@ -45260,6 +45716,18 @@
           "team_key": "470.l.205662.t.4",
           "manager": "Nate",
           "source": "freeagents"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-16T22:35:36+00:00",
+          "transaction_id": "651",
+          "type": "dropped",
+          "team": "Big Bad Hokkkk",
+          "team_key": "470.l.205662.t.4",
+          "manager": "Nate",
+          "destination": "waivers"
         }
       ]
     },
@@ -45883,6 +46351,18 @@
           "team_key": "470.l.205662.t.3",
           "manager": "Sam",
           "destination": "waivers"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-18T15:32:18+00:00",
+          "transaction_id": "663",
+          "type": "added",
+          "team": "Big Bad Hokkkk",
+          "team_key": "470.l.205662.t.4",
+          "manager": "Nate",
+          "source": "freeagents"
         }
       ]
     },
@@ -46546,7 +47026,8 @@
       "name": "Mac Jones",
       "position": "QB",
       "seasons": [
-        2025
+        2025,
+        2026
       ],
       "timeline": [
         {
@@ -46596,6 +47077,18 @@
           "team_key": "461.l.111150.t.4",
           "manager": "Josh",
           "destination": "waivers"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-17T15:23:12+00:00",
+          "transaction_id": "654",
+          "type": "added",
+          "team": "Maître Stick",
+          "team_key": "470.l.205662.t.6",
+          "manager": "Levi",
+          "source": "freeagents"
         }
       ]
     },
@@ -46715,6 +47208,18 @@
           "team_key": "470.l.205662.t.11",
           "manager": "Connor",
           "destination": "waivers"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-20T18:16:05+00:00",
+          "transaction_id": "669",
+          "type": "added",
+          "team": "The Sage's Playmakers",
+          "team_key": "470.l.205662.t.13",
+          "manager": "Josh",
+          "source": "freeagents"
         }
       ]
     },
@@ -47195,6 +47700,18 @@
           "team_key": "470.l.205662.t.11",
           "manager": "Connor",
           "source": "freeagents"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-16T09:15:03+00:00",
+          "transaction_id": "640",
+          "type": "dropped",
+          "team": "Revy’s Konstruction",
+          "team_key": "470.l.205662.t.11",
+          "manager": "Connor",
+          "destination": "waivers"
         }
       ]
     },
@@ -48687,6 +49204,18 @@
           "team_key": "470.l.205662.t.11",
           "manager": "Connor",
           "source": "waivers"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-15T16:56:24+00:00",
+          "transaction_id": "633",
+          "type": "dropped",
+          "team": "Revy’s Konstruction",
+          "team_key": "470.l.205662.t.11",
+          "manager": "Connor",
+          "destination": "waivers"
         }
       ]
     },
@@ -49206,6 +49735,30 @@
           "team_key": "470.l.205662.t.14",
           "manager": "Caleb",
           "destination": "waivers"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-16T09:15:03+00:00",
+          "transaction_id": "634",
+          "type": "added",
+          "team": "Big Bad Hokkkk",
+          "team_key": "470.l.205662.t.4",
+          "manager": "Nate",
+          "source": "waivers"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-18T01:07:35+00:00",
+          "transaction_id": "656",
+          "type": "dropped",
+          "team": "Big Bad Hokkkk",
+          "team_key": "470.l.205662.t.4",
+          "manager": "Nate",
+          "destination": "waivers"
         }
       ]
     },
@@ -49692,6 +50245,18 @@
           "team_key": "470.l.205662.t.2",
           "manager": "DJ",
           "source": "waivers"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-19T08:39:55+00:00",
+          "transaction_id": "665",
+          "type": "dropped",
+          "team": "You gotta be Falcon kiddin me",
+          "team_key": "470.l.205662.t.2",
+          "manager": "DJ",
+          "destination": "waivers"
         }
       ]
     },
@@ -49880,6 +50445,18 @@
           "team_key": "470.l.205662.t.1",
           "manager": "Zach",
           "destination": "waivers"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-17T14:33:57+00:00",
+          "transaction_id": "652",
+          "type": "added",
+          "team": "Big Bad Hokkkk",
+          "team_key": "470.l.205662.t.4",
+          "manager": "Nate",
+          "source": "freeagents"
         }
       ]
     },
@@ -49950,6 +50527,18 @@
           "team_key": "470.l.205662.t.6",
           "manager": "Levi",
           "source": "freeagents"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-19T08:39:55+00:00",
+          "transaction_id": "666",
+          "type": "dropped",
+          "team": "Maître Stick",
+          "team_key": "470.l.205662.t.6",
+          "manager": "Levi",
+          "destination": "waivers"
         }
       ]
     },
@@ -50344,6 +50933,18 @@
           "team_key": "470.l.205662.t.14",
           "manager": "Caleb",
           "source": "waivers"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-16T15:18:51+00:00",
+          "transaction_id": "643",
+          "type": "dropped",
+          "team": "Tsuga’s Tuck Shop",
+          "team_key": "470.l.205662.t.14",
+          "manager": "Caleb",
+          "destination": "waivers"
         }
       ]
     },
@@ -50748,6 +51349,18 @@
           "team_key": "470.l.205662.t.14",
           "manager": "Caleb",
           "source": "waivers"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-16T15:19:11+00:00",
+          "transaction_id": "644",
+          "type": "dropped",
+          "team": "Tsuga’s Tuck Shop",
+          "team_key": "470.l.205662.t.14",
+          "manager": "Caleb",
+          "destination": "waivers"
         }
       ]
     },
@@ -50922,6 +51535,18 @@
           "team_key": "470.l.205662.t.13",
           "manager": "Josh",
           "destination": "waivers"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-16T09:15:03+00:00",
+          "transaction_id": "639",
+          "type": "added",
+          "team": "Hunter’s Hunters",
+          "team_key": "470.l.205662.t.5",
+          "manager": "Hunter",
+          "source": "waivers"
         }
       ]
     },
@@ -51218,6 +51843,18 @@
           "team_key": "470.l.205662.t.13",
           "manager": "Josh",
           "destination": "waivers"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-18T15:33:34+00:00",
+          "transaction_id": "664",
+          "type": "added",
+          "team": "Big Bad Hokkkk",
+          "team_key": "470.l.205662.t.4",
+          "manager": "Nate",
+          "source": "freeagents"
         }
       ]
     },
@@ -51802,6 +52439,18 @@
           "team_key": "470.l.205662.t.4",
           "manager": "Nate",
           "source": "freeagents"
+        },
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-18T15:33:34+00:00",
+          "transaction_id": "664",
+          "type": "dropped",
+          "team": "Big Bad Hokkkk",
+          "team_key": "470.l.205662.t.4",
+          "manager": "Nate",
+          "destination": "waivers"
         }
       ]
     },
@@ -51923,6 +52572,50 @@
           "team": "Ozzy Stick",
           "team_key": "470.l.205662.t.9",
           "manager": "ben",
+          "source": "freeagents"
+        }
+      ]
+    },
+    "42086": {
+      "player_id": "42086",
+      "name": "Josh Williams",
+      "position": "RB",
+      "seasons": [
+        2026
+      ],
+      "timeline": [
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-16T15:19:17+00:00",
+          "transaction_id": "645",
+          "type": "added",
+          "team": "Tsuga’s Tuck Shop",
+          "team_key": "470.l.205662.t.14",
+          "manager": "Caleb",
+          "source": "freeagents"
+        }
+      ]
+    },
+    "41046": {
+      "player_id": "41046",
+      "name": "Anthony Gould",
+      "position": "WR",
+      "seasons": [
+        2026
+      ],
+      "timeline": [
+        {
+          "year": 2026,
+          "phase": "regular_season",
+          "week": 15,
+          "date": "2026-12-16T21:37:22+00:00",
+          "transaction_id": "648",
+          "type": "added",
+          "team": "Omaha Beach Real Estate",
+          "team_key": "470.l.205662.t.8",
+          "manager": "Andrew",
           "source": "freeagents"
         }
       ]

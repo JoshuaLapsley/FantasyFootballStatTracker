@@ -51,6 +51,8 @@ from PythonData.APICallsAndStats.APIFunctions.GetManagerData import write_manage
 from PythonData.APICallsAndStats.DataFunctions.GTM import write_gtm_file
 from PythonData.APICallsAndStats.DataFunctions.TeamRankOverTime import create_bump_chart
 
+from PythonData.APICallsAndStats.APIFunctions.GetDraftData import write_draft_file
+
 
 def copy_dir(src, dest):
     """Copy folder `src` to `dest`, replacing `dest` if it already exists.
@@ -102,7 +104,7 @@ def write_meta(league, data_dir, year=2026):
     print(f"Saved -> {path}")
 
 
-year = 2025
+year = 2024
 completedWeeks = 17
 # Where the generated data lives, and where the website reads it from
 DATA_DIR = SCRIPT_DIR / ".." / "APICallsAndStats" / "Data" / str(year)
@@ -120,6 +122,7 @@ league_ids = gm.league_ids(year=year)
 lg = gm.to_league(league_ids[0])
 
 #Yahoo API Calls
+write_draft_file(lg, year, overwrite=True)
 write_roster_points_file(lg, year)
 write_week_files(lg, year)
 write_transactions_file(lg, year)
@@ -155,9 +158,6 @@ create_bump_chart(
     start_week=1,
     end_week=14,
 )
-
-#Tells Website it has been updated (written into Data first so it gets copied)
-write_meta(lg, DATA_DIR, year)
 
 #Copy To Website
 

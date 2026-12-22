@@ -155,7 +155,7 @@ WEBSITE_DIR_GTM = (PROJECT_ROOT / "Website" / "girderma-gridiron-website"
 # write_gtm_file(2025)
 # write_gtm_file(2026)
 create_bump_chart(
-    lg2026,
+    lg202,
     f"{DATA_DIR}/TeamRankOverTime",
     start_week=1,
     end_week=14,
