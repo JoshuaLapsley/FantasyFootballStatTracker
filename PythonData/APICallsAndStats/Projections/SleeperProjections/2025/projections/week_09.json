@@ -1,0 +1,2293 @@
+{
+  "year": 2025,
+  "week": 9,
+  "source": "sleeper",
+  "players": [
+    {
+      "name": "Patrick Mahomes",
+      "position": "QB",
+      "projection_ppr": 25.11,
+      "pts_ppr": 11.5
+    },
+    {
+      "name": "Christian McCaffrey",
+      "position": "RB",
+      "projection_ppr": 24.84,
+      "pts_ppr": 34.3
+    },
+    {
+      "name": "Josh Allen",
+      "position": "QB",
+      "projection_ppr": 24.7,
+      "pts_ppr": 28.82
+    },
+    {
+      "name": "Lamar Jackson",
+      "position": "QB",
+      "projection_ppr": 24.42,
+      "pts_ppr": 25.56
+    },
+    {
+      "name": "Drake Maye",
+      "position": "QB",
+      "projection_ppr": 23.53,
+      "pts_ppr": 17.36
+    },
+    {
+      "name": "Dak Prescott",
+      "position": "QB",
+      "projection_ppr": 22.57,
+      "pts_ppr": 16.4
+    },
+    {
+      "name": "Jaxon Smith-Njigba",
+      "position": "WR",
+      "projection_ppr": 22.54,
+      "pts_ppr": 22.0
+    },
+    {
+      "name": "Jonathan Taylor",
+      "position": "RB",
+      "projection_ppr": 22.44,
+      "pts_ppr": 7.7
+    },
+    {
+      "name": "Justin Herbert",
+      "position": "QB",
+      "projection_ppr": 22.12,
+      "pts_ppr": 28.7
+    },
+    {
+      "name": "Puka Nacua",
+      "position": "WR",
+      "projection_ppr": 21.15,
+      "pts_ppr": 22.8
+    },
+    {
+      "name": "Jaxson Dart",
+      "position": "QB",
+      "projection_ppr": 21.12,
+      "pts_ppr": 27.24
+    },
+    {
+      "name": "Ja'Marr Chase",
+      "position": "WR",
+      "projection_ppr": 20.84,
+      "pts_ppr": 17.1
+    },
+    {
+      "name": "Jayden Daniels",
+      "position": "QB",
+      "projection_ppr": 20.82,
+      "pts_ppr": 16.22
+    },
+    {
+      "name": "Jared Goff",
+      "position": "QB",
+      "projection_ppr": 20.57,
+      "pts_ppr": 19.36
+    },
+    {
+      "name": "Jahmyr Gibbs",
+      "position": "RB",
+      "projection_ppr": 20.43,
+      "pts_ppr": 5.8
+    },
+    {
+      "name": "Bo Nix",
+      "position": "QB",
+      "projection_ppr": 20.34,
+      "pts_ppr": 19.52
+    },
+    {
+      "name": "Daniel Jones",
+      "position": "QB",
+      "projection_ppr": 20.34,
+      "pts_ppr": 17.08
+    },
+    {
+      "name": "Sam Darnold",
+      "position": "QB",
+      "projection_ppr": 20.3,
+      "pts_ppr": 28.2
+    },
+    {
+      "name": "CeeDee Lamb",
+      "position": "WR",
+      "projection_ppr": 20.04,
+      "pts_ppr": 15.5
+    },
+    {
+      "name": "Jordan Love",
+      "position": "QB",
+      "projection_ppr": 19.99,
+      "pts_ppr": 10.02
+    },
+    {
+      "name": "Amon-Ra St. Brown",
+      "position": "WR",
+      "projection_ppr": 19.74,
+      "pts_ppr": 18.7
+    },
+    {
+      "name": "Caleb Williams",
+      "position": "QB",
+      "projection_ppr": 19.64,
+      "pts_ppr": 38.7
+    },
+    {
+      "name": "Jacoby Brissett",
+      "position": "QB",
+      "projection_ppr": 19.26,
+      "pts_ppr": 24.84
+    },
+    {
+      "name": "Aaron Rodgers",
+      "position": "QB",
+      "projection_ppr": 19.23,
+      "pts_ppr": 12.12
+    },
+    {
+      "name": "De'Von Achane",
+      "position": "RB",
+      "projection_ppr": 19.2,
+      "pts_ppr": 16.6
+    },
+    {
+      "name": "Bijan Robinson",
+      "position": "RB",
+      "projection_ppr": 19.15,
+      "pts_ppr": 17.6
+    },
+    {
+      "name": "Geno Smith",
+      "position": "QB",
+      "projection_ppr": 19.13,
+      "pts_ppr": 27.26
+    },
+    {
+      "name": "Trevor Lawrence",
+      "position": "QB",
+      "projection_ppr": 19.09,
+      "pts_ppr": 22.2
+    },
+    {
+      "name": "Matthew Stafford",
+      "position": "QB",
+      "projection_ppr": 18.88,
+      "pts_ppr": 26.84
+    },
+    {
+      "name": "Rashee Rice",
+      "position": "WR",
+      "projection_ppr": 18.81,
+      "pts_ppr": 18.6
+    },
+    {
+      "name": "Josh Jacobs",
+      "position": "RB",
+      "projection_ppr": 18.71,
+      "pts_ppr": 20.0
+    },
+    {
+      "name": "Javonte Williams",
+      "position": "RB",
+      "projection_ppr": 18.71,
+      "pts_ppr": 7.3
+    },
+    {
+      "name": "Joe Flacco",
+      "position": "QB",
+      "projection_ppr": 18.66,
+      "pts_ppr": 32.7
+    },
+    {
+      "name": "J.J. McCarthy",
+      "position": "QB",
+      "projection_ppr": 18.65,
+      "pts_ppr": 19.92
+    },
+    {
+      "name": "Trey McBride",
+      "position": "TE",
+      "projection_ppr": 18.57,
+      "pts_ppr": 16.5
+    },
+    {
+      "name": "Derrick Henry",
+      "position": "RB",
+      "projection_ppr": 17.96,
+      "pts_ppr": 13.1
+    },
+    {
+      "name": "Tua Tagovailoa",
+      "position": "QB",
+      "projection_ppr": 17.85,
+      "pts_ppr": 9.54
+    },
+    {
+      "name": "Kyren Williams",
+      "position": "RB",
+      "projection_ppr": 17.66,
+      "pts_ppr": 17.4
+    },
+    {
+      "name": "James Cook III",
+      "position": "RB",
+      "projection_ppr": 17.26,
+      "pts_ppr": 13.5
+    },
+    {
+      "name": "Michael Penix Jr.",
+      "position": "QB",
+      "projection_ppr": 17.2,
+      "pts_ppr": 22.74
+    },
+    {
+      "name": "C.J. Stroud",
+      "position": "QB",
+      "projection_ppr": 17.05,
+      "pts_ppr": 4.36
+    },
+    {
+      "name": "Bryce Young",
+      "position": "QB",
+      "projection_ppr": 16.58,
+      "pts_ppr": 3.98
+    },
+    {
+      "name": "Kimani Vidal",
+      "position": "RB",
+      "projection_ppr": 16.52,
+      "pts_ppr": 3.0
+    },
+    {
+      "name": "Ashton Jeanty",
+      "position": "RB",
+      "projection_ppr": 16.39,
+      "pts_ppr": 19.9
+    },
+    {
+      "name": "Justin Jefferson",
+      "position": "WR",
+      "projection_ppr": 16.12,
+      "pts_ppr": 16.7
+    },
+    {
+      "name": "Mac Jones",
+      "position": "QB",
+      "projection_ppr": 16.12,
+      "pts_ppr": 15.8
+    },
+    {
+      "name": "Tyler Shough",
+      "position": "QB",
+      "projection_ppr": 15.88,
+      "pts_ppr": 10.24
+    },
+    {
+      "name": "Nico Collins",
+      "position": "WR",
+      "projection_ppr": 15.72,
+      "pts_ppr": 14.5
+    },
+    {
+      "name": "Jaylen Waddle",
+      "position": "WR",
+      "projection_ppr": 15.39,
+      "pts_ppr": 14.2
+    },
+    {
+      "name": "Drake London",
+      "position": "WR",
+      "projection_ppr": 15.35,
+      "pts_ppr": 38.8
+    },
+    {
+      "name": "Zay Flowers",
+      "position": "WR",
+      "projection_ppr": 15.33,
+      "pts_ppr": 11.4
+    },
+    {
+      "name": "Kyle Monangai",
+      "position": "RB",
+      "projection_ppr": 15.26,
+      "pts_ppr": 22.8
+    },
+    {
+      "name": "Jaylen Warren",
+      "position": "RB",
+      "projection_ppr": 15.09,
+      "pts_ppr": 16.9
+    },
+    {
+      "name": "Cam Ward",
+      "position": "QB",
+      "projection_ppr": 14.87,
+      "pts_ppr": 6.4
+    },
+    {
+      "name": "Stefon Diggs",
+      "position": "WR",
+      "projection_ppr": 14.84,
+      "pts_ppr": 12.8
+    },
+    {
+      "name": "Chris Olave",
+      "position": "WR",
+      "projection_ppr": 14.84,
+      "pts_ppr": 8.7
+    },
+    {
+      "name": "Davante Adams",
+      "position": "WR",
+      "projection_ppr": 14.71,
+      "pts_ppr": 23.0
+    },
+    {
+      "name": "Ladd McConkey",
+      "position": "WR",
+      "projection_ppr": 14.64,
+      "pts_ppr": 9.6
+    },
+    {
+      "name": "George Kittle",
+      "position": "TE",
+      "projection_ppr": 14.46,
+      "pts_ppr": 6.9
+    },
+    {
+      "name": "DK Metcalf",
+      "position": "WR",
+      "projection_ppr": 14.35,
+      "pts_ppr": 2.6
+    },
+    {
+      "name": "Michael Pittman Jr.",
+      "position": "WR",
+      "projection_ppr": 14.29,
+      "pts_ppr": 20.5
+    },
+    {
+      "name": "George Pickens",
+      "position": "WR",
+      "projection_ppr": 14.27,
+      "pts_ppr": 13.9
+    },
+    {
+      "name": "Marvin Harrison Jr.",
+      "position": "WR",
+      "projection_ppr": 14.23,
+      "pts_ppr": 22.6
+    },
+    {
+      "name": "Tucker Kraft",
+      "position": "TE",
+      "projection_ppr": 14.11,
+      "pts_ppr": 4.0
+    },
+    {
+      "name": "Tyler Warren",
+      "position": "TE",
+      "projection_ppr": 14.06,
+      "pts_ppr": 7.6
+    },
+    {
+      "name": "Rome Odunze",
+      "position": "WR",
+      "projection_ppr": 14.05,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Deebo Samuel Sr.",
+      "position": "WR",
+      "projection_ppr": 14.01,
+      "pts_ppr": 9.4
+    },
+    {
+      "name": "Brian Thomas Jr.",
+      "position": "WR",
+      "projection_ppr": 13.89,
+      "pts_ppr": 8.5
+    },
+    {
+      "name": "Wan'Dale Robinson",
+      "position": "WR",
+      "projection_ppr": 13.71,
+      "pts_ppr": 13.6
+    },
+    {
+      "name": "Brock Bowers",
+      "position": "TE",
+      "projection_ppr": 13.64,
+      "pts_ppr": 43.3
+    },
+    {
+      "name": "Khalil Shakir",
+      "position": "WR",
+      "projection_ppr": 13.63,
+      "pts_ppr": 11.3
+    },
+    {
+      "name": "Keenan Allen",
+      "position": "WR",
+      "projection_ppr": 13.58,
+      "pts_ppr": 6.1
+    },
+    {
+      "name": "Tyrone Tracy Jr.",
+      "position": "RB",
+      "projection_ppr": 13.34,
+      "pts_ppr": 6.7
+    },
+    {
+      "name": "Tetairoa McMillan",
+      "position": "WR",
+      "projection_ppr": 13.27,
+      "pts_ppr": 8.6
+    },
+    {
+      "name": "Tee Higgins",
+      "position": "WR",
+      "projection_ppr": 13.18,
+      "pts_ppr": 33.1
+    },
+    {
+      "name": "Chase Brown",
+      "position": "RB",
+      "projection_ppr": 13.05,
+      "pts_ppr": 19.2
+    },
+    {
+      "name": "TreVeyon Henderson",
+      "position": "RB",
+      "projection_ppr": 12.97,
+      "pts_ppr": 12.7
+    },
+    {
+      "name": "Courtland Sutton",
+      "position": "WR",
+      "projection_ppr": 12.9,
+      "pts_ppr": 10.0
+    },
+    {
+      "name": "Oronde Gadsden",
+      "position": "TE",
+      "projection_ppr": 12.47,
+      "pts_ppr": 11.8
+    },
+    {
+      "name": "Travis Etienne Jr.",
+      "position": "RB",
+      "projection_ppr": 12.43,
+      "pts_ppr": 16.5
+    },
+    {
+      "name": "Sam LaPorta",
+      "position": "TE",
+      "projection_ppr": 12.32,
+      "pts_ppr": 21.7
+    },
+    {
+      "name": "J.K. Dobbins",
+      "position": "RB",
+      "projection_ppr": 12.28,
+      "pts_ppr": 6.9
+    },
+    {
+      "name": "Travis Kelce",
+      "position": "TE",
+      "projection_ppr": 12.09,
+      "pts_ppr": 12.6
+    },
+    {
+      "name": "Zonovan Knight",
+      "position": "RB",
+      "projection_ppr": 12.0,
+      "pts_ppr": 6.7
+    },
+    {
+      "name": "Xavier Worthy",
+      "position": "WR",
+      "projection_ppr": 12.0,
+      "pts_ppr": 6.0
+    },
+    {
+      "name": "Jacory Croskey-Merritt",
+      "position": "RB",
+      "projection_ppr": 11.99,
+      "pts_ppr": 5.1
+    },
+    {
+      "name": "Kareem Hunt",
+      "position": "RB",
+      "projection_ppr": 11.72,
+      "pts_ppr": 12.5
+    },
+    {
+      "name": "Jordan Addison",
+      "position": "WR",
+      "projection_ppr": 11.72,
+      "pts_ppr": 8.4
+    },
+    {
+      "name": "Jakobi Meyers",
+      "position": "WR",
+      "projection_ppr": 11.5,
+      "pts_ppr": 6.3
+    },
+    {
+      "name": "David Montgomery",
+      "position": "RB",
+      "projection_ppr": 11.42,
+      "pts_ppr": 11.0
+    },
+    {
+      "name": "Jake Ferguson",
+      "position": "TE",
+      "projection_ppr": 11.41,
+      "pts_ppr": 8.0
+    },
+    {
+      "name": "Jauan Jennings",
+      "position": "WR",
+      "projection_ppr": 11.38,
+      "pts_ppr": 14.1
+    },
+    {
+      "name": "Kenneth Walker III",
+      "position": "RB",
+      "projection_ppr": 11.36,
+      "pts_ppr": 8.1
+    },
+    {
+      "name": "Quentin Johnston",
+      "position": "WR",
+      "projection_ppr": 11.29,
+      "pts_ppr": 15.3
+    },
+    {
+      "name": "Jameson Williams",
+      "position": "WR",
+      "projection_ppr": 11.28,
+      "pts_ppr": 16.6
+    },
+    {
+      "name": "Brandon Aubrey",
+      "position": "K",
+      "projection_ppr": 11.17,
+      "pts_ppr": 4.0
+    },
+    {
+      "name": "Rashid Shaheed",
+      "position": "WR",
+      "projection_ppr": 11.11,
+      "pts_ppr": 11.8
+    },
+    {
+      "name": "Zach Charbonnet",
+      "position": "RB",
+      "projection_ppr": 11.1,
+      "pts_ppr": 5.6
+    },
+    {
+      "name": "DJ Moore",
+      "position": "WR",
+      "projection_ppr": 10.97,
+      "pts_ppr": 22.98
+    },
+    {
+      "name": "Dalton Kincaid",
+      "position": "TE",
+      "projection_ppr": 10.78,
+      "pts_ppr": 22.1
+    },
+    {
+      "name": "Woody Marks",
+      "position": "RB",
+      "projection_ppr": 10.77,
+      "pts_ppr": 2.7
+    },
+    {
+      "name": "Alvin Kamara",
+      "position": "RB",
+      "projection_ppr": 10.77,
+      "pts_ppr": 0.7
+    },
+    {
+      "name": "Hunter Henry",
+      "position": "TE",
+      "projection_ppr": 10.75,
+      "pts_ppr": 9.1
+    },
+    {
+      "name": "Romeo Doubs",
+      "position": "WR",
+      "projection_ppr": 10.64,
+      "pts_ppr": 16.1
+    },
+    {
+      "name": "Rico Dowdle",
+      "position": "RB",
+      "projection_ppr": 10.49,
+      "pts_ppr": 28.1
+    },
+    {
+      "name": "Kyle Pitts Sr.",
+      "position": "TE",
+      "projection_ppr": 10.41,
+      "pts_ppr": 7.8
+    },
+    {
+      "name": "Kayshon Boutte",
+      "position": "WR",
+      "projection_ppr": 10.21,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Cameron Dicker",
+      "position": "K",
+      "projection_ppr": 10.1,
+      "pts_ppr": 11.0
+    },
+    {
+      "name": "Jake Bates",
+      "position": "K",
+      "projection_ppr": 10.05,
+      "pts_ppr": 6.0
+    },
+    {
+      "name": "Troy Franklin",
+      "position": "WR",
+      "projection_ppr": 9.91,
+      "pts_ppr": 8.3
+    },
+    {
+      "name": "Darnell Mooney",
+      "position": "WR",
+      "projection_ppr": 9.85,
+      "pts_ppr": 2.5
+    },
+    {
+      "name": "Harrison Butker",
+      "position": "K",
+      "projection_ppr": 9.79,
+      "pts_ppr": 8.0
+    },
+    {
+      "name": "Josh Downs",
+      "position": "WR",
+      "projection_ppr": 9.69,
+      "pts_ppr": 15.7
+    },
+    {
+      "name": "Zach Ertz",
+      "position": "TE",
+      "projection_ppr": 9.64,
+      "pts_ppr": 8.6
+    },
+    {
+      "name": "Mark Andrews",
+      "position": "TE",
+      "projection_ppr": 9.54,
+      "pts_ppr": 16.6
+    },
+    {
+      "name": "Tyler Loop",
+      "position": "K",
+      "projection_ppr": 9.54,
+      "pts_ppr": 4.0
+    },
+    {
+      "name": "Aaron Jones Sr.",
+      "position": "RB",
+      "projection_ppr": 9.51,
+      "pts_ppr": 11.8
+    },
+    {
+      "name": "Kendrick Bourne",
+      "position": "WR",
+      "projection_ppr": 9.5,
+      "pts_ppr": 5.4
+    },
+    {
+      "name": "Tre Tucker",
+      "position": "WR",
+      "projection_ppr": 9.46,
+      "pts_ppr": 6.8
+    },
+    {
+      "name": "Parker Washington",
+      "position": "WR",
+      "projection_ppr": 9.44,
+      "pts_ppr": 17.0
+    },
+    {
+      "name": "Evan Engram",
+      "position": "TE",
+      "projection_ppr": 9.4,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Darius Slayton",
+      "position": "WR",
+      "projection_ppr": 9.39,
+      "pts_ppr": 11.2
+    },
+    {
+      "name": "Calvin Austin III",
+      "position": "WR",
+      "projection_ppr": 9.35,
+      "pts_ppr": 10.6
+    },
+    {
+      "name": "Joshua Karty",
+      "position": "K",
+      "projection_ppr": 9.33,
+      "pts_ppr": 2.0
+    },
+    {
+      "name": "Brandon McManus",
+      "position": "K",
+      "projection_ppr": 9.32,
+      "pts_ppr": 7.0
+    },
+    {
+      "name": "Keon Coleman",
+      "position": "WR",
+      "projection_ppr": 9.32,
+      "pts_ppr": 3.7
+    },
+    {
+      "name": "Chimere Dike",
+      "position": "WR",
+      "projection_ppr": 9.3,
+      "pts_ppr": 7.5
+    },
+    {
+      "name": "Tory Horton",
+      "position": "WR",
+      "projection_ppr": 9.27,
+      "pts_ppr": 20.8
+    },
+    {
+      "name": "Jonnu Smith",
+      "position": "TE",
+      "projection_ppr": 9.23,
+      "pts_ppr": 5.5
+    },
+    {
+      "name": "Chris Boswell",
+      "position": "K",
+      "projection_ppr": 9.21,
+      "pts_ppr": 10.0
+    },
+    {
+      "name": "Tyjae Spears",
+      "position": "RB",
+      "projection_ppr": 9.2,
+      "pts_ppr": 9.2
+    },
+    {
+      "name": "Malik Washington",
+      "position": "WR",
+      "projection_ppr": 9.19,
+      "pts_ppr": 7.1
+    },
+    {
+      "name": "Matt Prater",
+      "position": "K",
+      "projection_ppr": 9.13,
+      "pts_ppr": 3.0
+    },
+    {
+      "name": "Juwan Johnson",
+      "position": "TE",
+      "projection_ppr": 9.12,
+      "pts_ppr": 12.1
+    },
+    {
+      "name": "Daniel Carlson",
+      "position": "K",
+      "projection_ppr": 9.07,
+      "pts_ppr": 4.0
+    },
+    {
+      "name": "Theo Johnson",
+      "position": "TE",
+      "projection_ppr": 9.05,
+      "pts_ppr": 11.7
+    },
+    {
+      "name": "Evan McPherson",
+      "position": "K",
+      "projection_ppr": 8.98,
+      "pts_ppr": 10.0
+    },
+    {
+      "name": "Noah Fant",
+      "position": "TE",
+      "projection_ppr": 8.95,
+      "pts_ppr": 10.8
+    },
+    {
+      "name": "Ka'imi Fairbairn",
+      "position": "K",
+      "projection_ppr": 8.86,
+      "pts_ppr": 17.0
+    },
+    {
+      "name": "Cairo Santos",
+      "position": "K",
+      "projection_ppr": 8.84,
+      "pts_ppr": 10.0
+    },
+    {
+      "name": "T.J. Hockenson",
+      "position": "TE",
+      "projection_ppr": 8.81,
+      "pts_ppr": 9.1
+    },
+    {
+      "name": "Samaje Perine",
+      "position": "RB",
+      "projection_ppr": 8.79,
+      "pts_ppr": 0.5
+    },
+    {
+      "name": "Elic Ayomanor",
+      "position": "WR",
+      "projection_ppr": 8.78,
+      "pts_ppr": 7.6
+    },
+    {
+      "name": "Cam Little",
+      "position": "K",
+      "projection_ppr": 8.73,
+      "pts_ppr": 15.0
+    },
+    {
+      "name": "Matt Gay",
+      "position": "K",
+      "projection_ppr": 8.71,
+      "pts_ppr": 2.0
+    },
+    {
+      "name": "Tony Pollard",
+      "position": "RB",
+      "projection_ppr": 8.68,
+      "pts_ppr": 7.8
+    },
+    {
+      "name": "Chad Ryland",
+      "position": "K",
+      "projection_ppr": 8.55,
+      "pts_ppr": 10.0
+    },
+    {
+      "name": "Dalton Schultz",
+      "position": "TE",
+      "projection_ppr": 8.51,
+      "pts_ppr": 13.7
+    },
+    {
+      "name": "Alec Pierce",
+      "position": "WR",
+      "projection_ppr": 8.49,
+      "pts_ppr": 17.5
+    },
+    {
+      "name": "Michael Badgley",
+      "position": "K",
+      "projection_ppr": 8.49,
+      "pts_ppr": 12.0
+    },
+    {
+      "name": "Eddy Pineiro",
+      "position": "K",
+      "projection_ppr": 8.48,
+      "pts_ppr": 12.0
+    },
+    {
+      "name": "Rashod Bateman",
+      "position": "WR",
+      "projection_ppr": 8.44,
+      "pts_ppr": 9.3
+    },
+    {
+      "name": "Jordan Mason",
+      "position": "RB",
+      "projection_ppr": 8.42,
+      "pts_ppr": 4.7
+    },
+    {
+      "name": "Christian Watson",
+      "position": "WR",
+      "projection_ppr": 8.41,
+      "pts_ppr": 7.8
+    },
+    {
+      "name": "AJ Barner",
+      "position": "TE",
+      "projection_ppr": 8.39,
+      "pts_ppr": 11.5
+    },
+    {
+      "name": "Los Angeles Rams",
+      "position": "DEF",
+      "projection_ppr": 8.36,
+      "pts_ppr": 10.0
+    },
+    {
+      "name": "Jason Myers",
+      "position": "K",
+      "projection_ppr": 8.32,
+      "pts_ppr": 9.0
+    },
+    {
+      "name": "Green Bay Packers",
+      "position": "DEF",
+      "projection_ppr": 8.24,
+      "pts_ppr": 4.0
+    },
+    {
+      "name": "Will Reichard",
+      "position": "K",
+      "projection_ppr": 8.11,
+      "pts_ppr": 11.0
+    },
+    {
+      "name": "Kenny Gainwell",
+      "position": "RB",
+      "projection_ppr": 8.1,
+      "pts_ppr": 7.4
+    },
+    {
+      "name": "Wil Lutz",
+      "position": "K",
+      "projection_ppr": 8.07,
+      "pts_ppr": 3.0
+    },
+    {
+      "name": "Olamide Zaccheaus",
+      "position": "WR",
+      "projection_ppr": 8.03,
+      "pts_ppr": 17.8
+    },
+    {
+      "name": "Dyami Brown",
+      "position": "WR",
+      "projection_ppr": 7.98,
+      "pts_ppr": 5.9
+    },
+    {
+      "name": "Los Angeles Chargers",
+      "position": "DEF",
+      "projection_ppr": 7.9,
+      "pts_ppr": 5.0
+    },
+    {
+      "name": "Riley Patterson",
+      "position": "K",
+      "projection_ppr": 7.86,
+      "pts_ppr": 7.0
+    },
+    {
+      "name": "Parker Romo",
+      "position": "K",
+      "projection_ppr": 7.65,
+      "pts_ppr": 4.0
+    },
+    {
+      "name": "Xavier Legette",
+      "position": "WR",
+      "projection_ppr": 7.55,
+      "pts_ppr": 3.2
+    },
+    {
+      "name": "Jalen Coker",
+      "position": "WR",
+      "projection_ppr": 7.51,
+      "pts_ppr": 1.9
+    },
+    {
+      "name": "Emanuel Wilson",
+      "position": "RB",
+      "projection_ppr": 7.5,
+      "pts_ppr": 2.7
+    },
+    {
+      "name": "Baltimore Ravens",
+      "position": "DEF",
+      "projection_ppr": 7.47,
+      "pts_ppr": 17.0
+    },
+    {
+      "name": "Detroit Lions",
+      "position": "DEF",
+      "projection_ppr": 7.46,
+      "pts_ppr": 7.0
+    },
+    {
+      "name": "Graham Gano",
+      "position": "K",
+      "projection_ppr": 7.34,
+      "pts_ppr": 5.0
+    },
+    {
+      "name": "Mack Hollins",
+      "position": "WR",
+      "projection_ppr": 7.34,
+      "pts_ppr": 2.9
+    },
+    {
+      "name": "Christian Kirk",
+      "position": "WR",
+      "projection_ppr": 7.32,
+      "pts_ppr": 6.6
+    },
+    {
+      "name": "Matthew Golden",
+      "position": "WR",
+      "projection_ppr": 7.31,
+      "pts_ppr": 2.9
+    },
+    {
+      "name": "Michael Wilson",
+      "position": "WR",
+      "projection_ppr": 7.25,
+      "pts_ppr": 9.1
+    },
+    {
+      "name": "New England Patriots",
+      "position": "DEF",
+      "projection_ppr": 7.23,
+      "pts_ppr": 2.0
+    },
+    {
+      "name": "Houston Texans",
+      "position": "DEF",
+      "projection_ppr": 7.19,
+      "pts_ppr": 6.0
+    },
+    {
+      "name": "Andy Borregales",
+      "position": "K",
+      "projection_ppr": 7.16,
+      "pts_ppr": 6.0
+    },
+    {
+      "name": "Denver Broncos",
+      "position": "DEF",
+      "projection_ppr": 7.16,
+      "pts_ppr": 4.0
+    },
+    {
+      "name": "Chuba Hubbard",
+      "position": "RB",
+      "projection_ppr": 7.13,
+      "pts_ppr": 1.7
+    },
+    {
+      "name": "Michael Carter",
+      "position": "RB",
+      "projection_ppr": 6.94,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Nick Chubb",
+      "position": "RB",
+      "projection_ppr": 6.93,
+      "pts_ppr": 3.4
+    },
+    {
+      "name": "Brashard Smith",
+      "position": "RB",
+      "projection_ppr": 6.92,
+      "pts_ppr": 0.7
+    },
+    {
+      "name": "Jacksonville Jaguars",
+      "position": "DEF",
+      "projection_ppr": 6.86,
+      "pts_ppr": 3.0
+    },
+    {
+      "name": "San Francisco 49ers",
+      "position": "DEF",
+      "projection_ppr": 6.82,
+      "pts_ppr": 2.0
+    },
+    {
+      "name": "Chig Okonkwo",
+      "position": "TE",
+      "projection_ppr": 6.75,
+      "pts_ppr": 3.0
+    },
+    {
+      "name": "Dallas Cowboys",
+      "position": "DEF",
+      "projection_ppr": 6.74,
+      "pts_ppr": 13.0
+    },
+    {
+      "name": "Blake Grupe",
+      "position": "K",
+      "projection_ppr": 6.73,
+      "pts_ppr": 4.0
+    },
+    {
+      "name": "Joey Slye",
+      "position": "K",
+      "projection_ppr": 6.72,
+      "pts_ppr": 9.0
+    },
+    {
+      "name": "Justice Hill",
+      "position": "RB",
+      "projection_ppr": 6.71,
+      "pts_ppr": 3.5
+    },
+    {
+      "name": "Colston Loveland",
+      "position": "TE",
+      "projection_ppr": 6.69,
+      "pts_ppr": 29.8
+    },
+    {
+      "name": "RJ Harvey",
+      "position": "RB",
+      "projection_ppr": 6.69,
+      "pts_ppr": 16.6
+    },
+    {
+      "name": "Indianapolis Colts",
+      "position": "DEF",
+      "projection_ppr": 6.69,
+      "pts_ppr": 6.0
+    },
+    {
+      "name": "Ryan Fitzgerald",
+      "position": "K",
+      "projection_ppr": 6.67,
+      "pts_ppr": 4.0
+    },
+    {
+      "name": "Tyler Allgeier",
+      "position": "RB",
+      "projection_ppr": 6.64,
+      "pts_ppr": 0.6
+    },
+    {
+      "name": "Seattle Seahawks",
+      "position": "DEF",
+      "projection_ppr": 6.62,
+      "pts_ppr": 8.0
+    },
+    {
+      "name": "Washington Commanders",
+      "position": "DEF",
+      "projection_ppr": 6.6,
+      "pts_ppr": -1.0
+    },
+    {
+      "name": "Bhayshul Tuten",
+      "position": "RB",
+      "projection_ppr": 6.56,
+      "pts_ppr": 9.6
+    },
+    {
+      "name": "Luke McCaffrey",
+      "position": "WR",
+      "projection_ppr": 6.56,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Pittsburgh Steelers",
+      "position": "DEF",
+      "projection_ppr": 6.51,
+      "pts_ppr": 19.0
+    },
+    {
+      "name": "Kansas City Chiefs",
+      "position": "DEF",
+      "projection_ppr": 6.5,
+      "pts_ppr": 2.0
+    },
+    {
+      "name": "Pat Freiermuth",
+      "position": "TE",
+      "projection_ppr": 6.47,
+      "pts_ppr": 11.7
+    },
+    {
+      "name": "Cincinnati Bengals",
+      "position": "DEF",
+      "projection_ppr": 6.46,
+      "pts_ppr": 6.0
+    },
+    {
+      "name": "Pat Bryant",
+      "position": "WR",
+      "projection_ppr": 6.46,
+      "pts_ppr": 4.0
+    },
+    {
+      "name": "Chicago Bears",
+      "position": "DEF",
+      "projection_ppr": 6.45,
+      "pts_ppr": 6.0
+    },
+    {
+      "name": "New York Giants",
+      "position": "DEF",
+      "projection_ppr": 6.26,
+      "pts_ppr": 4.0
+    },
+    {
+      "name": "Hunter Long",
+      "position": "TE",
+      "projection_ppr": 6.14,
+      "pts_ppr": 1.6
+    },
+    {
+      "name": "Nick Westbrook-Ikhine",
+      "position": "WR",
+      "projection_ppr": 6.07,
+      "pts_ppr": 4.2
+    },
+    {
+      "name": "Las Vegas Raiders",
+      "position": "DEF",
+      "projection_ppr": 6.02,
+      "pts_ppr": 2.0
+    },
+    {
+      "name": "Ja'Tavion Sanders",
+      "position": "TE",
+      "projection_ppr": 5.98,
+      "pts_ppr": 1.5
+    },
+    {
+      "name": "Atlanta Falcons",
+      "position": "DEF",
+      "projection_ppr": 5.97,
+      "pts_ppr": 12.0
+    },
+    {
+      "name": "Buffalo Bills",
+      "position": "DEF",
+      "projection_ppr": 5.94,
+      "pts_ppr": 5.0
+    },
+    {
+      "name": "Arizona Cardinals",
+      "position": "DEF",
+      "projection_ppr": 5.86,
+      "pts_ppr": 15.0
+    },
+    {
+      "name": "Jeremy McNichols",
+      "position": "RB",
+      "projection_ppr": 5.86,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Zay Jones",
+      "position": "WR",
+      "projection_ppr": 5.85,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Van Jefferson",
+      "position": "WR",
+      "projection_ppr": 5.8,
+      "pts_ppr": 3.1
+    },
+    {
+      "name": "Devin Neal",
+      "position": "RB",
+      "projection_ppr": 5.77,
+      "pts_ppr": 2.2
+    },
+    {
+      "name": "Isaiah Likely",
+      "position": "TE",
+      "projection_ppr": 5.72,
+      "pts_ppr": 9.0
+    },
+    {
+      "name": "Minnesota Vikings",
+      "position": "DEF",
+      "projection_ppr": 5.66,
+      "pts_ppr": 10.0
+    },
+    {
+      "name": "Jaylin Lane",
+      "position": "WR",
+      "projection_ppr": 5.63,
+      "pts_ppr": 3.9
+    },
+    {
+      "name": "Marquise Brown",
+      "position": "WR",
+      "projection_ppr": 5.62,
+      "pts_ppr": 9.3
+    },
+    {
+      "name": "Isaac TeSlaa",
+      "position": "WR",
+      "projection_ppr": 5.58,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Chris Moore",
+      "position": "WR",
+      "projection_ppr": 5.49,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Elijah Arroyo",
+      "position": "TE",
+      "projection_ppr": 5.47,
+      "pts_ppr": 10.9
+    },
+    {
+      "name": "Andrei Iosivas",
+      "position": "WR",
+      "projection_ppr": 5.41,
+      "pts_ppr": 18.0
+    },
+    {
+      "name": "Devin Singletary",
+      "position": "RB",
+      "projection_ppr": 5.4,
+      "pts_ppr": 7.1
+    },
+    {
+      "name": "Miami Dolphins",
+      "position": "DEF",
+      "projection_ppr": 5.37,
+      "pts_ppr": 1.0
+    },
+    {
+      "name": "Dawson Knox",
+      "position": "TE",
+      "projection_ppr": 5.26,
+      "pts_ppr": 4.0
+    },
+    {
+      "name": "KaVontae Turpin",
+      "position": "WR",
+      "projection_ppr": 5.25,
+      "pts_ppr": 3.3
+    },
+    {
+      "name": "Ty Johnson",
+      "position": "RB",
+      "projection_ppr": 5.19,
+      "pts_ppr": 10.0
+    },
+    {
+      "name": "Tennessee Titans",
+      "position": "DEF",
+      "projection_ppr": 5.14,
+      "pts_ppr": 21.0
+    },
+    {
+      "name": "Roman Wilson",
+      "position": "WR",
+      "projection_ppr": 5.09,
+      "pts_ppr": -0.6
+    },
+    {
+      "name": "Blake Corum",
+      "position": "RB",
+      "projection_ppr": 5.06,
+      "pts_ppr": 5.8
+    },
+    {
+      "name": "Travis Homer",
+      "position": "RB",
+      "projection_ppr": 5.04,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Jaret Patterson",
+      "position": "RB",
+      "projection_ppr": 4.95,
+      "pts_ppr": 4.4
+    },
+    {
+      "name": "Ray-Ray McCloud",
+      "position": "WR",
+      "projection_ppr": 4.86,
+      "pts_ppr": 1.5
+    },
+    {
+      "name": "Gunnar Helm",
+      "position": "TE",
+      "projection_ppr": 4.75,
+      "pts_ppr": 2.5
+    },
+    {
+      "name": "Ollie Gordon II",
+      "position": "RB",
+      "projection_ppr": 4.71,
+      "pts_ppr": 1.9
+    },
+    {
+      "name": "DeMario Douglas",
+      "position": "WR",
+      "projection_ppr": 4.68,
+      "pts_ppr": 20.0
+    },
+    {
+      "name": "Jordan Whittington",
+      "position": "WR",
+      "projection_ppr": 4.53,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Tanner Conner",
+      "position": "TE",
+      "projection_ppr": 4.53,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "JuJu Smith-Schuster",
+      "position": "WR",
+      "projection_ppr": 4.51,
+      "pts_ppr": 1.2
+    },
+    {
+      "name": "Darnell Washington",
+      "position": "TE",
+      "projection_ppr": 4.45,
+      "pts_ppr": 8.3
+    },
+    {
+      "name": "DeAndre Hopkins",
+      "position": "WR",
+      "projection_ppr": 4.44,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Jaylin Noel",
+      "position": "WR",
+      "projection_ppr": 4.4,
+      "pts_ppr": -0.3
+    },
+    {
+      "name": "New Orleans Saints",
+      "position": "DEF",
+      "projection_ppr": 4.37,
+      "pts_ppr": 1.0
+    },
+    {
+      "name": "Jalen Nailor",
+      "position": "WR",
+      "projection_ppr": 4.36,
+      "pts_ppr": 2.6
+    },
+    {
+      "name": "Tyrell Shavers",
+      "position": "WR",
+      "projection_ppr": 4.27,
+      "pts_ppr": 1.7
+    },
+    {
+      "name": "Carolina Panthers",
+      "position": "DEF",
+      "projection_ppr": 4.18,
+      "pts_ppr": 10.0
+    },
+    {
+      "name": "Taysom Hill",
+      "position": "TE",
+      "projection_ppr": 4.17,
+      "pts_ppr": 3.0
+    },
+    {
+      "name": "Terrell Jennings",
+      "position": "RB",
+      "projection_ppr": 4.07,
+      "pts_ppr": 11.4
+    },
+    {
+      "name": "Curtis Samuel",
+      "position": "WR",
+      "projection_ppr": 4.07,
+      "pts_ppr": 1.6
+    },
+    {
+      "name": "Malik Davis",
+      "position": "RB",
+      "projection_ppr": 4.07,
+      "pts_ppr": 0.3
+    },
+    {
+      "name": "Demarcus Robinson",
+      "position": "WR",
+      "projection_ppr": 4.07,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Cole Kmet",
+      "position": "TE",
+      "projection_ppr": 4.01,
+      "pts_ppr": 2.0
+    },
+    {
+      "name": "Tyler Higbee",
+      "position": "TE",
+      "projection_ppr": 3.99,
+      "pts_ppr": 10.3
+    },
+    {
+      "name": "Jack Bech",
+      "position": "WR",
+      "projection_ppr": 3.95,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Jayden Higgins",
+      "position": "WR",
+      "projection_ppr": 3.9,
+      "pts_ppr": 1.4
+    },
+    {
+      "name": "Cody White",
+      "position": "WR",
+      "projection_ppr": 3.87,
+      "pts_ppr": 13.0
+    },
+    {
+      "name": "Raheem Mostert",
+      "position": "RB",
+      "projection_ppr": 3.84,
+      "pts_ppr": 2.4
+    },
+    {
+      "name": "Brandin Cooks",
+      "position": "WR",
+      "projection_ppr": 3.75,
+      "pts_ppr": 3.6
+    },
+    {
+      "name": "Austin Hooper",
+      "position": "TE",
+      "projection_ppr": 3.65,
+      "pts_ppr": 3.0
+    },
+    {
+      "name": "Drew Sample",
+      "position": "TE",
+      "projection_ppr": 3.61,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "KhaDarel Hodge",
+      "position": "WR",
+      "projection_ppr": 3.43,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Michael Mayer",
+      "position": "TE",
+      "projection_ppr": 3.31,
+      "pts_ppr": 5.6
+    },
+    {
+      "name": "Brian Robinson Jr.",
+      "position": "RB",
+      "projection_ppr": 3.3,
+      "pts_ppr": 11.3
+    },
+    {
+      "name": "Elijah Moore",
+      "position": "WR",
+      "projection_ppr": 3.27,
+      "pts_ppr": 3.8
+    },
+    {
+      "name": "Malik Heath",
+      "position": "WR",
+      "projection_ppr": 3.22,
+      "pts_ppr": 2.1
+    },
+    {
+      "name": "Ray Davis",
+      "position": "RB",
+      "projection_ppr": 3.13,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Elijah Higgins",
+      "position": "TE",
+      "projection_ppr": 3.1,
+      "pts_ppr": 6.0
+    },
+    {
+      "name": "Xavier Hutchinson",
+      "position": "WR",
+      "projection_ppr": 3.08,
+      "pts_ppr": 6.0
+    },
+    {
+      "name": "Tommy Tremble",
+      "position": "TE",
+      "projection_ppr": 3.07,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "LeQuint Allen Jr.",
+      "position": "RB",
+      "projection_ppr": 3.06,
+      "pts_ppr": 2.1
+    },
+    {
+      "name": "Keaton Mitchell",
+      "position": "RB",
+      "projection_ppr": 3.03,
+      "pts_ppr": 2.8
+    },
+    {
+      "name": "Adam Trautman",
+      "position": "TE",
+      "projection_ppr": 2.99,
+      "pts_ppr": 4.5
+    },
+    {
+      "name": "Noah Gray",
+      "position": "TE",
+      "projection_ppr": 2.95,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Tre' Harris",
+      "position": "WR",
+      "projection_ppr": 2.9,
+      "pts_ppr": 3.8
+    },
+    {
+      "name": "Greg Dortch",
+      "position": "WR",
+      "projection_ppr": 2.83,
+      "pts_ppr": 0.9
+    },
+    {
+      "name": "Jalen Tolbert",
+      "position": "WR",
+      "projection_ppr": 2.69,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Tylan Wallace",
+      "position": "WR",
+      "projection_ppr": 2.57,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Jimmy Horn Jr.",
+      "position": "WR",
+      "projection_ppr": 2.5,
+      "pts_ppr": 1.8
+    },
+    {
+      "name": "Luke Musgrave",
+      "position": "TE",
+      "projection_ppr": 2.48,
+      "pts_ppr": 6.4
+    },
+    {
+      "name": "Johnny Mundt",
+      "position": "TE",
+      "projection_ppr": 2.48,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Jordan Watkins",
+      "position": "WR",
+      "projection_ppr": 2.42,
+      "pts_ppr": 2.9
+    },
+    {
+      "name": "Dee Eskridge",
+      "position": "WR",
+      "projection_ppr": 2.32,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Skyy Moore",
+      "position": "WR",
+      "projection_ppr": 2.25,
+      "pts_ppr": 3.1
+    },
+    {
+      "name": "Emari Demercado",
+      "position": "RB",
+      "projection_ppr": 2.22,
+      "pts_ppr": 8.8
+    },
+    {
+      "name": "Tyler Badie",
+      "position": "RB",
+      "projection_ppr": 2.17,
+      "pts_ppr": 2.6
+    },
+    {
+      "name": "David Sills V",
+      "position": "WR",
+      "projection_ppr": 2.12,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Kyle Williams",
+      "position": "WR",
+      "projection_ppr": 2.04,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Xavier Smith",
+      "position": "WR",
+      "projection_ppr": 2.03,
+      "pts_ppr": 3.2
+    },
+    {
+      "name": "Tyler Lockett",
+      "position": "WR",
+      "projection_ppr": 1.99,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Alec Ingold",
+      "position": "FB",
+      "projection_ppr": 1.97,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Kalif Raymond",
+      "position": "WR",
+      "projection_ppr": 1.93,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Austin Trammell",
+      "position": "WR",
+      "projection_ppr": 1.89,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Chris Manhertz",
+      "position": "TE",
+      "projection_ppr": 1.83,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Terrance Ferguson",
+      "position": "TE",
+      "projection_ppr": 1.82,
+      "pts_ppr": 7.4
+    },
+    {
+      "name": "Ameer Abdullah",
+      "position": "RB",
+      "projection_ppr": 1.82,
+      "pts_ppr": 1.5
+    },
+    {
+      "name": "Mitchell Evans",
+      "position": "TE",
+      "projection_ppr": 1.76,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Devaughn Vele",
+      "position": "WR",
+      "projection_ppr": 1.75,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Davis Allen",
+      "position": "TE",
+      "projection_ppr": 1.74,
+      "pts_ppr": 6.7
+    },
+    {
+      "name": "Ben Yurosek",
+      "position": "TE",
+      "projection_ppr": 1.73,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Trent Sherfield",
+      "position": "WR",
+      "projection_ppr": 1.65,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Devin Duvernay",
+      "position": "WR",
+      "projection_ppr": 1.63,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Adam Thielen",
+      "position": "WR",
+      "projection_ppr": 1.62,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Braxton Berrios",
+      "position": "WR",
+      "projection_ppr": 1.62,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "John Bates",
+      "position": "TE",
+      "projection_ppr": 1.59,
+      "pts_ppr": 4.0
+    },
+    {
+      "name": "Tyquan Thornton",
+      "position": "WR",
+      "projection_ppr": 1.52,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Chris Rodriguez Jr.",
+      "position": "RB",
+      "projection_ppr": 1.43,
+      "pts_ppr": 12.5
+    },
+    {
+      "name": "Kyle Juszczyk",
+      "position": "FB",
+      "projection_ppr": 1.43,
+      "pts_ppr": 2.2
+    },
+    {
+      "name": "Chris Brooks",
+      "position": "RB",
+      "projection_ppr": 1.42,
+      "pts_ppr": 4.4
+    },
+    {
+      "name": "Jalin Hyatt",
+      "position": "WR",
+      "projection_ppr": 1.41,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Charlie Kolar",
+      "position": "TE",
+      "projection_ppr": 1.32,
+      "pts_ppr": 10.3
+    },
+    {
+      "name": "Hunter Luepke",
+      "position": "FB",
+      "projection_ppr": 1.32,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Jackson Hawes",
+      "position": "TE",
+      "projection_ppr": 1.31,
+      "pts_ppr": 2.8
+    },
+    {
+      "name": "Brittain Brown",
+      "position": "RB",
+      "projection_ppr": 1.29,
+      "pts_ppr": 9.7
+    },
+    {
+      "name": "Ryan Flournoy",
+      "position": "WR",
+      "projection_ppr": 1.29,
+      "pts_ppr": 9.2
+    },
+    {
+      "name": "Luke Schoonmaker",
+      "position": "TE",
+      "projection_ppr": 1.28,
+      "pts_ppr": 2.4
+    },
+    {
+      "name": "Tahj Brooks",
+      "position": "RB",
+      "projection_ppr": 1.25,
+      "pts_ppr": 0.1
+    },
+    {
+      "name": "Jake Tonges",
+      "position": "TE",
+      "projection_ppr": 1.24,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Julius Chestnut",
+      "position": "RB",
+      "projection_ppr": 1.2,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Colby Parkinson",
+      "position": "TE",
+      "projection_ppr": 1.16,
+      "pts_ppr": 3.0
+    },
+    {
+      "name": "Harrison Bryant",
+      "position": "TE",
+      "projection_ppr": 1.15,
+      "pts_ppr": 1.2
+    },
+    {
+      "name": "Drew Ogletree",
+      "position": "TE",
+      "projection_ppr": 1.14,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Cedrick Wilson",
+      "position": "WR",
+      "projection_ppr": 1.07,
+      "pts_ppr": 1.7
+    },
+    {
+      "name": "Beaux Collins",
+      "position": "WR",
+      "projection_ppr": 1.02,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Brock Wright",
+      "position": "TE",
+      "projection_ppr": 1.01,
+      "pts_ppr": 2.1
+    },
+    {
+      "name": "Greg Dulcich",
+      "position": "TE",
+      "projection_ppr": 1.0,
+      "pts_ppr": 9.9
+    },
+    {
+      "name": "Trevor Etienne",
+      "position": "RB",
+      "projection_ppr": 0.84,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Savion Williams",
+      "position": "WR",
+      "projection_ppr": 0.83,
+      "pts_ppr": 1.2
+    },
+    {
+      "name": "Kaleb Johnson",
+      "position": "RB",
+      "projection_ppr": 0.82,
+      "pts_ppr": 2.3
+    },
+    {
+      "name": "Brycen Tremayne",
+      "position": "WR",
+      "projection_ppr": 0.78,
+      "pts_ppr": 1.8
+    },
+    {
+      "name": "Charlie Woerner",
+      "position": "TE",
+      "projection_ppr": 0.78,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "George Holani",
+      "position": "RB",
+      "projection_ppr": 0.75,
+      "pts_ppr": 0.9
+    },
+    {
+      "name": "Ben Sinnott",
+      "position": "TE",
+      "projection_ppr": 0.75,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Trayveon Williams",
+      "position": "RB",
+      "projection_ppr": 0.73,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Ian Thomas",
+      "position": "TE",
+      "projection_ppr": 0.68,
+      "pts_ppr": 1.9
+    },
+    {
+      "name": "Clyde Edwards-Helaire",
+      "position": "RB",
+      "projection_ppr": 0.68,
+      "pts_ppr": 0.5
+    },
+    {
+      "name": "Mitch Tinsley",
+      "position": "WR",
+      "projection_ppr": 0.67,
+      "pts_ppr": 3.7
+    },
+    {
+      "name": "Brevyn Spann-Ford",
+      "position": "TE",
+      "projection_ppr": 0.65,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Efton Chism III",
+      "position": "WR",
+      "projection_ppr": 0.63,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Ashton Dulin",
+      "position": "WR",
+      "projection_ppr": 0.59,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Dare Ogunbowale",
+      "position": "RB",
+      "projection_ppr": 0.58,
+      "pts_ppr": 1.2
+    },
+    {
+      "name": "Mo Alie-Cox",
+      "position": "TE",
+      "projection_ppr": 0.58,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Tyler Conklin",
+      "position": "TE",
+      "projection_ppr": 0.57,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Alex Bachman",
+      "position": "WR",
+      "projection_ppr": 0.56,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Foster Moreau",
+      "position": "TE",
+      "projection_ppr": 0.56,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Tucker Fisk",
+      "position": "TE",
+      "projection_ppr": 0.55,
+      "pts_ppr": 2.2
+    },
+    {
+      "name": "Adonai Mitchell",
+      "position": "WR",
+      "projection_ppr": 0.51,
+      "pts_ppr": 1.7
+    },
+    {
+      "name": "Treylon Burks",
+      "position": "WR",
+      "projection_ppr": 0.49,
+      "pts_ppr": 2.4
+    },
+    {
+      "name": "Gunner Olszewski",
+      "position": "WR",
+      "projection_ppr": 0.48,
+      "pts_ppr": 9.4
+    },
+    {
+      "name": "Derius Davis",
+      "position": "WR",
+      "projection_ppr": 0.44,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Luke Farrell",
+      "position": "TE",
+      "projection_ppr": 0.42,
+      "pts_ppr": 1.9
+    },
+    {
+      "name": "Tim Jones",
+      "position": "WR",
+      "projection_ppr": 0.38,
+      "pts_ppr": 2.5
+    },
+    {
+      "name": "Isaac Guerendo",
+      "position": "RB",
+      "projection_ppr": 0.35,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Ben Skowronek",
+      "position": "WR",
+      "projection_ppr": 0.32,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Tyler Goodson",
+      "position": "RB",
+      "projection_ppr": 0.29,
+      "pts_ppr": 1.8
+    },
+    {
+      "name": "John FitzPatrick",
+      "position": "TE",
+      "projection_ppr": 0.29,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Josiah Deguara",
+      "position": "TE",
+      "projection_ppr": 0.26,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Jamal Agnew",
+      "position": "WR",
+      "projection_ppr": 0.19,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Charlie Jones",
+      "position": "WR",
+      "projection_ppr": 0.18,
+      "pts_ppr": 6.0
+    },
+    {
+      "name": "KeAndre Lambert-Smith",
+      "position": "WR",
+      "projection_ppr": 0.18,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Jack Stoll",
+      "position": "TE",
+      "projection_ppr": 0.16,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Connor Heyward",
+      "position": "RB",
+      "projection_ppr": 0.15,
+      "pts_ppr": 0.4
+    },
+    {
+      "name": "Durham Smythe",
+      "position": "TE",
+      "projection_ppr": 0.15,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Nikko Remigio",
+      "position": "WR",
+      "projection_ppr": 0.14,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Robert Tonyan",
+      "position": "TE",
+      "projection_ppr": 0.14,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Ross Dwelley",
+      "position": "TE",
+      "projection_ppr": 0.12,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "British Brooks",
+      "position": "RB",
+      "projection_ppr": 0.11,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Dylan Laube",
+      "position": "RB",
+      "projection_ppr": 0.1,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Sione Vaki",
+      "position": "RB",
+      "projection_ppr": 0.09,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "LaJohntay Wester",
+      "position": "WR",
+      "projection_ppr": 0.06,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Tai Felton",
+      "position": "WR",
+      "projection_ppr": 0.06,
+      "pts_ppr": 0.0
+    },
+    {
+      "name": "Tanner Hudson",
+      "position": "TE",
+      "projection_ppr": null,
+      "pts_ppr": 6.2
+    },
+    {
+      "name": "Davis Mills",
+      "position": "QB",
+      "projection_ppr": null,
+      "pts_ppr": 6.18
+    },
+    {
+      "name": "Tyson Bagent",
+      "position": "QB",
+      "projection_ppr": null,
+      "pts_ppr": 0.8
+    },
+    {
+      "name": "Michael Bandy",
+      "position": "WR",
+      "projection_ppr": null,
+      "pts_ppr": 0.6
+    },
+    {
+      "name": "Adam Prentice",
+      "position": "FB",
+      "projection_ppr": null,
+      "pts_ppr": 0.2
+    },
+    {
+      "name": "Tahj Washington",
+      "position": "WR",
+      "projection_ppr": null,
+      "pts_ppr": 0.1
+    },
+    {
+      "name": "Adrian Martinez",
+      "position": "QB",
+      "projection_ppr": null,
+      "pts_ppr": -0.1
+    }
+  ]
+}

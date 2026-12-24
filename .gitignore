@@ -11,3 +11,6 @@ PythonData/consumer_key.txt
 __pycache__/
 *.pyc
 .DS_Store
+
+# Yahoo OAuth credentials used by CurrentSeason scripts -- live tokens.
+PythonData/CurrentSeason/oauth2.json
